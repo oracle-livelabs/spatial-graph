@@ -27,12 +27,14 @@ In this lab, a semantic graph will be built using SPARQL, which is a standardize
 Estimated Workshop Time: 35 minutes
 
 ### Objectives
+
 - Prepare the Environment
 - Get Started with RDF Graphs
 - Creating and validating an RDF graph user in Graph Studio
 - Querying and Visualizing the RDF Graph
 
 ### Prerequisites
+
   This lab assumes you have:
   * An Oracle Cloud Account - Please view this workshop's LiveLabs landing page to see which environments are supported
   

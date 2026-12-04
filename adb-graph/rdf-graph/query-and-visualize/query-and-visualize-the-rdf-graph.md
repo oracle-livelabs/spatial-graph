@@ -2,20 +2,22 @@
 
 ## Introduction
 
-You can analyze, query, and visualize the RDF graph built from the Moviestream RDF file in a notebook paragraph. This section explains the steps to create a notebook in Graph Studio and how to get started executing SPARQL queries on the RDF graph.
+You can analyze, query, and visualize the RDF graph built from the Moviestream RDF file in a notebook. This section explains the steps to create a notebook in Graph Studio and how to get started executing SPARQL queries on the RDF graph.
 
 Estimated Time: 10 minutes
 
 ### Objectives
+
 - Create a Notebook in Graph Studio
 - Import a Notebook in Graph Studio
 - Use RDF Interpreter in Notebook paragraph
 - Query and Analyze the RDF Graph
 
 ### Prerequisites
+
   This lab assumes you have:
   - Oracle Cloud Account
-  - Provisioned Autonomous Database-Shared instance
+  - Provisioned Autonomous AI Database instance
   - A database user with the correct roles and privileges for working with Graph Studio, which can be achieved with successfully completing Lab 2
 
 ## Task 1: Import the notebook (Option A)
@@ -27,17 +29,18 @@ First **import** the sample notebook and then execute the relevant paragraph for
 
 2. Click the **Notebooks** menu icon and then on the **Import Notebook** icon on the top right.  
 
+    ![Navigate to the Notebook page](images/menu-notebook.png " ")  
     ![Import button to import the notebook](images/import-notebook.png " ")  
 
 3. Drag the downloaded file or navigate to the correct folder and select it for upload. Click **Import**. 
       
-    ![ALT text is not available for this image](images/choose-exported-file.png " ")  
+    ![Upload notebook file](images/choose-exported-file.png " ")  
 
 4. Once imported it should open in Graph Studio.  
 
     ![The imported notebook will open](images/open-notebook.png " ")  
 
-    You can execute the paragraphs in sequence and experiment with visualizations settings as described in **Task 2** below.  
+    You can execute the paragraphs in sequence and experiment with visualizations settings as described in **Task 3** below.  
 
 ## Task 2: Create a Notebook in Graph Studio (Option B)
 
@@ -568,10 +571,10 @@ But, if your account has more than one RDF graph, a selection box is displayed w
 
     ![Executes the prior query in a RDF paragraph](./images/negation-query.png)
 
-This concludes this lab. Thank you!
+This concludes this workshop.
 
 ## Acknowledgements
 
-- **Author**- Bronze Martin Solution Engineer, Ethan Shmargad, Matthew McDaniel Solution Engineers, Ramu Murakami Gutierrez Product Manager
-- **Technical Contributor** -  Melliyal Annamalai Distinguished Product Manager, Joao Paiva Consulting Member of Technical Staff, Lavanya Jayapalan Principal User Assistance Developer
-- **Last Updated By/Date** - Ramu Murakami Gutierrez Product Manager, January 2026
+- **Author**- Bronze Martin, Ethan Shmargad, Matthew McDaniel, Solution Engineers, Ramu Murakami Gutierrez, Product Manager
+- **Technical Contributor** -  Melliyal Annamalai, Product Manager, Joao Paiva Consulting Member of Technical Staff, Lavanya Jayapalan Principal User Assistance Developer
+- **Last Updated By/Date** - Denise Myrick, Product Manager, December 2026
