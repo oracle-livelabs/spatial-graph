@@ -571,7 +571,7 @@ But, if your account has more than one RDF graph, a selection box is displayed w
 
     ![Executes the prior query in a RDF paragraph](./images/negation-query.png)
 
-This concludes this workshop.
+    This concludes this workshop.
 
 ## Acknowledgements
 
