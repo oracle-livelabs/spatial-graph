@@ -57,7 +57,7 @@ The instructions below will show you how to run a stack that will automatically 
 
     ![Graph Studio home page](./images/gs-graphuser-home-page.png " ")
 
-This concludes this lab. **You may now proceed to the next lab.**
+    This concludes this lab. **You may now proceed to the next lab.**
 
 ## Acknowledgements
 
