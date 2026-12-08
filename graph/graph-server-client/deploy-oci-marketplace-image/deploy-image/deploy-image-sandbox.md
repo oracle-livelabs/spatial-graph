@@ -61,7 +61,7 @@ Oracle Cloud Marketplace stacks are a set of Terraform templates that provide a 
     - Existing Subnet: The one created above, **&lt;compartment>-SUBNET-PUBLIC**
     - JDBC URL for authentication: **`jdbc:oracle:thin:@atpgraph_low?TNS_ADMIN=/etc/oracle/graph/wallets`**
 
-    ![configure-variables-2](images/configure-variables-2-v2.png)
+    ![configure-variables-2](images/configure-variables-2.png)
 
     About the JDBC URL above:
 
