@@ -105,8 +105,6 @@ Oracle Cloud Marketplace stacks are a set of Terraform templates that provide a 
 
     By default, the filename is: **Wallet/_database/_name>.zip**
 
-Content in this section is adapted from [Download Client Credentials (Wallets)](https://docs.oracle.com/en/cloud/paas/autonomous-data-warehouse-cloud/user/connect-download-wallet.html#GUID-B06202D2-0597-41AA-9481-3B174F75D4B1)
-
 ## Task 4: Upload ADB Wallet
 
 In this step, you need the shell tool to run **scp** and **ssh** commands, e.g. Oracle Cloud Shell, Terminal if you are using MAC, or Gitbash if you are using Windows.

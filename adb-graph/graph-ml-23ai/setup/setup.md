@@ -2,7 +2,7 @@
 
 ## Introduction
 
-In this lab you will create a stack that will run a terraform script to generate an Autonomous Database, create a graph user, and upload the dataset that will be used.
+In this lab you will create a stack that will run a terraform script to generate an Autonomous AI Database, create a graph user, and upload the dataset that will be used.
 
 Estimated Time: 5 minutes.
 
@@ -24,7 +24,7 @@ Learn how to:
 
 The instructions below will show you how to run a stack that will automatically create an Autonomous AI Database containing a graph user and the dataset needed for the property graph queries.
 
-1. Use this [link](https://cloud.oracle.com/resourcemanager/stacks/create?zipUrl=https://objectstorage.us-ashburn-1.oraclecloud.com/p/5o1tsYVvEbq_zSmbTJnfCTsAdbgXdHVBhYx-sEMPngohLLkJ4dUP2dR8_NLCj3iF/n/oradbclouducm/b/propertyGraphs_23aiLL/o/movie_recommendation_brownbuttonlabfiles_terraform_brown_button_livelabs_movie_recommendations_setup.zip) to create and run the Stack.
+1. Use this [link](https://c4u02.objectstorage.us-ashburn-1.oci.customer-oci.com/p/9DEArLjsgbKXuJgQtSG95E8hMXRFtxgHR8jiHbqz4HgyVYXVnSo0SC_s-zq5CJA3/n/c4u02/b/hosted-files/o/movie-recommendations-brown-button.zip) to create and run the Stack.
     > Note: the link will open in a new tab or window.
 
 2. You will be directed to this page:
@@ -47,7 +47,7 @@ The instructions below will show you how to run a stack that will automatically 
 
     ![How to see the graph username and password](./images/graph-username-password-v2.png "")
 
-## Task 3: Login to Graph studio
+## Task 3: Login to Graph Studio
 
 1. Click on **Open Graph Studio** under the Application Information. This will open a new page. Enter your graph username and password provided under Application Information, into the login screen.
 
@@ -71,4 +71,4 @@ This concludes this lab. **You may now proceed to the next lab.**
 
 - **Author** - Jayant Sharma, Ramu Murakami Gutierrez, Product Management
 - **Contributors** -  Rahul Tasker, Jayant Sharma, Ramu Murakami Gutierrez, Product Management
-- **Last Updated By/Date** - Denise Myrick, Product Manager, December 2025
+- **Last Updated By/Date** - Denise Myrick, Product Manager, December 2026
