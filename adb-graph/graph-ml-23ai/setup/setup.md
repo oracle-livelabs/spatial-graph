@@ -24,7 +24,7 @@ Learn how to:
 
 The instructions below will show you how to run a stack that will automatically create an Autonomous AI Database containing a graph user and the dataset needed for the property graph queries.
 
-1. Use this [link](https://c4u02.objectstorage.us-ashburn-1.oci.customer-oci.com/p/9DEArLjsgbKXuJgQtSG95E8hMXRFtxgHR8jiHbqz4HgyVYXVnSo0SC_s-zq5CJA3/n/c4u02/b/hosted-files/o/movie-recommendations-brown-button.zip) to create and run the Stack.
+1. Use this [link](https://cloud.oracle.com/resourcemanager/stacks/create?zipUrl=https://objectstorage.us-ashburn-1.oraclecloud.com/p/9DEArLjsgbKXuJgQtSG95E8hMXRFtxgHR8jiHbqz4HgyVYXVnSo0SC_s-zq5CJA3/n/c4u02/b/hosted-files/o/movie-recommendations-brown-button.zip) to create and run the Stack.
     > Note: the link will open in a new tab or window.
 
 2. You will be directed to this page:
@@ -43,7 +43,7 @@ The instructions below will show you how to run a stack that will automatically 
 
     ![Job has been successful](./images/successful-job.png "")
 
-    To see information about your application click on **Application Information**. Save the graph username and password (to see the password click unlock) since you will be using it to login to Graph Studio.
+    To see information about your application click on **Stacks**, choose your new stack, and then **Application Information**. Save the graph username and password since you will be using it to login to Graph Studio.
 
     ![How to see the graph username and password](./images/graph-username-password-v2.png "")
 
@@ -55,20 +55,12 @@ The instructions below will show you how to run a stack that will automatically 
 
 2. Then click the **Sign In** button. You should see the studio home page.   
 
-    ![ALT text is not available for this image](./images/gs-graphuser-home-page.png " ")
-
-    Graph Studio consists of a set of pages accessed from the menu on the left.
-    - The **Home** icon takes you to the Home page.
-    - The **Graph** page lists existing graphs for use in notebooks and lets you create a new one.
-    - The **Notebook** page lists existing notebooks and lets you create a new one.
-    - The **Templates** page lets you create templates for the graph visualizations.
-    - The **Jobs** page lists the status of background jobs and lets you view the associated log if any.
-
+    ![Graph Studio home page](./images/gs-graphuser-home-page.png " ")
 
 This concludes this lab. **You may now proceed to the next lab.**
 
 ## Acknowledgements
 
 - **Author** - Jayant Sharma, Ramu Murakami Gutierrez, Product Management
-- **Contributors** -  Rahul Tasker, Jayant Sharma, Ramu Murakami Gutierrez, Product Management
+- **Contributors** -  Rahul Tasker, Ramu Murakami Gutierrez, Denise Myrick, Product Management
 - **Last Updated By/Date** - Denise Myrick, Product Manager, December 2026
