@@ -67,7 +67,7 @@ Review the prompt before you run it. An ontology captures knowledge about a doma
 
   The ontology was developed with AI assistance and human supervision. An LLM generated the initial ontology, and human review refined its terms, classes, and relationships for quality and consistency. The diagram summarizes the main classes and permitted relationships.
 
-  ![Overview of the human-reviewed F1 ontology, its class groups, permitted relationships, and measurement pattern](images/f1-ontology-overview.svg)
+  ![Overview of the human-reviewed F1 ontology, its class groups, permitted relationships, and measurement pattern](images/f1-ontology-overview.png)
 
   The prompt has three parts:
 
