@@ -285,4 +285,4 @@ This concludes this lab.
 ## Acknowledgements
 * **Author** - Ramu Murakami Gutierrez, Product Manager
 * **Contributors** -  Melliyal Annamalai, Denise Myrick, Rahul Tasker, and Ramu Murakami Gutierrez Product Management
-* **Last Updated By/Date** - Ramu Murakami Gutierrez, Product Management, March 2026
+* **Last Updated By/Date** - Denise Myrick, Product Management, December 2026

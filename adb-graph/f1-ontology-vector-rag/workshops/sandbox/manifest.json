@@ -1,5 +1,5 @@
 {
-  "workshoptitle": "Build an Ontology-Grounded F1 Rules Assistant with RDF Graph and AI Agents",
+  "workshoptitle": "AI Agents and Knowledge Graphs for Faster Document Analysis in the Database",
   "help": "livelabs-help-db_us@oracle.com",
   "variables": [
     "../../variables/variables.json"

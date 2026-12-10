@@ -23,7 +23,7 @@ Estimated time: 7 minutes
 
 2. The VCN was created when the workshop was provisioned. Let's confirm the configuration is accurate. 
 
-3. You need port 7007 open. Go to Virtual Cloud Networks and select your compartment. Click on **Subnets** in the VCN tabs. Then click on the public subnet and **Security** which is one of the tabs. Select **Default Security List** for the vnc and in **Security rules**,  under **Ingress Rules** you should see the following rule:
+3. You need port 7007 open. Go to Virtual Cloud Networks and select your compartment. Click on **Subnets** in the VCN tabs. Then click on the public subnet and **Security** which is one of the tabs. Select **Default Security List** for the vcn and in **Security rules**,  under **Ingress Rules** you should see the following rule:
 
     - Source: **0.0.0.0/0** (This setting is for testing only. Please replace to the IP address of the client machines for actual use.)
     - IP Protocol: **TCP**
@@ -37,14 +37,14 @@ Oracle Cloud Marketplace is an online platform which offers Oracle and partner s
 
 Oracle Cloud Marketplace stacks are a set of Terraform templates that provide a fully automated end-to-end deployment of a partner solution on Oracle Cloud Infrastructure.
 
-1. Go to your Cloud Console. Navigate to the **Marketplace** tab and enter "Graph Server and Client" in the serach bar. Click on the Oracle Graph Server and Client stack.
+1. Go to your Cloud Console. In the navigation bar, go to the **Marketplace** tab, then **All Applications** and enter "Graph Server and Client" in the seach bar. Click on the Oracle Graph Server and Client stack.
 
     ![marketplace](images/marketplace-menu.png)
     ![marketplace](images/marketplace.png)
 
 2. Select the stack and then review the System Requirements and Usage Instructions. Then select the latest version and choose a compartment and click on **Launch Stack**.
 
-    ![launch-stack](images/launch-stack-v2.png)
+    ![launch-stack](images/launch-stack-v3.png)
 
 3. **Stack Information**: You do not need to change. Proceed with **Next**.
 
@@ -61,7 +61,7 @@ Oracle Cloud Marketplace stacks are a set of Terraform templates that provide a 
     - Existing Subnet: The one created above, **&lt;compartment>-SUBNET-PUBLIC**
     - JDBC URL for authentication: **`jdbc:oracle:thin:@atpgraph_low?TNS_ADMIN=/etc/oracle/graph/wallets`**
 
-    ![configure-variables-2](images/configure-variables-2-v2.png)
+    ![configure-variables-2](images/configure-variables-2.png)
 
     About the JDBC URL above:
 
@@ -78,7 +78,7 @@ Oracle Cloud Marketplace stacks are a set of Terraform templates that provide a 
 
     ![rmj-2](images/rmj-2.png)
 
-    Once the job has successfully completed the status will change from "In Progess" to "Succeeded". If you get **"shape VM.Standard.E2.1.Micro not found"** error, the availability domain cannot provide the selected shape. Please edit the job and change the availability domain and retry. (An always-free compute VM can only be created in your home region. If you have previously created an always-free compute VM then this new VM.Standard.E2.1.Micro instance can only be created in the same availability domain as the previous one.)
+    Once the job has successfully completed the status will change from "In Progress" to "Succeeded". If you get **"shape VM.Standard.E2.1.Micro not found"** error, the availability domain cannot provide the selected shape. Please edit the job and change the availability domain and retry. (An always-free compute VM can only be created in your home region. If you have previously created an always-free compute VM then this new VM.Standard.E2.1.Micro instance can only be created in the same availability domain as the previous one.)
 
     ![rmj-3](images/rmj-3.png)
 
@@ -86,11 +86,11 @@ Oracle Cloud Marketplace stacks are a set of Terraform templates that provide a 
 
 ## Task 3: Download ADB Wallet
 
-1. Go to your Cloud console, under **Oracle Database**, select **Autonomous Transaction Processing**. If you don't see your instance, make sure the **Workload Type** is **Transaction Processing** or **All**.
+1. Go to your Cloud console, under **Oracle AI Database**, select **Autonomous AI Database**.
 
     ![database-atp](https://oracle-livelabs.github.io/common/images/console/database-atp.png)
 
-1. Click on your Autonomous Database instance. In your Autonomous Database Details page, click **Database Connection**.
+1. Click on your Autonomous AI Database instance. In your Autonomous AI Database Details page, click **Database Connection**.
 
     ![wallet-1](images/wallet-1.png)
 
@@ -103,9 +103,7 @@ Oracle Cloud Marketplace stacks are a set of Terraform templates that provide a 
     Click **Download** to save the client security credentials zip file.
     ![wallet-3](images/wallet-3.png)
 
-    By default, the filename is: **Wallet_&lt;database_name>.zip**
-
-Content in this section is adapted from [Download Client Credentials (Wallets)](https://docs.oracle.com/en/cloud/paas/autonomous-data-warehouse-cloud/user/connect-download-wallet.html#GUID-B06202D2-0597-41AA-9481-3B174F75D4B1)
+    By default, the filename is: **Wallet/_database/_name>.zip**
 
 ## Task 4: Upload ADB Wallet
 
