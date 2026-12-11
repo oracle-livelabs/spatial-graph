@@ -31,13 +31,13 @@ Estimated time: 7 minutes
     - Destination Port Range: **7007**
     - Description: e.g. **Graph Server**
 
-## Task 2: Locate the Graph Server and Client in the Marketplace
+## Task 2: Locate the Oracle Graph Studio in the Marketplace
 
 Oracle Cloud Marketplace is an online platform which offers Oracle and partner software as click-to-deploy solutions that are built to extend Oracle Cloud products and services.
 
 Oracle Cloud Marketplace stacks are a set of Terraform templates that provide a fully automated end-to-end deployment of a partner solution on Oracle Cloud Infrastructure.
 
-1. Go to your Cloud Console. In the navigation bar, go to the **Marketplace** tab, then **All Applications** and enter "Graph Server and Client" in the seach bar. Click on the Oracle Graph Server and Client stack.
+1. Go to your Cloud Console. In the navigation bar, go to the **Marketplace** tab, then **All Applications** and enter "Graph Server and Client" in the seach bar. Click on the Oracle Graph Studio stack.
 
     ![marketplace](images/marketplace-menu.png)
     ![marketplace](images/marketplace.png)
