@@ -15,7 +15,7 @@
         },
         {
             "title": "Lab 1: Prepare the Career Graph Environment",
-            "description": "Verify GHC_USER and its career graph prerequisites, then import the APEX app.",
+            "description": "Open the installed Career Explorer app and confirm GHC_USER can access the career graph.",
             "type": "livelabs",
             "filename": "../../setup/setup-sandbox.md"
         },

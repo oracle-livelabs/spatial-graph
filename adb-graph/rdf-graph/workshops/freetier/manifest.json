@@ -5,7 +5,7 @@
      "adb-create-user.md":"https://livelabs.oracle.com/cdn/common/building-blocks/tasks/adb/create-user.md",
      "adb-goto-graph-studio.md":"https://livelabs.oracle.com/cdn/common/building-blocks/tasks/adb/goto-graph-studio.md",
      "adb-goto-service-body.md":"https://livelabs.oracle.com/cdn/common/building-blocks/tasks/adb/goto-service-body.md",
-     "adb-provision-body-developer.md":"https://livelabs.oracle.com/cdn/common/building-blocks/tasks/adb/provision-body-developer.md"
+     "adb-provision-body.md":"https://livelabs.oracle.com/cdn/common/building-blocks/tasks/adb/provision-body.md"
     },
     "tutorials": [
         {
@@ -20,7 +20,7 @@
         },
         {
             "title": "Lab 1: Provision an ADB Instance",
-            "description": "Provisioning an Autonomous Database Instance",
+            "description": "Provisioning an Autonomous AI Database Instance",
             "filename": "https://livelabs.oracle.com/cdn/common/building-blocks/blocks/adb/provision/provision-console.md"
         },
         {

@@ -22,8 +22,8 @@
 
       {
           "title": "Lab 1: Provision an ADB Instance",
-          "description": "Provisioning an Autonomous Database Instance",
-          "filename": "https://livelabs.oracle.com/cdn/common/building-blocks/blocks/adb/provision/provision-console.md"
+          "description": "Provisioning an Autonomous AI Database Instance",
+          "filename": "https://livelabs.oracle.com/cdn/database/db-26ai-fundamentals/database-setup/database-setup.md"
       },
       {
           "title": "Lab 2: Create and validate an RDF graph user in Graph Studio",

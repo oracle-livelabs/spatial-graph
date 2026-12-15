@@ -1,5 +1,5 @@
 {
-    "workshoptitle":"Analyze, Query, and Visualize Property Graphs with Oracle Database",
+    "workshoptitle":"Analyze, Query, and Visualize Property Graphs with Oracle AI Database",
     "help": "livelabs-help-sg_us@oracle.com",
     "include": {
      "adb-create-user.md":"https://livelabs.oracle.com/cdn/common/building-blocks/tasks/adb/create-user.md",
@@ -25,8 +25,8 @@
             "filename":"https://livelabs.oracle.com/cdn/common/labs/generate-ssh-key/generate-ssh-keys.md"
         },
         {
-            "title": "Lab 2: Create an Autonomous Database",
-            "description":"Setup an Always Free autonomous database instance",
+            "title": "Lab 2: Create an Autonomous AI Database",
+            "description":"Setup an Always Free autonomous AI database instance",
             "filename":"https://livelabs.oracle.com/cdn/common/building-blocks/blocks/adb/provision/provision-console.md"
         },
         {

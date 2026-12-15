@@ -23,7 +23,7 @@ In this lab, you will:
 
 ## Task 1: Open SQL Worksheet
 
-1. On your reservation page, click **View Login Info**. Copy the **SQL Worksheet URL**, the database user `F1_ANALYST`, and its password.
+1. On your reservation page, click **View Login Info**. Click **Open Link** on the SQL Worksheet URL, and copy the database user `F1_ANALYST`, and its password.
 
     ![LiveLabs reservation page with View Login Info and SQL Worksheet highlighted; private values obscured](images/01-view-login-info-highlighted-1280.png)
 

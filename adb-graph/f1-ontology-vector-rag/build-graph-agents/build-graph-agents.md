@@ -726,9 +726,9 @@ You may now **proceed to the next lab**.
 ## Learn More
 
 - [DBMS\_CLOUD\_AI\_AGENT package](https://docs.oracle.com/en/cloud/paas/autonomous-database/serverless/adbsb/dbms-cloud-ai-agent-package.html)
-- [SEM\_APIS.UPDATE\_RDF\_GRAPH](https://docs.oracle.com/en/database/oracle/oracle-database/26/rdfrm/SEM_APIS-reference.html)
+- [SEM\_APIS.UPDATE\_RDF\_GRAPH](https://docs.oracle.com/en/database/oracle/oracle-database/26/rdfrm/sem_apis-update_rdf_graph.html#format)
 
 ## Acknowledgements
 
 * **Author** - Ramu Murakami Gutierrez, Denise Myrick, Shreya Pandey, Matthew Perry
-* **Last Updated By/Date** - Ramu Murakami Gutierrez, September 2026
+* **Last Updated By/Date** - Ramu Murakami Gutierrez, December 2026
