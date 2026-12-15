@@ -2,7 +2,7 @@
 
 ## Introduction
 
-In this lab, you get to know the LANL dataset and sign in to your Autonomous AI Database. You then look at the tables that hold the events.
+58 days of network activity, 1.6 billion events, and only 749 of them belong to known compromises. Before you build graphs, you get to know this haystack. You learn how LANL captured the data. Then you sign in to your Autonomous AI Database and look at the tables that hold the events.
 
 Estimated Time: 10 minutes
 
@@ -17,7 +17,15 @@ In this lab, you will:
 
 ## About the Dataset
 
-The dataset holds de-identified event data from the internal computer network of Los Alamos National Laboratory (LANL). LANL replaced every user, computer, process, and port with a code, and it uses the same code in every file. `U147` is the same user and `C625` the same computer wherever they appear. Well-known system accounts keep their real names, such as `SYSTEM` and `Local Service`. So do well-known ports, such as `80` and `443`. LANL also hides the real dates: time starts at `1` and counts in seconds.
+The dataset holds de-identified event data from the internal computer network of Los Alamos National Laboratory (LANL). LANL hid the real names and dates like this:
+
+| What LANL changed | How | Example |
+| --- | --- | --- |
+| Users, computers, processes, and ports | Replaced with a code. The same code appears in every file. | `U147` is the same user and `C625` the same computer wherever they appear. |
+| Well-known system accounts | Kept their real names. | `SYSTEM`, `Local Service` |
+| Well-known ports | Kept their real numbers. | `80`, `443` |
+| Dates | Replaced with a counter that starts at `1` and counts in seconds. | `147285` |
+{: title="How LANL de-identified the data"}
 
 ### How LANL Captured the Data
 
@@ -35,7 +43,7 @@ Each file holds one event per line, with comma-delimited values. A question mark
 
 ![Share of events per file, from auth with 63.8 percent to redteam with 749 events, and the record layout of each file with an example line](images/lanl-five-files.svg " ")
 
-**Join keys across files:** `U123` is the same user and `C123` the same computer in every file. Users and computers become graph vertices, and events become edges.
+> **Key idea:** `U123` is the same user and `C123` the same computer in every file. These IDs join the files. Users and computers become graph vertices, and events become edges.
 
 Source: formats, examples, and sizes come from the [LANL dataset page](https://csr.lanl.gov/data/cyber1/). Event counts per file come from A. D. Kent, LANL 2015, and add up to 1,648,275,307.
 
@@ -51,14 +59,21 @@ The values in this diagram come from `redteam.txt`: 749 compromise events, 104 u
 
 ![Red team pattern with stolen accounts that fan out from four beachhead computers to 301 targets, one stolen account in action, red team events per day, a comparison of regular and red team behavior, and how a red team line maps to an auth event](images/lanl-red-team-data-flows.svg " ")
 
-Only these 749 authentication events carry a label. The process, DNS, and network flow events around them share the same hosts and minutes, but they carry no label. Finding them is the job of the graph analysis.
+> **Key idea:** Only these 749 authentication events carry a label. The process, DNS, and network flow events around them share the same hosts and minutes, but they carry no label. Finding them is the job of the graph analysis.
 
 ### Explaining List of Values
 
-The `AUTH_TYPE` column names the authentication package that handled the event. An authentication package is the Windows component that checks the credentials and applies a security protocol.
-The `LOGON_TYPE` column tells how the account logged on, for example at the keyboard or over the network.
-The `AUTH_ORIENTATION` column tells which step of the authentication the event records.
-The `SUCCESS_FAILURE` column tells whether the attempt succeeded.
+Four columns of the `AUTH` table hold coded values:
+
+| Column | What it tells you |
+| --- | --- |
+| `AUTH_TYPE` | The authentication package that handled the event. An authentication package is the Windows component that checks the credentials and applies a security protocol. |
+| `LOGON_TYPE` | How the account logged on, for example at the keyboard or over the network. |
+| `AUTH_ORIENTATION` | Which step of the authentication the event records. |
+| `SUCCESS_FAILURE` | Whether the attempt succeeded. |
+{: title="Coded columns of the AUTH table"}
+
+The values mean the following:
 
 | Table | Column | Value | Meaning |
 | --- | --- | --- | --- |
@@ -89,6 +104,7 @@ The `SUCCESS_FAILURE` column tells whether the attempt succeeded.
 | `AUTH` | `AUTH_ORIENTATION` | `TGT` | Kerberos ticket-granting ticket request. A domain controller issues the ticket that the account then uses to request service tickets. |
 | `AUTH` | `SUCCESS_FAILURE` | `Fail` | The authentication attempt failed. LANL kept failed events only for users who also have at least one successful authentication in the data. |
 | `AUTH` | `SUCCESS_FAILURE` | `Success` | The authentication attempt succeeded. |
+{: title="Values of the coded AUTH columns"}
 
 ### Why NTLM Matters
 
@@ -96,7 +112,7 @@ NTLM is the older Windows authentication protocol. Kerberos replaced it as the d
 
 Intruders favor NTLM because it accepts a password hash as proof of identity. An attacker who steals a hash on one computer can log on to other computers without knowing the password. This technique, called pass-the-hash, is a standard way to move from computer to computer inside a network. In the `AUTH` table, it typically shows up as a network logon: `LOGON_TYPE` holds `Network` and `AUTH_TYPE` holds `NTLM`.
 
-An NTLM event alone does not prove an attack. Legitimate software uses NTLM every day, and a single malicious event looks like a legitimate one. The difference lies in the pattern: one source computer, many accounts, and many new targets in a short time. A graph shows this pattern directly.
+> **Key idea:** An NTLM event alone does not prove an attack. Legitimate software uses NTLM every day, and a single malicious event looks like a legitimate one. The difference lies in the pattern: one source computer, many accounts, and many new targets in a short time. A graph shows this pattern directly.
 
 The `AUTH` table in your sandbox holds 113,069,480 events:
 
@@ -108,6 +124,7 @@ The `AUTH` table in your sandbox holds 113,069,480 events:
 | `Negotiate` | 2,607,146 | 2.3 % |
 | All values that start with `MICROSOFT_` | 172,270 | 0.2 % |
 | All other values | 371 | < 0.1 % |
+{: title="Authentication types in your sandbox"}
 
 A filter on `NTLM` still leaves more than 5.6 million events. That is the haystack. In the labs, you use the graph to find the needle.
 
@@ -127,6 +144,7 @@ All event tables start at time `147285`, one hour before the first red team even
 | `FLOWS` | 31,611,295 | 24.3 % | 147285 to 3126928 | 2 to 37 |
 | `DNS` | 11,554,412 | 28.3 % | 147285 to 3308396 | 2 to 39 |
 | `REDTEAM` | 749 | 100 % | 150885 to 2557047 | 2 to 30 |
+{: title="Event tables in your sandbox"}
 
 The `ID` column numbers the lines of the original file. An empty value (`NULL`) replaces the question mark. The `AUTH` table also has a `REDTEAM` column. It holds `1` for each authentication event that matches a line in `REDTEAM`, and `0` for all other events.
 
@@ -194,6 +212,8 @@ The `ID` column numbers the lines of the original file. An empty value (`NULL`) 
     ```
 
     The `AUTH` columns add what `REDTEAM` leaves out, such as the authentication type and the outcome. The `REDTEAM` column holds `1` in every row.
+
+You may now **proceed to the next lab**.
 
 ## Learn More
 

@@ -15,7 +15,7 @@
       "filename": "../../about-cyber-threat/about-cyber-threat.md"
     },
     {
-      "title": "Exploring the Dataset",
+      "title": "Lab 0: Exploring the Dataset",
       "description": "Connect to the Autonomous AI Database and explore the cyber-security dataset.",
       "type": "livelabs",
       "filename": "../../explore-dataset/explore-dataset.md"
@@ -27,16 +27,16 @@
       "filename": "../../create-property-graphs/create-property-graphs.md"
     },
     {
-      "title": "Lab 2: Analyze the Cyber Threat Graphs",
-      "description": "Import and run the Graph Studio notebooks that analyze the cyber threat graphs.",
-      "type": "livelabs",
-      "filename": "../../analyze-graphs/analyze-graphs.md"
-    },
-    {
-      "title": "Lab 3: Visualize the Cyber Threat Graphs",
+      "title": "Lab 2: Visualize the Cyber Threat Graphs",
       "description": "Open JupyterLab and visualize the cyber threat graphs with Ogma.",
       "type": "livelabs",
       "filename": "../../visualize-with-ogma/visualize-with-ogma.md"
+    },
+    {
+      "title": "Lab 3: Analyze the Cyber Threat Graphs",
+      "description": "Import and run the Graph Studio notebooks that analyze the cyber threat graphs.",
+      "type": "livelabs",
+      "filename": "../../analyze-graphs/analyze-graphs.md"
     },
     {
       "title": "Need Help?",

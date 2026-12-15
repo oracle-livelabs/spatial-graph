@@ -2,20 +2,21 @@
 
 ## Introduction
 
-In this lab, you investigate one red team campaign in the LANL data with three Graph Studio notebooks. Each notebook covers one cyber threat scenario and looks at the campaign from a different angle:
+In Lab 2, you saw the attack paths. Now you measure them. In this lab, you investigate one red team campaign in the LANL data with three Graph Studio notebooks. Each notebook covers one cyber threat scenario and looks at the campaign from a different angle:
 
 | Scenario | Notebook | Question |
 | --- | --- | --- |
 | 1: Credential Theft | `13-cyber_threat_scenario_credential_theft.dsnb` | Whose credentials were stolen, and from which computer were they used? |
 | 2: Lateral Pivot | `14-cyber_threat_scenario_lateral_pivot.dsnb` | Which computer did the attacker reuse as a beachhead, and how far did it reach? |
 | 3: Credential Hopping | `15-cyber_threat_scenario_credential_hopping.dsnb` | Where did the attacker move next, hop after hop, and with which accounts? |
+{: title="Three scenarios, three notebooks"}
 
 The notebooks combine two graph techniques:
 
 - **Graph pattern matching.** SQL queries with the `GRAPH_TABLE` operator match paths in the property graphs from Lab 1. For example, the pattern `(u IS user_domain) -[e IS auth_src_authenticated]-> (c IS computer)` links each account to the computer that used its credentials.
 - **Graph algorithms.** The `DBMS_OGA.PAGERANK` function computes how central each computer is in the network. The notebooks use the scores to judge the impact of a compromise.
 
-Each notebook compares its results with the known compromise events in the ground-truth graph. That comparison shows how many known compromises a pattern catches and which unlabeled computers deserve a closer look.
+> **Key idea:** Each notebook compares its results with the known compromise events in the ground-truth graph. That comparison shows how many known compromises a pattern catches and which unlabeled computers deserve a closer look.
 
 Estimated Time: 60 minutes
 
@@ -35,7 +36,16 @@ This lab assumes you have:
 
 - Completed Lab 1: Create the Cyber Threat Graphs. The notebooks query `LANL_CYBER_GRAPH` and `LANL_GROUND_TRUTH_GRAPH`.
 
-> **Note:** Some queries run for several minutes. The longest one computes PageRank for every computer and takes about 18 minutes. Run the notebooks in the order 13, 14, 15: the first notebook stores the PageRank scores in a table, and the next two notebooks reuse it.
+Some queries run for several minutes:
+
+| Notebook | Long-running step | Run time |
+| --- | --- | --- |
+| Credential Theft | Step 6a computes PageRank for every computer and stores the scores. | About 18 minutes |
+| Lateral Pivot | Step 5 follows the connections of `C17693` over two hops. | About 6 minutes |
+| Credential Hopping | Step 3a compares the targets of each victim before and after its compromise. | About 13 minutes |
+{: title="Long-running steps"}
+
+> **Note:** Run the notebooks in the order 13, 14, 15. The first notebook stores the PageRank scores in a table, and the next two notebooks reuse it.
 
 ## Task 1: Download the Notebooks
 

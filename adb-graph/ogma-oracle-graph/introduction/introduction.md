@@ -2,43 +2,53 @@
 
 ## About This Workshop
 
-Connected data hides patterns that rows and columns do not show: which account logs on to which computer, or how far an intruder spreads through a network. In this workshop, you model relational tables as SQL property graphs in Oracle Autonomous AI Database. You query the graphs with SQL/PGQ, analyze them in Graph Studio, and explore them visually with Linkurious Ogma.
+Intruders hide in plain sight. The LANL dataset records 58 days of activity on a corporate network: more than 1.6 billion events. Only 749 of them belong to known compromises. A graph connects accounts and computers, so the paths of an intruder stand out. You hunt for these paths with SQL property graphs in Oracle Autonomous AI Database and with Linkurious Ogma.
 
-You work in a LiveLabs Sandbox. LiveLabs prepares it with the database, the dataset, and JupyterLab already installed. You spend your time on graphs, not on setup.
+<!-- PLACEHOLDER: replace images/workshop-journey.svg with the final graphic and update the alt text. -->
+![Workshop journey in four steps: security events in tables, property graphs with accounts and computers as vertices, attack paths explored with Linkurious Ogma, and pattern matching and PageRank in Graph Studio](images/workshop-journey.svg " ")
 
 Estimated Workshop Time: 1 hour
 
-### Watch the Video
+### Preview the Result
 
-The video shows where the workshop leads: an Ogma visualization of the stolen credentials in the LANL data. Ogma groups the victim computers by the attacker identity that reached them. It switches between a force and a hierarchical layout and replays the logons on a timeline. The video has no sound.
+This short clip shows where the workshop leads: an Ogma view of the stolen credentials in the LANL data. Ogma groups the victim computers by the attacker identity that reached them and replays the logons on a timeline. The clip has no sound.
 
-[Ogma visualization of the stolen credentials in the LANL data](video:../../introduction/images/ogma-demo-stolen-credentials.mp4:medium)
+[Ogma visualization of the stolen credentials in the LANL data](video:https://oracle-livelabs.github.io/spatial-graph/adb-graph/ogma-oracle-graph/introduction/images/ogma-demo-stolen-credentials.mp4:medium)
 
 ### Objectives
 
-In this workshop, you will:
+In this workshop, you follow this path:
 
-- Learn how intruders hide in regular network activity.
-- Connect to an Oracle Autonomous AI Database and explore the LANL cyber-security dataset.
-- Create property graphs from the security event records.
-- Analyze the graphs with notebooks in Graph Studio.
-- Visualize and explore the graphs with Linkurious Ogma in JupyterLab.
+| Lab | What You Do | Where |
+| --- | --- | --- |
+| About the Cyber Threat | Learn how intruders hide in regular network activity. | Reading only |
+| Lab 0: Exploring the Dataset | Explore the LANL event tables with SQL. | Database Actions |
+| Lab 1: Create the Cyber Threat Graphs | Create two SQL property graphs on top of the event tables. | SQL Worksheet |
+| Lab 2: Visualize the Cyber Threat Graphs | Explore the attack paths interactively. | Linkurious Ogma in JupyterLab |
+| Lab 3: Analyze the Cyber Threat Graphs | Investigate three threat scenarios with graph pattern matching and PageRank. | Graph Studio |
+{: title="Your path through the workshop"}
 
-### About SQL Property Graphs
+### Key Concepts
 
-A SQL property graph is a schema object that maps existing tables to vertices and edges. It stores only metadata, not data. Graph queries therefore always see current table data and use the same security, transactions, and indexes as the tables. You query a SQL property graph with the `GRAPH_TABLE` operator from the SQL:2023 standard (SQL/PGQ).
-
-### About Linkurious Ogma
-
-Ogma is a JavaScript library from Linkurious for interactive graph visualization. It renders large graphs in the browser and provides APIs for layouts, styling, and interaction. In this workshop, you use Ogma from notebooks in JupyterLab.
+| Concept | What It Is |
+| --- | --- |
+| SQL property graph | A schema object that maps existing tables to vertices and edges. It stores only metadata, so graph queries always see the current table data. |
+| SQL/PGQ and `GRAPH_TABLE` | The graph query syntax of the SQL:2023 standard. You match paths, such as account to computer to computer, inside a SQL statement. |
+| Database Actions | The browser-based tool set of Autonomous AI Database. Its Launchpad opens tools such as SQL Developer Web and Graph Studio, with no client software to install. |
+| SQL Developer Web | The SQL client in Database Actions. Its SQL Worksheet runs SQL statements and scripts in the browser. |
+| Graph Studio | The graph tool of Autonomous AI Database. Its notebooks combine queries, graph algorithms, and visualizations. |
+| Linkurious Ogma | A JavaScript library for interactive graph visualization. You use it from notebooks in JupyterLab. |
+{: title="Key concepts"}
 
 ### What Is Already Set Up for You
 
-Your LiveLabs sandbox reservation prepares the environment before you start:
+Your LiveLabs sandbox reservation prepares everything before you start, so you spend your time on graphs, not on setup:
 
-- An Oracle Autonomous AI Database 26ai.
-- The database user `GRAPHUSER` with the LANL tables loaded.
-- A JupyterLab environment.
+- An Oracle Autonomous AI Database 26ai. It provides its tools in the browser through Database Actions, including SQL Developer Web and Graph Studio.
+- The database user `GRAPHUSER`, with the LANL tables loaded.
+- A JupyterLab environment with a set of Jupyter notebooks.
+
+You find all URLs and passwords under **View Login Info** on your reservation page.
 
 ### Prerequisites
 
@@ -47,6 +57,8 @@ This workshop assumes you have:
 - A LiveLabs sandbox reservation for this workshop.
 - Basic SQL skills.
 - Optional: basic familiarity with JavaScript, to follow the Ogma code.
+
+You may now **proceed to the next lab**.
 
 ## Learn More
 

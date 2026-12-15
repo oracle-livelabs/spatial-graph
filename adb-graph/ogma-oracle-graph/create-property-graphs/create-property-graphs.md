@@ -2,12 +2,15 @@
 
 ## Introduction
 
-In this lab, you create two SQL property graphs on top of the LANL tables. Your sandbox already contains the five event tables and the three entity tables that the graphs use.
+Rows in a table do not show who connects to whom. A graph does. In this lab, you turn the LANL tables into two SQL property graphs. Your sandbox already contains the five event tables and the three entity tables that the graphs use.
 
-- The **ground-truth graph** holds only the known compromise events from the authorized security exercise. It tells you what the intruders actually did.
-- The **cyber graph** connects the authentication, DNS, network flow, and process events. It shows all activity on the network, regular and malicious.
+| Graph | Built from | What it shows |
+| --- | --- | --- |
+| Ground-truth graph | The known compromise events from the authorized security exercise | What the intruders actually did |
+| Cyber graph | The authentication, DNS, network flow, and process events | All activity on the network, regular and malicious |
+{: title="The two cyber threat graphs"}
 
-A property graph does not copy any data. It defines how table rows form vertices and edges. You can then query the tables as a graph.
+> **Key idea:** A property graph does not copy any data. It defines how table rows form vertices and edges. You can then query the tables as a graph.
 
 Estimated Time: 10 minutes
 
@@ -52,6 +55,7 @@ Both graphs share the same three vertex tables:
 | `user_domain` | `USER_DOMAIN` | An account, written as user@domain |
 | `computer` | `COMPUTER` | A desktop, server, or other host |
 | `process` | `PROCESS` | A program that runs on a computer |
+{: title="Vertex tables of both graphs"}
 
 The edges come from the event tables. One event table can feed more than one edge table. For example, one `AUTH` row produces three edges. The first links the source account to the source computer. The second links the destination account to the destination computer. The third links the two computers.
 
@@ -171,6 +175,7 @@ The edges come from the event tables. One event table can feed more than one edg
     | `auth_src_authenticated` | `AUTH` | Source account | Source computer |
     | `auth_dst_authenticated` | `AUTH` | Destination account | Destination computer |
     | `auth_connected` | `AUTH` | Source computer | Destination computer |
+    {: title="Edge labels of the cyber graph"}
 
     The `AUTH` edges keep the `redteam` property. It marks the authentication events that belong to the security exercise.
 
@@ -202,7 +207,9 @@ The edges come from the event tables. One event table can feed more than one edg
 
     The count matches the number of rows in the `REDTEAM` table.
 
-You can also download the complete script: [create-graphs.sql](files/create-graphs.sql).
+You can also download the complete script: [create-graphs.sql](files/create-graphs.sql?download=1).
+
+You may now **proceed to the next lab**.
 
 ## Learn More
 
