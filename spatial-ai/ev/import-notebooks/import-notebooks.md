@@ -22,91 +22,104 @@ Estimated Lab Time: 5 minutes
 
 1. Click View Login Info to access your reservation information.
 
-   ![View login info](images/view-login-info.png)
+    ![View login info](images/view-login-info.png)
 
 2. Note the database user and password at the bottom. Then click the link for the OML UI.
 
-  ![Reservation info](images/reservation-information.png)
+    ![Reservation info](images/reservation-information-new.png)
 
 3. Sign into the OML UI using the database user and password in your reservation information.
 
-  ![OML UI sign in](images/omluser-signin.png)
+    ![OML UI sign in](images/omluser-signin-new.png)
 
 ## Task 2: Work with OML Notebooks
 
 1. From OML user interface home page, click the link for Notebooks.
 
-  ![OML UI sign in](images/oml-homepage.png)
+    ![OML UI sign in](images/oml-homepage-new.png)
 
 2. Click the **Create** link to create a new notebook.
 
-     ![Create notebook](images/create-notebook-a.png)
+    ![Create notebook](images/create-notebook-a.png)
 
-   When prompted, enter the name **Testing** and click OK.
+    When prompted, enter the name **Testing** and click OK.
 
-      ![Create notebook](images/create-notebook-b.png)
+    ![Create notebook](images/create-notebook-b.png)
 
 3. Hover your mouse above or below the empty paragraph to display buttons for creating a new paragraph. Click on the markdown icon to add a markdown paragraph.
 
-      ![Markdown paragraph](images/md-paragraph-a.png)
+    ![Markdown paragraph](images/md-paragraph-a.png)
 
 4. In the markdown paragraph, add a new line, enter the following command, and click the run icon.
 
-   ![Markdown paragraph](images/md-paragraph-b.png)
+    ```
+    #### Hello World!
+    ```
+
+    ![Markdown paragraph](images/md-paragraph-b-new.png)
 
 5. Hover your mouse below the markdown paragraph to display buttons for creating a new paragraph. Click on the Python icon to add a Python paragraph.
 
-      ![Python paragraph](images/py-paragraph-a.png)
+    ![Python paragraph](images/py-paragraph-a.png)
 
 6. In the Python paragraph, add a new line, enter the following commands, and then click the run icon. This loads the OML Python library and verifies connectivity to your database.
 
-     ![Python paragraph](images/py-paragraph-b.png)
+    ```python
+    import oml
+    oml.isconnected()
+    ```
+
+    ![Python paragraph](images/py-paragraph-b-new.png)
 
 7. Hover your mouse below the Python paragraph to display buttons for creating a new paragraph. Click on the SQL icon to add a SQL paragraph.
 
-      ![SQL paragraph](images/sql-paragraph-a.png)
+    ![SQL paragraph](images/sql-paragraph-a.png)
 
 8. In the SQL paragraph, add a new line, enter the following command, and then click the run icon. This verifies SQL access by running a query that counts the objects in your database schema.
 
-       ![SQL paragraph](images/sql-paragraph-b.png)
+    ```sql
+    select count(*) from user_objects
+    ```
+
+    ![SQL paragraph](images/sql-paragraph-b-new.png)
 
 9. You can clear all results and run all paragraphs using the erasure and play buttons in the top button bars.
 
-       ![Clear/run all paragraph](images/clear-run-all-paragraphs.png)
+    ![Clear/run all paragraph](images/clear-run-all-paragraphs.png)
 
 10. To navigate back to the Notebooks page, Click the icon to open the main navigation panel and then click **Notebooks**.
 
-       ![Navigate to Notebooks](images/nav-to-notebooks.png)
+    ![Navigate to Notebooks](images/nav-to-notebooks-new.png)
 
 11. You can now delete the test notebook. Select the notebook with the checkbox and click **Delete**.
 
-       ![Delete notebook](images/del-test-notebook-a.png)
+    ![Delete notebook](images/del-test-notebook-a-new.png)
 
-  When prompted click OK.
+    When prompted click OK.
 
-       ![Delete notebook](images/del-test-notebook-b.png)
+    ![Delete notebook](images/del-test-notebook-b-new.png)
 
 ## Task 3: Import pre-built notebooks
 
-1. Click [**here**](https://objectstorage.us-ashburn-1.oraclecloud.com/p/7SzTWw-b4Yeg6CSktyyMNZmag67SnNSWWR2j6ntcOaihhFkNKtIxeVV70R00WCJJ/n/oradbclouducm/b/spatial_ml_algorithms/o/oml-notebooks.zip) to download the file OML notebooks containing pre-built notebooks. Then unzip the file.
+1. Click [**here**](https://github.com/karinpatenge/demos/raw/main/spatial/spatial-ai/notebooks/oml4py/vector/oml-notebooks.zip) to download the file OML notebooks containing pre-built notebooks. Then unzip the file.
 
-       ![Download notebooks](images/download-notebooks.png)
+    ![Download notebooks](images/download-notebooks.png)
 
-1. Return to the OML Notebooks page and click **Import**
-    
-       ![Import notebooks](images/import-notebooks.png)
+2. Return to the OML Notebooks page and click **Import**.
 
-2. Select all the notebooks unzipped in step 1, and click Open or OK depending on your platform.
+    ![Import notebooks](images/import-notebooks.png)
 
-       ![Import notebooks](images/select-notebooks.png)
+3. Select all the notebooks unzipped in step 1, and click Open or OK depending on your platform.
 
-3. Verify all notebooks are imported. If truncated, you can see the full notebook name in a tooltip by hovering your mouse over the notebook name.
+    ![Import notebooks](images/select-notebooks.png)
 
-       ![Verify notebooks](images/verify-notebooks.png)
+4. Verify all notebooks are imported. If truncated, you can see the full notebook name in a tooltip by hovering your mouse over the notebook name.
 
-   OML notebooks allow selecting a service level. The pre-built notebooks for this workshop are configured to use the **Low** service level. You should leave this setting as-is. Do not switch to a different service level.
+    ![Verify notebooks](images/verify-notebooks-new.png)
 
-       ![Service level low](images/service-level-low.png)
+    OML notebooks allow selecting a service level. The pre-built notebooks for this workshop are configured to use the **Low** service level. You should leave this setting as-is. Do not switch to a different service level.
+
+    ![Service level low](images/service-level-low-new.png)
 
    The pre-built notebooks begin with paragraphs that import required libraries. The following summarizes the libraries that will be used:
 
@@ -126,4 +139,4 @@ Estimated Lab Time: 5 minutes
 ## Acknowledgements
 
 * **Author** - David Lapp, Product Manager
-* **Last Updated By/Date**  - Denise Myrick, Oracle Database Product Manager, October 2025
+* **Last Updated By/Date** - Karin Patenge, Oracle AI Database Product Management, Spatial and Graph, December 2026
