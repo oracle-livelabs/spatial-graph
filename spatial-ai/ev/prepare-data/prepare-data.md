@@ -23,11 +23,11 @@ To open a prebuilt notebook, navigate to the Notebooks page and click on the not
 
 Open the notebook **Lab 3 - Prepare data**.
 
-   ![Navigate to Notebooks page](images/lab-3-notebook.png)
+   ![Navigate to Notebooks page](images/lab-3-notebook-new.png)
 
 You may either run all paragraphs by clicking the play icon at the top, or run individually by moving your mouse into a paragraph and clicking the play button in the paragraph.
 
-   ![Run options](images/run-options.png)  
+   ![Run options](images/run-options-new.png)  
 
 ## Task 1: Import libraries and configure settings
 
@@ -35,7 +35,7 @@ You may either run all paragraphs by clicking the play icon at the top, or run i
 
    Scroll down to the beginning of Task 1 or jump directly to the paragraph.
 
-   ![Lab 3 Task 1](images/lab3-task1-v2.png)  
+   ![Lab 3 Task 1](images/lab3-task1-new.png)  
 
 ## Task 2: Join EV and demographics data to zip code spatial data
 
@@ -43,7 +43,7 @@ You may either run all paragraphs by clicking the play icon at the top, or run i
 
    Scroll down to the beginning of Task 2 or jump directly to the paragraph.
 
-   ![Lab 3 Task 2](images/lab3-task2-v2.png)
+   ![Lab 3 Task 2](images/lab3-task2-new.png)
 
 ## Task 3: Fill missing values using spatial algorithm
 
@@ -51,7 +51,7 @@ You may either run all paragraphs by clicking the play icon at the top, or run i
 
    Scroll down to the beginning of Task 3 or jump directly to the paragraph.
 
-   ![Lab 3 Task 3](images/lab3-task3-v2.png)
+   ![Lab 3 Task 3](images/lab3-task3-new.png)
 
 ## Task 4: Engineer a new feature using spatial analysis
 
@@ -59,7 +59,7 @@ You may either run all paragraphs by clicking the play icon at the top, or run i
 
    Scroll down to the beginning of Task 4 or jump directly to the paragraph.
 
-   ![Lab 3 Task 4](images/lab3-task4-v2.png)
+   ![Lab 3 Task 4](images/lab3-task4-new.png)
 
 ## Task 5: Save prepared data to ADB
 
@@ -67,7 +67,7 @@ You may either run all paragraphs by clicking the play icon at the top, or run i
 
    Scroll down to the beginning of Task 5 or jump directly to the paragraph.
 
-   ![Lab 3 Task 5](images/lab3-task5-v2.png)
+   ![Lab 3 Task 5](images/lab3-task5-new.png)
 
 ## Learn More
 
@@ -77,4 +77,4 @@ You may either run all paragraphs by clicking the play icon at the top, or run i
 ## Acknowledgements
 
 * **Author** - David Lapp, Product Manager
-* **Last Updated By/Date**  - Denise Myrick, October 2025
+* **Last Updated By/Date** - Karin Patenge, Oracle AI Database Product Management, Spatial and Graph, December 2026
