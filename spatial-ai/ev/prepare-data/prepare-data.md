@@ -35,7 +35,7 @@ You may either run all paragraphs by clicking the play icon at the top, or run i
 
    Scroll down to the beginning of Task 1 or jump directly to the paragraph.
 
-    ![Lab 3 Task 1](images/lab3-task1-new.png)  
+    ![Lab 3 notebook at Task 1: Import libraries and configure settings](images/lab3-task1-new.png)  
 
 ## Task 2: Join EV and demographics data to zip code spatial data
 
@@ -43,7 +43,7 @@ You may either run all paragraphs by clicking the play icon at the top, or run i
 
    Scroll down to the beginning of Task 2 or jump directly to the paragraph.
 
-    ![Lab 3 Task 2](images/lab3-task2-new.png)
+    ![Lab 3 notebook at Task 2: Join EV and demographics data to zip code spatial data](images/lab3-task2-new.png)
 
 ## Task 3: Fill missing values using spatial algorithm
 
@@ -51,7 +51,7 @@ You may either run all paragraphs by clicking the play icon at the top, or run i
 
    Scroll down to the beginning of Task 3 or jump directly to the paragraph.
 
-    ![Lab 3 Task 3](images/lab3-task3-new.png)
+    ![Lab 3 notebook at Task 3: Fill missing values using spatial algorithm](images/lab3-task3-new.png)
 
 ## Task 4: Engineer a new feature using spatial analysis
 
@@ -59,7 +59,7 @@ You may either run all paragraphs by clicking the play icon at the top, or run i
 
    Scroll down to the beginning of Task 4 or jump directly to the paragraph.
 
-    ![Lab 3 Task 4](images/lab3-task4-new.png)
+    ![Lab 3 notebook at Task 4: Engineer a new feature using spatial analysis](images/lab3-task4-new.png)
 
 ## Task 5: Save prepared data to ADB
 
@@ -67,7 +67,9 @@ You may either run all paragraphs by clicking the play icon at the top, or run i
 
    Scroll down to the beginning of Task 5 or jump directly to the paragraph.
 
-    ![Lab 3 Task 5](images/lab3-task5-new.png)
+    ![Lab 3 notebook at Task 5: Save prepared data to ADB](images/lab3-task5-new.png)
+
+You may now **proceed to the next lab**.
 
 ## Learn More
 

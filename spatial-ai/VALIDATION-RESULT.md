@@ -74,3 +74,14 @@ Generated on 2026-12-16T16:27:53.767375+00:00
 - ✅ Lab 4 explains the p-value as significance of the residuals' spatial pattern, says an MI-error closer to 0 is better, and describes `lambda` as the spatial error coefficient, not an independent variable.
 - ✅ Saved Markdown outputs updated to match; `oml-notebooks.zip` rebuilt.
 
+## Self QA and PR checks (December 16, 2026)
+- ✅ Lab structure: every lab has a title, Introduction with Estimated Time, Objectives, Prerequisites, `## Task N: Title` headers, numbered and indented steps, and Acknowledgements.
+- ✅ Added "You may now **proceed to the next lab**." to the introduction and Labs 1-4 (not Lab 5, the last lab).
+- ✅ Manifest: Get Started follows Introduction (`cloud-login-livelabs2.md`, LiveLabs sandbox version); Need Help is last (`need-help-livelabs.md`); lab titles match the Markdown H1s; help address `livelabs-help-db_us@oracle.com`.
+- ✅ Filenames: all folders, Markdown files and images are lowercase with hyphens. Exception: this report (`VALIDATION-RESULT.md`), which should not go into the PR.
+- ✅ Alt text: all 48 image references have alt text; the 16 task screenshots and the OML home page now have descriptive alt text.
+- ✅ PR content: only Markdown, JSON, HTML and 48 PNG files (largest 324 KB). No binaries, install files, archives or files over 100 MB.
+- ✅ PAR links: all three datasets loaded in the Lab 2 test run on December 16, 2026.
+- ✅ Folder structure follows the sample workshop pattern (lab folders with `<lab>.md` and `images/`, `workshops/<variant>/manifest.json` + `index.html`), grouped under `ev/` with a workshop-specific introduction under `workshops/spatial-ai-ev/`.
+- ⚠️ `import-notebooks/images/reservation-information-new.png` shows the sandbox passwords (DB Admin and OMLUSER) in plain text.
+- ⚠️ To do in WMS: Workshop Details, Tags, Self QA Checklist form, screenshot uploads (filenames, alt-text sample, lint checker), PR link and github.io link.

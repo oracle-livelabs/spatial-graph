@@ -33,7 +33,7 @@ You may either run all paragraphs by clicking the play icon at the top, or run i
 
    Scroll down to the beginning of Task 1 or jump directly to the paragraph.
 
-    ![Lab 5 Task 1](images/lab5-task1-new.png)
+    ![Lab 5 notebook at Task 1: Drop tables](images/lab5-task1-new.png)
 
 ## Task 2: Delete spatial metadata
 
@@ -41,13 +41,13 @@ You may either run all paragraphs by clicking the play icon at the top, or run i
 
    Scroll down to the beginning of Task 2 or jump directly to the paragraph.
 
-    ![Lab 5 Task 2](images/lab5-task2-new.png)
+    ![Lab 5 notebook at Task 2: Delete spatial metadata](images/lab5-task2-new.png)
 
 ## Task 3: Delete pre-built notebooks
 
 1. Navigate to the Notebooks page, select all workshop notebooks, and click **Delete**.
 
-    ![Lab 5 Task 3](images/lab5-delete-notebooks.png)
+    ![Notebooks page with the workshop notebooks selected and Delete highlighted](images/lab5-delete-notebooks.png)
 
 ## Acknowledgements
 

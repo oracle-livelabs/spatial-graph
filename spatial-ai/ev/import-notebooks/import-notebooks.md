@@ -36,7 +36,7 @@ Estimated Time: 5 minutes
 
 1. From OML user interface home page, click the link for Notebooks.
 
-    ![OML UI sign in](images/oml-homepage-new.png)
+    ![OML user interface home page with Notebooks highlighted](images/oml-homepage-new.png)
 
 2. Click the **Create** link to create a new notebook.
 
@@ -131,6 +131,8 @@ Estimated Time: 5 minutes
 * [**geopandas**](https://geopandas.org) adds spatial data capabilities to pandas
 * [**sklearn**](https://scikit-learn.org) provides machine learning
 * [**matplotlib**](https://matplotlib.org/) provides visualizations
+
+You may now **proceed to the next lab**.
 
 ## Learn More
 

@@ -34,7 +34,7 @@ You may either run all paragraphs by clicking the play icon at the top, or run i
 
    Scroll down to Task 1.
 
-    ![Lab 2 Task 1](images/lab2-task1-new.png)  
+    ![Lab 2 notebook at Task 1: Import libraries and configure settings](images/lab2-task1-new.png)  
 
 ## Task 2: Load data from Object Storage to ADB
 
@@ -42,7 +42,7 @@ You may either run all paragraphs by clicking the play icon at the top, or run i
 
    Scroll down to the beginning of Task 2 or jump directly to the paragraph.
 
-    ![Lab 2 Task 2](images/lab2-task2-new.png)  
+    ![Lab 2 notebook at Task 2: Load data from Object Storage to ADB](images/lab2-task2-new.png)  
 
 ## Task 3: Create proxy data frames and explore data
 
@@ -50,7 +50,9 @@ You may either run all paragraphs by clicking the play icon at the top, or run i
 
    Scroll down to the beginning of Task 3 or jump directly to the paragraph.
 
-    ![Lab 2 Task 3](images/lab2-task3-new.png)  
+    ![Lab 2 notebook at Task 3: Create proxy data frames and explore data](images/lab2-task3-new.png)  
+
+You may now **proceed to the next lab**.
 
 ## Learn More
 

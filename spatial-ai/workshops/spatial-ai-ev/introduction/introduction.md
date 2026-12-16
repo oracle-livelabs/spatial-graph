@@ -20,6 +20,8 @@ OML4Py Spatial AI provides specialized machine learning algorithms that incorpor
 - A LiveLabs reservation for this workshop, which provides the Oracle Cloud environment
 - Basic knowledge of Python and machine learning concepts
 
+You may now **proceed to the next lab**.
+
 ## Learn More
 
 - [Autonomous AI Database Serverless - Get Started](https://docs.oracle.com/en/cloud/paas/autonomous-database/serverless/index.html)
