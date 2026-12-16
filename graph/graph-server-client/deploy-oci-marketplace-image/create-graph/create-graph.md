@@ -39,7 +39,7 @@ Start the Python client (OPG4PY shell) on the Graph Server compute instance to c
 
 ```sh
 <copy>
-opg4py -b http://<public_ip_for_compute>:7007 -u customer_360
+opg4py -b https://localhost:7007 -u customer_360
 </copy>
 ```
 
@@ -49,7 +49,7 @@ You should see the following if the client shell starts up successfully.
 <copy>
 password:
 
-Oracle Graph Server Shell 24.2.0
+Oracle Graph Server Shell 26.4.1
 >>>
 </copy>
 ```
@@ -215,5 +215,5 @@ You may now proceed to the next lab.
 ## Acknowledgements
 
 - **Author** - Jayant Sharma
-- **Contributors** - Arabella Yao, Jenny Tsai, Ryota Yamanaka, Karin Patenge
-- **Last Updated By/Date** - Ramu Murakami Gutierrez, Product Manager 2025
+- **Contributors** - Arabella Yao, Jenny Tsai, Ryota Yamanaka, Karin Patenge, Ramu Murakami Gutierrez
+- **Last Updated By/Date** - Denise Myrick, Spatial and Graph Product Manager, December 2026

@@ -57,9 +57,9 @@ You should see a graph similar to the screenshot below.
 
 ## Task 3: Add highlights
 
-Now let's add some labels and other visual context. These are known as highlights. Click [here](https://objectstorage.us-ashburn-1.oraclecloud.com/p/4Au3jJ-t8Wtw3LWyYsDMqQk2FdlXDvXCb1MYRS0J6P4QS-GCrv2YNOolWdtFMLZq/n/c4u04/b/livelabsfiles/o/data-management-library-files/highlights.json.zip) to download a zip file, highlights.json.zip. Unzip this file and note where it is unzipped.
+Now let's add some labels and other visual context. These are known as highlights. Click [here](https://c4u02.objectstorage.us-ashburn-1.oci.customer-oci.com/p/9DEArLjsgbKXuJgQtSG95E8hMXRFtxgHR8jiHbqz4HgyVYXVnSo0SC_s-zq5CJA3/n/c4u02/b/hosted-files/o/highlights.json) to download the file.
 
-Click on the Load button under **Settings** (on the right side of the screen). Browse to the appropriate folder and choose the file and click Open to load that.
+Click on the Elipse button (on the right side of the screen) then select **Import Visualization Settings**. Browse to the appropriate folder and choose the file and click Open to load that.
 
 ![highlights-1](images/highlights-1_2.png)
 
@@ -156,5 +156,5 @@ The graph should now look like
 ## Acknowledgements
 
 - **Author** - Jayant Sharma
-- **Contributors** - Arabella Yao, Jenny Tsai
-- **Last Updated By/Date** - Ramu Murakami Gutierrez, Oracle Database Product Management Spatial and Graph, July 2024
+- **Contributors** - Arabella Yao, Jenny Tsai, Ramu Murakami Gutierrez
+- **Last Updated By/Date** - Denise Myrick, Oracle Database Product Management Spatial and Graph, December 2026

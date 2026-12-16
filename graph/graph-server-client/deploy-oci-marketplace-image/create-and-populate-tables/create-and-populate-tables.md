@@ -32,17 +32,17 @@ To ensure a clean slate, drop any existing tables. Copy, paste, and execute the 
 
 ```sql
 <copy>
-DROP TABLE account;
-DROP TABLE customer;
-DROP TABLE merchant;
-DROP TABLE owned_by;
-DROP TABLE parent_of;
-DROP TABLE purchased;
-DROP TABLE transfer;
+DROP TABLE IF EXISTS account;
+DROP TABLE IF EXISTS customer;
+DROP TABLE IF EXISTS merchant;
+DROP TABLE IF EXISTS owned_by;
+DROP TABLE IF EXISTS parent_of;
+DROP TABLE IF EXISTS purchased;
+DROP TABLE IF EXISTS transfer;
 </copy>
 ```
 
-![drop-table](images/drop-table_2.png)
+![drop-table](images/drop-table-2.png)
 
 ## Task 3: Create and populate the `ACCOUNT` table
 
@@ -194,5 +194,5 @@ You may now proceed to the next lab.
 ## Acknowledgements
 
 - **Author** - Jayant Sharma, Product Manager, Spatial and Graph
-- **Contributors** - Jenny Tsai, Arabella Yao, Ryota Yamanaka, Karin Patenge
-- **Last Updated By/Date** - Ramu Murakami Gutierrez, Spatial and GraphProduct Manager, June 2025
+- **Contributors** - Jenny Tsai, Arabella Yao, Ryota Yamanaka, Karin Patenge, Ramu Murakami Gutierrez
+- **Last Updated By/Date** - Denise Myrick, Spatial and Graph Product Manager, December 2026
