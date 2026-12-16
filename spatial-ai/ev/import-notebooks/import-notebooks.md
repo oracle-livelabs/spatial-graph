@@ -26,17 +26,17 @@ Estimated Time: 5 minutes
 
 2. Note the database user and password at the bottom. Then click the link for the OML UI.
 
-    ![Reservation info](images/reservation-information-new.png)
+    ![Reservation info](images/reservation-information.png)
 
 3. Sign into the OML UI using the database user and password in your reservation information.
 
-    ![OML UI sign in](images/omluser-signin-new.png)
+    ![OML UI sign in](images/omluser-signin.png)
 
 ## Task 2: Work with OML Notebooks
 
 1. From OML user interface home page, click the link for Notebooks.
 
-    ![OML user interface home page with Notebooks highlighted](images/oml-homepage-new.png)
+    ![OML user interface home page with Notebooks highlighted](images/oml-homepage.png)
 
 2. Click the **Create** link to create a new notebook.
 
@@ -56,7 +56,7 @@ Estimated Time: 5 minutes
     <copy>#### Hello World!</copy>
     ```
 
-    ![Markdown paragraph](images/md-paragraph-b-new.png)
+    ![Markdown paragraph](images/md-paragraph-b.png)
 
 5. Hover your mouse below the markdown paragraph to display buttons for creating a new paragraph. Click on the Python icon to add a Python paragraph.
 
@@ -69,7 +69,7 @@ Estimated Time: 5 minutes
     oml.isconnected()</copy>
     ```
 
-    ![Python paragraph](images/py-paragraph-b-new.png)
+    ![Python paragraph](images/py-paragraph-b.png)
 
 7. Hover your mouse below the Python paragraph to display buttons for creating a new paragraph. Click on the SQL icon to add a SQL paragraph.
 
@@ -81,7 +81,7 @@ Estimated Time: 5 minutes
     <copy>select count(*) from user_objects</copy>
     ```
 
-    ![SQL paragraph](images/sql-paragraph-b-new.png)
+    ![SQL paragraph](images/sql-paragraph-b.png)
 
 9. You can clear all results and run all paragraphs using the erasure and play buttons in the top button bars.
 
@@ -89,15 +89,15 @@ Estimated Time: 5 minutes
 
 10. To navigate back to the Notebooks page, Click the icon to open the main navigation panel and then click **Notebooks**.
 
-    ![Navigate to Notebooks](images/nav-to-notebooks-new.png)
+    ![Navigate to Notebooks](images/nav-to-notebooks.png)
 
 11. You can now delete the test notebook. Select the notebook with the checkbox and click **Delete**.
 
-    ![Delete notebook](images/del-test-notebook-a-new.png)
+    ![Delete notebook](images/del-test-notebook-a.png)
 
     When prompted click OK.
 
-    ![Delete notebook](images/del-test-notebook-b-new.png)
+    ![Delete notebook](images/del-test-notebook-b.png)
 
 ## Task 3: Import pre-built notebooks
 
@@ -115,11 +115,11 @@ Estimated Time: 5 minutes
 
 4. Verify all notebooks are imported. If truncated, you can see the full notebook name in a tooltip by hovering your mouse over the notebook name.
 
-    ![Verify notebooks](images/verify-notebooks-new.png)
+    ![Verify notebooks](images/verify-notebooks.png)
 
     OML notebooks allow selecting a service level. The pre-built notebooks for this workshop are configured to use the **Low** service level. You should leave this setting as-is. Do not switch to a different service level.
 
-    ![Service level low](images/service-level-low-new.png)
+    ![Service level low](images/service-level-low.png)
 
    The pre-built notebooks begin with paragraphs that import required libraries. The following summarizes the libraries that will be used:
 

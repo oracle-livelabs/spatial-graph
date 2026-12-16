@@ -22,11 +22,11 @@ To open a prebuilt notebook, navigate to the Notebooks page and click on the not
 
 Open the notebook **Lab 2 - Load and explore data**.
 
-   ![Open the Lab 2 notebook](images/lab-2-notebook-new.png)
+   ![Open the Lab 2 notebook](images/lab-2-notebook.png)
 
 You may either run all paragraphs by clicking the play icon at the top, or run individually by moving your mouse into a paragraph and clicking the play button in the paragraph.
 
-   ![Run options](images/run-options-new.png)  
+   ![Run options](images/run-options.png)  
 
 ## Task 1: Import libraries and configure settings
 
@@ -34,7 +34,7 @@ You may either run all paragraphs by clicking the play icon at the top, or run i
 
    Scroll down to Task 1.
 
-    ![Lab 2 notebook at Task 1: Import libraries and configure settings](images/lab2-task1-new.png)  
+    ![Lab 2 notebook at Task 1: Import libraries and configure settings](images/lab2-task1.png)  
 
 ## Task 2: Load data from Object Storage to ADB
 
@@ -42,7 +42,7 @@ You may either run all paragraphs by clicking the play icon at the top, or run i
 
    Scroll down to the beginning of Task 2 or jump directly to the paragraph.
 
-    ![Lab 2 notebook at Task 2: Load data from Object Storage to ADB](images/lab2-task2-new.png)  
+    ![Lab 2 notebook at Task 2: Load data from Object Storage to ADB](images/lab2-task2.png)  
 
 ## Task 3: Create proxy data frames and explore data
 
@@ -50,7 +50,7 @@ You may either run all paragraphs by clicking the play icon at the top, or run i
 
    Scroll down to the beginning of Task 3 or jump directly to the paragraph.
 
-    ![Lab 2 notebook at Task 3: Create proxy data frames and explore data](images/lab2-task3-new.png)  
+    ![Lab 2 notebook at Task 3: Create proxy data frames and explore data](images/lab2-task3.png)  
 
 You may now **proceed to the next lab**.
 

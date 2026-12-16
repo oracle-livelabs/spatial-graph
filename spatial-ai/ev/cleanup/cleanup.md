@@ -21,11 +21,11 @@ To open a prebuilt notebook, navigate to the Notebooks page and click on the not
 
 Open the notebook **Lab 5 - Cleanup**.
 
-   ![Open the Lab 5 notebook](images/lab-5-notebook-new.png)
+   ![Open the Lab 5 notebook](images/lab-5-notebook.png)
 
 You may either run all paragraphs by clicking the play icon at the top, or run individually by moving your mouse into a paragraph and clicking the play button in the paragraph.
 
-   ![Run options](images/run-options-new.png)
+   ![Run options](images/run-options.png)
 
 ## Task 1: Drop tables
 
@@ -33,7 +33,7 @@ You may either run all paragraphs by clicking the play icon at the top, or run i
 
    Scroll down to the beginning of Task 1 or jump directly to the paragraph.
 
-    ![Lab 5 notebook at Task 1: Drop tables](images/lab5-task1-new.png)
+    ![Lab 5 notebook at Task 1: Drop tables](images/lab5-task1.png)
 
 ## Task 2: Delete spatial metadata
 
@@ -41,7 +41,7 @@ You may either run all paragraphs by clicking the play icon at the top, or run i
 
    Scroll down to the beginning of Task 2 or jump directly to the paragraph.
 
-    ![Lab 5 notebook at Task 2: Delete spatial metadata](images/lab5-task2-new.png)
+    ![Lab 5 notebook at Task 2: Delete spatial metadata](images/lab5-task2.png)
 
 ## Task 3: Delete pre-built notebooks
 

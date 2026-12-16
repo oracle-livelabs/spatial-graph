@@ -60,7 +60,7 @@ Generated on 2026-12-16T16:27:53.767375+00:00
 
 ### Security and housekeeping
 8. ✅ **Unused images** - Fixed: the 45 unused images were deleted, including `load-data/images/lab2-task2.png` and `lab2-task2-v3.png`, which exposed the PAR. All 48 image references still resolve. The two files remain in the git history.
-9. ✅ **PAR in screenshots** - No remaining screenshot shows the PAR. In `load-data/images/lab2-task2-new.png` it is covered by an opaque black bar (pixel-verified, nothing of the URL left). The notebook code itself is unchanged, because it needs the PAR to load the data.
+9. ✅ **PAR in screenshots** - No remaining screenshot shows the PAR. In `load-data/images/lab2-task2.png` it is covered by an opaque black bar (pixel-verified, nothing of the URL left). The notebook code itself is unchanged, because it needs the PAR to load the data.
 
 ### Links
 - ✅ All referenced images exist (48 references).
@@ -83,5 +83,6 @@ Generated on 2026-12-16T16:27:53.767375+00:00
 - ✅ PR content: only Markdown, JSON, HTML and 48 PNG files (largest 324 KB). No binaries, install files, archives or files over 100 MB.
 - ✅ PAR links: all three datasets loaded in the Lab 2 test run on December 16, 2026.
 - ✅ Folder structure follows the sample workshop pattern (lab folders with `<lab>.md` and `images/`, `workshops/<variant>/manifest.json` + `index.html`), grouped under `ev/` with a workshop-specific introduction under `workshops/spatial-ai-ev/`.
-- ⚠️ `import-notebooks/images/reservation-information-new.png` shows the sandbox passwords (DB Admin and OMLUSER) in plain text.
+- ⚠️ `import-notebooks/images/reservation-information.png` shows the sandbox passwords (DB Admin and OMLUSER) in plain text.
 - ⚠️ To do in WMS: Workshop Details, Tags, Self QA Checklist form, screenshot uploads (filenames, alt-text sample, lint checker), PR link and github.io link.
+- ✅ Image names: dropped the `-new` suffix from 33 images and updated all references (48 images, all referenced, none missing).

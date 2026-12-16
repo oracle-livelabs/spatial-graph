@@ -24,11 +24,11 @@ To open a prebuilt notebook, navigate to the Notebooks page and click on the not
 
 Open the notebook **Lab 4 - Create predictive models**.
 
-   ![Open the Lab 4 notebook](images/lab-4-notebook-new.png)
+   ![Open the Lab 4 notebook](images/lab-4-notebook.png)
 
 You may either run all paragraphs by clicking the play icon at the top, or run individually by moving your mouse into a paragraph and clicking the play button in the paragraph.
 
-   ![Run options](images/run-options-new.png)   
+   ![Run options](images/run-options.png)   
 
 ## Task 1: Import libraries and configure settings
 
@@ -36,7 +36,7 @@ You may either run all paragraphs by clicking the play icon at the top, or run i
 
    Scroll down to the beginning of Task 1 or jump directly to the paragraph.
 
-    ![Lab 4 notebook at Task 1: Import libraries and configure settings](images/lab4-task1-new.png)  
+    ![Lab 4 notebook at Task 1: Import libraries and configure settings](images/lab4-task1.png)  
 
 ## Task 2: Create training and test data sets
 
@@ -44,7 +44,7 @@ You may either run all paragraphs by clicking the play icon at the top, or run i
 
    Scroll down to the beginning of Task 2 or jump directly to the paragraph.
 
-    ![Lab 4 notebook at Task 2: Create training and test data sets](images/lab4-task2-new.png)  
+    ![Lab 4 notebook at Task 2: Create training and test data sets](images/lab4-task2.png)  
 
 ## Task 3: Create and assess predictive models
 
@@ -52,7 +52,7 @@ You may either run all paragraphs by clicking the play icon at the top, or run i
 
    Scroll down to the beginning of Task 3 or jump directly to the paragraph.
 
-    ![Lab 4 notebook at Task 3: Create and assess predictive models](images/lab4-task3-new.png)  
+    ![Lab 4 notebook at Task 3: Create and assess predictive models](images/lab4-task3.png)  
 
 ## Task 4: Use models for ad hoc predictions
 
@@ -60,7 +60,7 @@ You may either run all paragraphs by clicking the play icon at the top, or run i
 
    Scroll down to the beginning of Task 4 or jump directly to the paragraph.
 
-    ![Lab 4 notebook at Task 4: Use models for ad hoc predictions](images/lab4-task4-new.png)  
+    ![Lab 4 notebook at Task 4: Use models for ad hoc predictions](images/lab4-task4.png)  
 
 You may now **proceed to the next lab**.
 
