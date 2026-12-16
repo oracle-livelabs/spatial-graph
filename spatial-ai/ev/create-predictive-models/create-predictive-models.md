@@ -34,7 +34,7 @@ You may either run all paragraphs by clicking the play icon at the top, or run i
 
 1. Follow the flow of the notebook by scrolling to view and run each paragraph of this lab.
 
-   Scroll down to the beginning of Task 1.
+   Scroll down to the beginning of Task 1 or jump directly to the paragraph.
 
    ![Lab 4 Task 1](images/lab4-task1-v2.png)  
 
@@ -42,7 +42,7 @@ You may either run all paragraphs by clicking the play icon at the top, or run i
 
 1. Follow the flow of the notebook by scrolling to view and run each paragraph of this lab.
 
-   Scroll down to the beginning of Task 2.
+   Scroll down to the beginning of Task 2 or jump directly to the paragraph.
 
    ![Lab 4 Task 2](images/lab4-task2.png)  
 
@@ -50,7 +50,7 @@ You may either run all paragraphs by clicking the play icon at the top, or run i
 
 1. Follow the flow of the notebook by scrolling to view and run each paragraph of this lab.
 
-   Scroll down to the beginning of Task 3.
+   Scroll down to the beginning of Task 3 or jump directly to the paragraph.
 
    ![Lab 4 Task 3](images/lab4-task3.png)  
 
@@ -58,7 +58,7 @@ You may either run all paragraphs by clicking the play icon at the top, or run i
 
 1. Follow the flow of the notebook by scrolling to view and run each paragraph of this lab.
 
-   Scroll down to the beginning of Task 4.
+   Scroll down to the beginning of Task 4 or jump directly to the paragraph.
 
    ![Lab 4 Task 4](images/lab4-task4.png)  
 

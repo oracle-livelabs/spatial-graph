@@ -31,7 +31,7 @@ You may either run all paragraphs by clicking the play icon at the top, or run i
 
 1. Follow the flow of the notebook by scrolling to view and run each paragraph of this lab.
 
-   Scroll down to the beginning of Task 1.
+   Scroll down to the beginning of Task 1 or jump directly to the paragraph.
 
    ![Lab 5 Task 1](images/lab5-task1-v2.png)
 
@@ -39,7 +39,7 @@ You may either run all paragraphs by clicking the play icon at the top, or run i
 
 1. Follow the flow of the notebook by scrolling to view and run each paragraph of this lab.
 
-   Scroll down to the beginning of Task 2.
+   Scroll down to the beginning of Task 2 or jump directly to the paragraph.
 
    ![Lab 5 Task 2](images/lab5-task2.png)
 
