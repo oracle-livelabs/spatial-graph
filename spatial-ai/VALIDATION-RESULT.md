@@ -60,13 +60,17 @@ Generated on 2026-12-16T16:27:53.767375+00:00
 
 ### Security and housekeeping
 8. ✅ **Unused images** - Fixed: the 45 unused images were deleted, including `load-data/images/lab2-task2.png` and `lab2-task2-v3.png`, which exposed the PAR. All 48 image references still resolve. The two files remain in the git history.
-9. ✅ **PAR in notebooks** - Code hidden (`hideCode`) in Lab 2 paragraphs 6, 10, and 13, as decided. The PAR is still readable in the `.dsnb` file and `oml-notebooks.zip`, and with "Show code" in OML; only an expiring or rotated PAR in OCI limits access.
+9. ✅ **PAR in screenshots** - No remaining screenshot shows the PAR. In `load-data/images/lab2-task2-new.png` it is covered by an opaque black bar (pixel-verified, nothing of the URL left). The notebook code itself is unchanged, because it needs the PAR to load the data.
 
 ### Links
 - ✅ All referenced images exist (48 references).
 - ✅ Verified Oracle docs pages: Spatial AI overview, OML4Py Release 2, Spatial AI API (saipy), Access Spatial Data, Preprocess Spatial Data, Oracle Spatial Based Analysis, Apply Spatial Regression.
-- ⚠️ Not verified from the review environment (please click once): GitHub download `oml-notebooks.zip` (returned HTTP 403 here; test after pushing, in a private browser window), OML4Py `mlapi/`, OML Notebooks "Get Started" (`omlug`), Autonomous AI Database `serverless/index.html`, numpy, pandas, shapely (PyPI), geopandas, scikit-learn, matplotlib.
+- ✅ GitHub download `oml-notebooks.zip`: HTTP 200, byte-identical to the local archive (commit 3e2ebfc). Shapely (PyPI): HTTP 200.
+- ✅ All remaining links (OML4Py, OML Notebooks, Autonomous AI Database, Spatial AI, numpy, pandas, geopandas, scikit-learn, matplotlib) updated where needed and checked by the author on December 16, 2026.
 
-### Open content items in the notebooks
-- Lab 2 text names the tables `EV_ZIPCODE_DEMOGRAPHICS` / `CA_ZCTA` (actual: `ZIPCODE_EV_DEMOGRAPHICS` / `CA_ZIPCODES`).
-- Labs 3 and 4 misinterpret the p-value; Lab 4 calls `lambda` an "independent variable".
+### Content items in the notebooks
+- ✅ Lab 2 Task 3 text and code comment now name the actual tables `ZIPCODE_EV_DEMOGRAPHICS` and `CA_ZIPCODES`.
+- ✅ Lab 3 explains the Moran's I p-value correctly (p = 0.001: a pattern this strong is very unlikely to be random).
+- ✅ Lab 4 explains the p-value as significance of the residuals' spatial pattern, says an MI-error closer to 0 is better, and describes `lambda` as the spatial error coefficient, not an independent variable.
+- ✅ Saved Markdown outputs updated to match; `oml-notebooks.zip` rebuilt.
+

@@ -123,8 +123,8 @@ Estimated Time: 5 minutes
 
    The pre-built notebooks begin with paragraphs that import required libraries. The following summarizes the libraries that will be used:
 
-* [**oml**](https://docs.oracle.com/en/database/oracle/machine-learning/oml4py/2/mlapi/) is the core OML4Py library
-* [**oraclesai**](https://docs.oracle.com/en/cloud/paas/autonomous-database/serverless/saipy/) is the core OML4Py Spatial AI library
+* [**oml**](https://docs.oracle.com/en/database/oracle/machine-learning/oml4py/) is the core OML4Py library
+* [**oraclesai**](https://docs.oracle.com/en/cloud/paas/autonomous-database/serverless/cspai/) is the core OML4Py Spatial AI library
 * [**numpy**](https://numpy.org/) provides array structures
 * [**pandas**](https://pandas.pydata.org/) provides data structures and manipulation
 * [**shapely**](https://pypi.org/project/shapely/) provides geometry data structure and manipulation
