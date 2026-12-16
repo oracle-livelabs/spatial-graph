@@ -9,32 +9,32 @@
         },
         {
           "title": "Get started",
-          "description": "Login to the Oracle Cloud",
+          "description": "Log in to the Oracle Cloud",
           "filename": "https://raw.githubusercontent.com/oracle-livelabs/common/main/labs/cloud-login/cloud-login-livelabs2.md"
         },
         {
           "title": "Lab 1: Import notebooks",
-          "description": "...",
+          "description": "Log in to the OML user interface, try out OML Notebooks, and import the pre-built notebooks",
           "filename": "../../../ev/import-notebooks/import-notebooks.md"
         }, 
         {
           "title": "Lab 2: Load and explore data",
-          "description": "...",
+          "description": "Load spatial and non-spatial data from OCI Object Storage into Autonomous AI Database and explore it",
           "filename": "../../../ev/load-data/load-data.md"
         },
         {
           "title": "Lab 3: Prepare data",
-          "description": "...",
+          "description": "Add spatial context to the EV data, fill missing values with a spatial algorithm, and engineer a spatial feature",
           "filename": "../../../ev/prepare-data/prepare-data.md"
         },
         {
           "title": "Lab 4: Create predictive models",
-          "description": "...",
+          "description": "Create spatial and non-spatial regression models, compare their performance, and make predictions",
           "filename": "../../../ev/create-predictive-models/create-predictive-models.md"
         },
         {
           "title": "Lab 5: Cleanup",
-          "description": "...",
+          "description": "Remove the tables, spatial metadata, and notebooks created in this workshop",
           "filename": "../../../ev/cleanup/cleanup.md"
         },     
 
