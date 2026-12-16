@@ -2,7 +2,7 @@
 
 ## About this Workshop
 
-In this workshop you work with Oracle Machine Learning for Python (OML4Py) Spatial AI on Oracle Autonomous AI Database Serverless. You will load and prepare data related to electric vehicle registrations in California and then create models to predict electric adoption using spatial ML algorithms.  In doing so, you learn how spatial ML algorithms incorporate the effects of location and enhance traditional non-spatial ML with more reliable predictions.
+In this workshop you work with Oracle Machine Learning for Python (OML4Py) Spatial AI on Oracle Autonomous AI Database Serverless. You will load and prepare data related to electric vehicle registrations in California and then create models to predict electric vehicle (EV) adoption using spatial ML algorithms.  In doing so, you learn how spatial ML algorithms incorporate the effects of location and enhance traditional non-spatial ML with more reliable predictions.
 
 Estimated Workshop Time: 75 minutes
 
@@ -17,7 +17,7 @@ OML4Py Spatial AI provides specialized machine learning algorithms that incorpor
 
 ### Prerequisites
 
-- An Oracle Cloud Account
+- A LiveLabs reservation for this workshop, which provides the Oracle Cloud environment
 - Basic knowledge of Python and machine learning concepts
 
 ## Learn More
@@ -30,4 +30,4 @@ OML4Py Spatial AI provides specialized machine learning algorithms that incorpor
 
 - **Author** - David Lapp, Product Manager
 - **Contributors** - David Esparza, Principal Member of Technical Staff; Hector Saucedo, Consulting Member of Technical Staff; Jayant Sharma, Senior Director, Product Management
-- **Last Updated By/Date** - Denise Myrick, October 2025
+- **Last Updated By/Date** - Karin Patenge, Oracle AI Database Product Management, Spatial and Graph, December 2026

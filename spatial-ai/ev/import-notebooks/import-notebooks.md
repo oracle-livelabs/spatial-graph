@@ -6,7 +6,7 @@ The Oracle Machine Learning User Interface (OML UI) is the entry point for OML, 
 
 [Make Better Predictions](videohub:1_4q5ul7ex)
 
-Estimated Lab Time: 5 minutes
+Estimated Time: 5 minutes
 
 ### Objectives
 
@@ -53,7 +53,7 @@ Estimated Lab Time: 5 minutes
 4. In the markdown paragraph, add a new line, enter the following command, and click the run icon.
 
     ```
-    #### Hello World!
+    <copy>#### Hello World!</copy>
     ```
 
     ![Markdown paragraph](images/md-paragraph-b-new.png)
@@ -65,8 +65,8 @@ Estimated Lab Time: 5 minutes
 6. In the Python paragraph, add a new line, enter the following commands, and then click the run icon. This loads the OML Python library and verifies connectivity to your database.
 
     ```python
-    import oml
-    oml.isconnected()
+    <copy>import oml
+    oml.isconnected()</copy>
     ```
 
     ![Python paragraph](images/py-paragraph-b-new.png)
@@ -78,7 +78,7 @@ Estimated Lab Time: 5 minutes
 8. In the SQL paragraph, add a new line, enter the following command, and then click the run icon. This verifies SQL access by running a query that counts the objects in your database schema.
 
     ```sql
-    select count(*) from user_objects
+    <copy>select count(*) from user_objects</copy>
     ```
 
     ![SQL paragraph](images/sql-paragraph-b-new.png)

@@ -1,10 +1,10 @@
-# Create spatial predictive models
+# Create predictive models
 
 ## Introduction
 
 In this lab you create models for predicting EV adoption using spatial regression algorithms.  You then compare model statistics and observe the benefits of employing spatial algorithms.
 
-Estimated Lab Time: 30 minutes
+Estimated Time: 30 minutes
 
 ### Objectives
 
@@ -24,7 +24,7 @@ To open a prebuilt notebook, navigate to the Notebooks page and click on the not
 
 Open the notebook **Lab 4 - Create predictive models**.
 
-   ![Navigate to Notebooks page](images/lab-4-notebook-new.png)
+   ![Open the Lab 4 notebook](images/lab-4-notebook-new.png)
 
 You may either run all paragraphs by clicking the play icon at the top, or run individually by moving your mouse into a paragraph and clicking the play button in the paragraph.
 
@@ -36,7 +36,7 @@ You may either run all paragraphs by clicking the play icon at the top, or run i
 
    Scroll down to the beginning of Task 1 or jump directly to the paragraph.
 
-   ![Lab 4 Task 1](images/lab4-task1-new.png)  
+    ![Lab 4 Task 1](images/lab4-task1-new.png)  
 
 ## Task 2: Create training and test data sets
 
@@ -44,7 +44,7 @@ You may either run all paragraphs by clicking the play icon at the top, or run i
 
    Scroll down to the beginning of Task 2 or jump directly to the paragraph.
 
-   ![Lab 4 Task 2](images/lab4-task2-new.png)  
+    ![Lab 4 Task 2](images/lab4-task2-new.png)  
 
 ## Task 3: Create and assess predictive models
 
@@ -52,7 +52,7 @@ You may either run all paragraphs by clicking the play icon at the top, or run i
 
    Scroll down to the beginning of Task 3 or jump directly to the paragraph.
 
-   ![Lab 4 Task 3](images/lab4-task3-new.png)  
+    ![Lab 4 Task 3](images/lab4-task3-new.png)  
 
 ## Task 4: Use models for ad hoc predictions
 
@@ -60,7 +60,7 @@ You may either run all paragraphs by clicking the play icon at the top, or run i
 
    Scroll down to the beginning of Task 4 or jump directly to the paragraph.
 
-   ![Lab 4 Task 4](images/lab4-task4-new.png)  
+    ![Lab 4 Task 4](images/lab4-task4-new.png)  
 
 ## Learn More
 
