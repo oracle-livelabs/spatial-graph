@@ -16,10 +16,6 @@ Estimated time: 3 minutes
 - Oracle Cloud account
 - Provisioned Autonomous AI Database
 
-## Task 1: Login to Database Actions
-
-[](include:adb-connect-with-sql-worksheet-body.md)
-
 ## Task 2: Create a database user
 
 Now create the **CUSTOMER_360** user and provide Database Actions access for this user.
@@ -40,9 +36,9 @@ Now create the **CUSTOMER_360** user and provide Database Actions access for thi
 
     ![user-5](images/user-5.png)
 
-For details, see the ["Create Users on Autonomous AI Database with Database Actions"](https://docs.oracle.com/en/cloud/paas/autonomous-database/serverless/adbsb/manage-users-create.html#GUID-DD0D847B-0283-47F5-9EF3-D8252084F0C1) section in the documentation.
+    For details, see the ["Create Users on Autonomous AI Database with Database Actions"](https://docs.oracle.com/en/cloud/paas/autonomous-database/serverless/adbsb/manage-users-create.html#GUID-DD0D847B-0283-47F5-9EF3-D8252084F0C1) section in the documentation.
 
-You may now proceed to the next lab.
+    You may now proceed to the next lab.
 
 ## Acknowledgements
 

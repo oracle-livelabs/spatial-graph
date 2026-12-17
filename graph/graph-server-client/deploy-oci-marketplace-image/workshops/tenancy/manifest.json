@@ -8,6 +8,7 @@
      "adb-provision-body.md":"https://livelabs.oracle.com/cdn/common/building-blocks/tasks/adb/provision-body.md",
      "adb-connect-with-sql-worksheet-body.md":"https://livelabs.oracle.com/cdn/common/building-blocks/tasks/adb/connect-with-sql-worksheet-body.md"
     },
+    "variables": ["./variables.json"],
 	"tutorials": [
         {
             "title": "Introduction",

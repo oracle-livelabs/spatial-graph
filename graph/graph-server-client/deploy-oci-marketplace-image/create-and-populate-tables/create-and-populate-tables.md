@@ -18,11 +18,7 @@ Estimated time: 7 minutes
 
 ## Task 1: Log in to Database Actions
 
-1. Use the top right menu to log out as an Admin, and login as `CUSTOMER_360` using the password you entered when creating the user.
-
-    ![login-c360](images/login-c360.png)
-
-2. Open a **SQL** worksheet. 
+1. Open a **SQL** worksheet. 
 
     ![login-c360](images/sql-c360.png)
 

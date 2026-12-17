@@ -111,7 +111,7 @@ Oracle Cloud Marketplace stacks are sets of Terraform templates that provide a f
 
     By default, the filename is: **'Wallet_<adb_name>.zip'**
 
-Content in this section is adapted from [Download Client Credentials (Wallets)](https://docs.oracle.com/en/cloud/paas/autonomous-data-warehouse-cloud/user/connect-download-wallet.html#GUID-B06202D2-0597-41AA-9481-3B174F75D4B1)
+    Content in this section is adapted from [Download Client Credentials (Wallets)](https://docs.oracle.com/en/cloud/paas/autonomous-data-warehouse-cloud/user/connect-download-wallet.html#GUID-B06202D2-0597-41AA-9481-3B174F75D4B1)
 
 ## Task 4: Upload ADB Wallet
 
@@ -175,7 +175,7 @@ scp -i key.pem ~/Downloads/Wallet_adb1.zip opc@203.0.113.14:/etc/oracle/graph/wa
     adb1_low = (description= (retry_count=20)(retry_delay=3)(address=(protocol=tcps)(port=1522)(host=adb.region.oraclecloud.com))(connect_data=(service_name=ij1tzxav3wpwnpa_adb1_low.adb.oraclecloud.com))(security=(ssl_server_dn_match=yes)))
     ```
 
-You may now proceed to the next lab.
+    You may now proceed to the next lab.
 
 ## Acknowledgements
 
