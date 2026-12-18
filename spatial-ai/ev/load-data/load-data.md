@@ -4,7 +4,7 @@
 
 In this lab, you load data from files in OCI Object Storage to tables in Oracle Autonomous AI Database Serverless. You then explore the data to get  familiar with its contents. The data include spatial and non-spatial data and are used throughout this workshop.
 
-Estimated Lab Time: 10 minutes
+Estimated Time: 15 minutes
 
 ### Objectives
 
@@ -22,7 +22,7 @@ To open a prebuilt notebook, navigate to the Notebooks page and click on the not
 
 Open the notebook **Lab 2 - Load and explore data**.
 
-   ![Navigate to Notebooks page](images/lab-2-notebook.png)
+   ![Open the Lab 2 notebook](images/lab-2-notebook.png)
 
 You may either run all paragraphs by clicking the play icon at the top, or run individually by moving your mouse into a paragraph and clicking the play button in the paragraph.
 
@@ -32,25 +32,27 @@ You may either run all paragraphs by clicking the play icon at the top, or run i
 
 1. Follow the flow of the notebook by scrolling to view and run each paragraph of this lab.
 
-   Scroll down to the beginning of Task 1.
+   Scroll down to Task 1.
 
-   ![Lab 2 Task 1](images/lab2-task1-v2.png)  
+    ![Lab 2 notebook at Task 1: Import libraries and configure settings](images/lab2-task1.png)  
 
 ## Task 2: Load data from Object Storage to ADB
 
 1. Follow the flow of the notebook by scrolling to view and run each paragraph of this lab.
 
-   Scroll down to the beginning of Task 2.
+   Scroll down to the beginning of Task 2 or jump directly to the paragraph.
 
-   ![Lab 2 Task 2](images/lab2-task2-v3.png)  
+    ![Lab 2 notebook at Task 2: Load data from Object Storage to ADB](images/lab2-task2.png)  
 
 ## Task 3: Create proxy data frames and explore data
 
 1. Follow the flow of the notebook by scrolling to view and run each paragraph of this lab.
 
-   Scroll down to the beginning of Task 3.
+   Scroll down to the beginning of Task 3 or jump directly to the paragraph.
 
-   ![Lab 2 Task 2](images/lab2-task3-v2.png)  
+    ![Lab 2 notebook at Task 3: Create proxy data frames and explore data](images/lab2-task3.png)  
+
+You may now **proceed to the next lab**.
 
 ## Learn More
 
@@ -59,4 +61,4 @@ You may either run all paragraphs by clicking the play icon at the top, or run i
 ## Acknowledgements
 
 * **Author** - David Lapp, Product Manager
-* **Last Updated By/Date**  - David Lapp, July 2024
+* **Last Updated By/Date** - Karin Patenge, Oracle AI Database Product Management, Spatial and Graph, December 2026
