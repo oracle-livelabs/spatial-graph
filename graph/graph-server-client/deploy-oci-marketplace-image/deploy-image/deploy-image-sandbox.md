@@ -52,7 +52,7 @@ Oracle Cloud Marketplace stacks are a set of Terraform templates that provide a 
 
 4. **Configure Variables**: You will need to choose or provide the following:
 
-    - Oracle Graph Server Shape: an always free eligible shape is **VM.Standard.E2.1.Micro**
+    - Oracle Graph Server Shape: an always free eligible shape is **VM.Standard.E5.Flex**
     - SSH Public Key: This is used when you ssh into the provisioned instance later.
 
     ![configure-variables-1](images/configure-variables-1.png)
@@ -78,7 +78,7 @@ Oracle Cloud Marketplace stacks are a set of Terraform templates that provide a 
 
     ![rmj-2](images/rmj-2.png)
 
-    Once the job has successfully completed the status will change from "In Progress" to "Succeeded". If you get **"shape VM.Standard.E2.1.Micro not found"** error, the availability domain cannot provide the selected shape. Please edit the job and change the availability domain and retry. (An always-free compute VM can only be created in your home region. If you have previously created an always-free compute VM then this new VM.Standard.E2.1.Micro instance can only be created in the same availability domain as the previous one.)
+    Once the job has successfully completed the status will change from "In Progress" to "Succeeded". If you get **"shape VM.Standard.E5.Flex not found"** error, the availability domain cannot provide the selected shape. Please edit the job and change the availability domain and retry. (An always-free compute VM can only be created in your home region. If you have previously created an always-free compute VM then this new VM.Standard.E5.Flex instance can only be created in the same availability domain as the previous one.)
 
     ![rmj-3](images/rmj-3.png)
 
@@ -103,7 +103,7 @@ Oracle Cloud Marketplace stacks are a set of Terraform templates that provide a 
     Click **Download** to save the client security credentials zip file.
     ![wallet-3](images/wallet-3.png)
 
-    By default, the filename is: **Wallet/_database/_name>.zip**
+    By default, the filename is: **Wallet_<database_name>.zip**
 
 ## Task 4: Upload ADB Wallet
 
@@ -179,5 +179,5 @@ You may now proceed to the next lab.
 ## Acknowledgements
 
 * **Author** - Jayant Sharma
-* **Contributors** - Arabella Yao, Jenny Tsai, Ryota Yamanaka
-- **Last Updated By/Date** - Ramu Murakami Gutierrez, Product Manager 2025
+* **Contributors** - Arabella Yao, Jenny Tsai, Ryota Yamanaka, Ramu Murakami Gutierrez
+- **Last Updated By/Date** - Denise Myrick, Spatial and Graph Product Manager, December 2026

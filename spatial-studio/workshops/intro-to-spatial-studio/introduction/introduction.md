@@ -10,15 +10,15 @@ Estimated Time: 2 hours
 
 ### About Oracle Spatial Studio
 
- Oracle Spatial Studio (Spatial Studio) provides no-code access to the spatial capabilities of Oracle Database. While these capabilities have historically required coding and/or use of 3rd party tools, Spatial Studio allows business users to create and share spatial analysis and interactive web maps using self-service GUIs.
+ Oracle Spatial Studio (Spatial Studio) provides no-code access to the spatial capabilities of Oracle AI Database. While these capabilities have historically required coding and/or use of 3rd party tools, Spatial Studio allows business users to create and share spatial analysis and interactive web maps using self-service GUIs.
 
   ![Oracle Spatial Studio](./images/spatial-studio.png)
 
-Spatial Studio operates on spatial data in Oracle Database, meaning tables and views that include Oracle's geometry data type. This data can be pre-existing spatial data or non-spatial data which is prepared using Spatial Studio to add geometries based on attributes. The end user features of Spatial Studio can be summarized as follows:
+Spatial Studio operates on spatial data in Oracle AI Database, meaning tables and views that include Oracle's geometry data type. This data can be pre-existing spatial data or non-spatial data which is prepared using Spatial Studio to add geometries based on attributes. The end user features of Spatial Studio can be summarized as follows:
 
 Access and prepare spatial data:
 
-  - Access spatial/non-spatial data in Oracle Database
+  - Access spatial/non-spatial data in Oracle AI Database
   - Load data from common formats
   - Prepare non-spatial data by geocoding addresses or indexing lat/lon columns
   - Pre-cache large datasets
@@ -45,10 +45,10 @@ Understanding Spatial Studio capabilities to
 ### Prerequisites
 
  <if type="freetier"> 
-   - This workshop requires access to Spatial Studio and Oracle Database.  
+   - This workshop requires access to Spatial Studio and Oracle AI Database.  
 </if>
 <if type="reservation">  
-  - This workshop requires access to Spatial Studio and Oracle Database. These are created for you as part of your LiveLabs reservation.  
+  - This workshop requires access to Spatial Studio and Oracle AI Database. These are created for you as part of your LiveLabs reservation.  
 </if>
 
 >**Note:** If you have a **Free Trial** account, when your Free Trial expires your account will be converted to an **Always Free** account. You will not be able to conduct Free Tier workshops unless the Always Free environment is available. **[Click here for the Free Tier FAQ page.](https://www.oracle.com/cloud/free/faq.html)**
@@ -56,7 +56,7 @@ Understanding Spatial Studio capabilities to
 ## Acknowledgements
 
 * **Author** - David Lapp, Database Product Management, Oracle
-* **Last Updated By/Date** - Denise Myrick, Database Product Management, November 2024
+* **Last Updated By/Date** - Denise Myrick, Database Product Management, December 2026
 
 ## Need Help?
 

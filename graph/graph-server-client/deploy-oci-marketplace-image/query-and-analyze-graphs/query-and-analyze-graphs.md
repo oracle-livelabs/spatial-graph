@@ -124,7 +124,7 @@ This result will be visualized in the next section:
 
 Let's find which accounts are influential in the graph. There are various algorithms to score the importance and centrality of vertices in a graph. We'll use the built-in PageRank algorithm as an example. We will filter the graph to contain only accounts and transfers between (edges labeled as **TRANSFER**).
 
-1. Create a subgraph using filter expressions (cf. [Filter Expressions](https://docs.oracle.com/cd/E56133_01/latest/prog-guides/filter.html)).
+1. Create a subgraph using filter expressions (cf. [Filter Expressions](https://docs.oracle.com/en/database/oracle/property-graph/26.4/spgdg/filter-expressions.html).
 
     ```python
     <copy>
@@ -137,7 +137,7 @@ Let's find which accounts are influential in the graph. There are various algori
     PgxGraph(name: customer_360_txns, v: 6, e: 8, directed: True, memory(Mb): 0)
     ```
 
-2. Run [PageRank Algorithm](https://docs.oracle.com/cd/E56133_01/latest/reference/analytics/algorithms/pagerank.html). PageRank Algorithm assigns a numeric weight to each vertex, measuring its relative importance within the graph.
+2. Run [PageRank Algorithm](https://docs.oracle.com/en/database/oracle/property-graph/26.4/spgdg/centrality-algorithms.html#PageRank). PageRank Algorithm assigns a numeric weight to each vertex, measuring its relative importance within the graph.
 
     ```python
     <copy>
@@ -174,7 +174,7 @@ Let's find which accounts are influential in the graph. There are various algori
 
 Let's find which subsets of accounts form communities. That is, there are more transfers among accounts in the same subset than there are between those and accounts in another subset. We'll use the built-in weakly/strongly connected components algorithm on the subgraph created in the previous task.
 
-1. Run the [Weakly Connected Component](https://github.com/oracle-samples/pgx-samples/blob/master/built-in-algorithms/md/pgx_builtin_g3_weakly_connected_components.md) (WCC) algorithm. The resulting component ID is added as a new property named **WCC** for use in PGQL queries.
+1. Run the [Weakly Connected Component](https://github.com/oracle-samples/oracle-graph/blob/master/property-graph/algorithms/built-in/md/pgx_builtin_g3_weakly_connected_components.md (WCC) algorithm. The resulting component ID is added as a new property named **WCC** for use in PGQL queries.
 
     ```python
     <copy>
@@ -206,7 +206,7 @@ Let's find which subsets of accounts form communities. That is, there are more t
 
     In this case, all six accounts form one component by the WCC algorithm.
 
-2. Run the [Strongly Connected Component](https://docs.oracle.com/cd/E56133_01/latest/reference//analytics/algorithms/scc.html) Kosaraju algorithm. The resulting component ID is added as a new property named **scc_kosaraju** for use in PGQL queries.
+2. Run the [Strongly Connected Component](https://github.com/oracle-samples/oracle-graph/blob/master/property-graph/algorithms/built-in/md/pgx_builtin_g2a_strongly_connected_components_kosaraju.md) Kosaraju algorithm. The resulting component ID is added as a new property named **scc_kosaraju** for use in PGQL queries.
 
     ```python
     <copy>
@@ -266,10 +266,10 @@ Let's find which subsets of accounts form communities. That is, there are more t
 
     In this case, the accounts **xxx-yyy-201** (John's account), **xxx-yyy-202**, **xxx-yyy-203**, and **xxx-yyy-204** form one partition, account **xxx-zzz-211** is a parition, and account **xxx-zzz-212** is a partition, by the SCC Kosaraju algorithm.
 
-You may now proceed to the next Lab.
+    ou may now proceed to the next Lab.
 
 ## Acknowledgements
 
 - **Author** - Jayant Sharma
-- **Contributors** - Arabella Yao, Jenny Tsai
-- **Last Updated By/Date** - Karin Patenge, Oracle Database Product Management Spatial and Graph, July 2024
+- **Contributors** - Arabella Yao, Jenny Tsai, Karin Patenge
+- **Last Updated By/Date** - Denise Myrick, Oracle Database Product Management Spatial and Graph, December 2026

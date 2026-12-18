@@ -2,7 +2,7 @@
 
 ## Introduction
 
-To sign in to Oracle Spatial Studio on Autonomous AI Database Serverless, create a database user with the `SPATIAL_AUTHOR` role and the required database privileges. If your instructor has already provided an author account, skip Task 1 and use those credentials.
+To sign in to Oracle Spatial Studio on Autonomous AI Database Serverless, create a database user with the `SPATIAL_AUTHOR` role and the required database privileges.
 
 Estimated Time: 10 minutes
 
@@ -10,7 +10,7 @@ Estimated Time: 10 minutes
 
 In this lab, you will:
 
-- Create or inspect a `SPATIAL_AUTHOR` account with Database Users.
+- Create a `SPATIALUSER` account with Database Users.
 - Access Spatial Studio from Autonomous AI Database Serverless.
 
 ## Task 1: Create a Spatial User
@@ -31,21 +31,13 @@ In this lab, you will:
 
     ![Create user](./images/create-user.png "Create user")
 
-5. Enter `SPATIALUSER` as the user name, enter and confirm a password, and select a quota for tablespace `DATA`.
+5. Enter `SPATIALUSER` as the user name, enter and confirm a password, and select a quota for tablespace `DATA`, toggle on `REST, GraphQL, MongoDB API, and Web access`, and `Spatial`.
 
-6. Open **Granted Roles**, search for `SPATIAL_AUTHOR`, and grant that role to the user.
+    ![Create user](./images/create-user-menu.png "Create user")
 
-7. Select **Create User**. The user appears in the Database Users list.
+6. Select **Create User**. The user appears in the Database Users list.
 
     ![Spatial user created](./images/spatial-user-created.png "Spatial user created")
-
-8. In Database Actions, open **SQL** as `ADMIN` and run the following statements to grant the required privileges and allow the user to connect through Spatial Studio:
-
-        GRANT CREATE SESSION, CREATE TABLE, CREATE VIEW, CREATE SEQUENCE,
-              CREATE PROCEDURE, CREATE TYPE, CREATE SYNONYM, CREATE TRIGGER
-        TO SPATIALUSER;
-
-        ALTER USER SPATIALUSER GRANT CONNECT THROUGH "SPATIAL$PROXY_USER";
 
 ## Task 2: Launch Spatial Studio
 
@@ -72,4 +64,4 @@ In this lab, you will:
 ## Acknowledgements
 
 - **Author** - Denise Myrick, Database Product Management, Oracle
-- **Last Updated By/Date** - Denise Myrick, Database Product Management, October 2026
+- **Last Updated By/Date** - Denise Myrick, Database Product Management, December 2026

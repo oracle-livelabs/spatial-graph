@@ -2,11 +2,11 @@
 
 ## Introduction
 
-The results of the analyses done in the previous labs can easily be visualized using Graph Visualization feature.
+The results of the analyses done in the previous labs can easily be visualized using User Managed Graph Studio.
 
 Estimated time: 5 minutes
 
-The following video provides an overview of the Graph Visualization component (= GraphViz).
+The following video provides an overview of User Managed Graph Studio
 
 [youtube](youtube:zfefKdNfAY4)
 
@@ -17,15 +17,15 @@ The following video provides an overview of the Graph Visualization component (=
 ### Prerequisites
 
 - The graph is created and published
-- The Graph Server (with GraphViz) is up and running
+- The Graph Server is up and running
 
-## Task 1: Login to GraphViz
+## Task 1: Login to User Managed Graph Studio
 
-Open the GraphViz at **`https://<public_ip_for_compute>:7007/ui`** using a web browser. Replace **`<public_ip_for_compute>`** with the one for your Graph Server compute instance.
+Open the Graph Server at **`https://<public_ip_for_compute>:7007/ui`** using a web browser. Replace **`<public_ip_for_compute>`** with the one for your Graph Server compute instance.
 
-Since the marketplace image is distributed with a self-signed SSL certificate, you should change it for your own certificate in production use. Meanwhile, web browsers should show warnings, while we understand that it is safe.
+Since the Marketplace image is distributed with a self-signed SSL certificate, you should change it for your own certificate in production use. Meanwhile, web browsers should show warnings, while we understand that it is safe.
 
-If you use **Chrome**, type **thisisunsafe** in the warning window to move to the GraphViz screen.
+If you use **Chrome**, type **thisisunsafe** in the warning window to move to the User Managed Graph Studio login screen.
 
 ![login-chrome](images/login-chrome.jpg)
 
@@ -33,11 +33,11 @@ Using **Firefox**, click **Advanced** and then **Accept the Risk and Continue**.
 
 ![login-firefox](images/login-firefox.jpg)
 
-You should see a screen similar to the screenshot below. Enter the username (**customer_360**) and password, then click submit. **Graph Server** is the default in the Advanced Options, so you don't need to change it.
+You should see a screen similar to the screenshot below. Enter the username (**customer_360**) and password, then click submit.
 
 ![login](images/login.png)
 
-The following queries will be ran in the Graph Server tab. 
+The following queries will be run in the Graph Server tab. 
 
 ## Task 2: Modify and run a PGQL Graph Query
 
@@ -57,9 +57,9 @@ You should see a graph similar to the screenshot below.
 
 ## Task 3: Add highlights
 
-Now let's add some labels and other visual context. These are known as highlights. Click [here](https://objectstorage.us-ashburn-1.oraclecloud.com/p/4Au3jJ-t8Wtw3LWyYsDMqQk2FdlXDvXCb1MYRS0J6P4QS-GCrv2YNOolWdtFMLZq/n/c4u04/b/livelabsfiles/o/data-management-library-files/highlights.json.zip) to download a zip file, highlights.json.zip. Unzip this file and note where it is unzipped.
+Now let's add some labels and other visual context. These are known as highlights. Click [here](https://c4u02.objectstorage.us-ashburn-1.oci.customer-oci.com/p/9DEArLjsgbKXuJgQtSG95E8hMXRFtxgHR8jiHbqz4HgyVYXVnSo0SC_s-zq5CJA3/n/c4u02/b/hosted-files/o/highlights.json) to download the file.
 
-Click on the Load button under **Settings** (on the right side of the screen). Browse to the appropriate folder and choose the file and click Open to load that.
+Click on the Elipse button (on the right side of the screen) then select **Import Visualization Settings**. Browse to the appropriate folder and choose the file and click Open to load that.
 
 ![highlights-1](images/highlights-1_2.png)
 
@@ -91,7 +91,7 @@ The graph should now look like
     - **<-** an incoming edge from destination to source
     - **[e]** indicates an edge variable **e**
 
-    Also, please omit the **`graph_name`** here, as it is selected from the GraphViz UI.
+    Also, please omit the **`graph_name`** here, as it is selected from the Graph Server UI.
 
 2. Let's find accounts that have had an outbound and and inbound transfer of over 500 on the same day.
 
@@ -156,5 +156,5 @@ The graph should now look like
 ## Acknowledgements
 
 - **Author** - Jayant Sharma
-- **Contributors** - Arabella Yao, Jenny Tsai
-- **Last Updated By/Date** - Ramu Murakami Gutierrez, Oracle Database Product Management Spatial and Graph, July 2024
+- **Contributors** - Arabella Yao, Jenny Tsai, Ramu Murakami Gutierrez
+- **Last Updated By/Date** - Denise Myrick, Oracle Database Product Management Spatial and Graph, December 2026

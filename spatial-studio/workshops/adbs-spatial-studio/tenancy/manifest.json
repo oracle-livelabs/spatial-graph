@@ -1,7 +1,13 @@
 {
-    "workshoptitle": "Introduction to Oracle Spatial Studio",
+    "workshoptitle": "Explore Spatial Data with Oracle Spatial Studio on Autonomous AI Database Serverless",
       "support": "https://community.oracle.com/tech/developers/categories/autonomous-database-shared",
       "help": "livelabs-help-db_us@oracle.com",
+      "include": {
+     "adb-create-user.md":"https://livelabs.oracle.com/cdn/common/building-blocks/tasks/adb/create-user.md",
+     "adb-goto-graph-studio.md":"https://livelabs.oracle.com/cdn/common/building-blocks/tasks/adb/goto-graph-studio.md",
+     "adb-goto-service-body.md":"https://livelabs.oracle.com/cdn/common/building-blocks/tasks/adb/goto-service-body.md",
+     "adb-provision-body.md":"https://livelabs.oracle.com/cdn/common/building-blocks/tasks/adb/provision-body.md"
+    },
     "tutorials": [
       {
         "title": "Introduction",
@@ -14,8 +20,9 @@
         "filename": "https://livelabs.oracle.com/cdn/common/labs/cloud-login/cloud-login.md"
     }, 
       {
-        "title": "Lab 1: Autonomous AI Database",
-        "filename": "https://livelabs.oracle.com/cdn/adb/shared/adb-provision/adb-provision.md"
+        "title": "Lab 1: Provision an ADB Instance",
+            "description": "Provisioning an Autonomous AI Database Instance",
+            "filename": "https://livelabs.oracle.com/cdn/common/building-blocks/blocks/adb/provision/provision-console.md"
       },
       {
         "title": "Lab 2: Create User and Access Spatial Studio",
