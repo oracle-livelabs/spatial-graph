@@ -30,7 +30,7 @@ In this workshop, you investigate real network activity that Los Alamos National
 3. Lab 0: Exploring the Dataset
 4. Lab 1: Create the Cyber Threat Graphs
 5. Lab 2: Visualize the Cyber Threat Graphs
-6. Lab 3: Analyze the Cyber Threat Graphs
+6. Lab 3: Analyze the Cyber Threat Graphs using SQL
 7. Need Help?
 
 ## Workshop Prerequisites
@@ -50,3 +50,7 @@ In this workshop, you investigate real network activity that Los Alamos National
 * Screenshots for each lab, saved as lowercase, dash-separated files in each lab's `images/` folder.
 * Help alias: confirm `livelabs-help-db_us@oracle.com` or `livelabs-help-sg_us@oracle.com`.
 * Ogma license terms for the sandbox.
+
+## Contributors
+
+Kevin Lazarz (Oracle AI Database Product Management), Teodor Lavric (Oracle AI Database Product Management), Marco Antonio Luchian (Oracle AI Database Product Management)

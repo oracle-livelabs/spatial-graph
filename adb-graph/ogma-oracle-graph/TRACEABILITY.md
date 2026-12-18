@@ -31,3 +31,7 @@ Internal record of the sources used to build this workshop. Not part of the lear
 | `create-property-graphs/files/create-graphs.sql` | Lab 1 | Unchanged copy of `ogma-oracle-livelabs/scripts/11-create_graphs.sql` |
 
 The four SVG diagrams carry a C2PA content credential from Anthropic. Removing the headers and footers changed the files after signing.
+
+## Contributors
+
+Kevin Lazarz (Oracle AI Database Product Management), Teodor Lavric (Oracle AI Database Product Management), Marco Antonio Luchian (Oracle AI Database Product Management)

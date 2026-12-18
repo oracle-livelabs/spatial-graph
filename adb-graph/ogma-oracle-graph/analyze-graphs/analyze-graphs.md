@@ -1,4 +1,4 @@
-# Analyze the Cyber Threat Graphs
+# Analyze the Cyber Threat Graphs using SQL
 
 ## Introduction
 
@@ -178,6 +178,6 @@ You may now **proceed to the next lab**.
 
 ## Acknowledgements
 
-* **Author** - Karin Patenge, Database Product Management
-* **Contributors** - Hans Viehmann, Léo Nicolle (Linkurious), Ramu Murakami Gutierrez
-* **Last Updated By/Date** - Karin Patenge, December 2026
+- **Author** - Karin Patenge (Oracle AI Database Product Management, Spatial and Graph), December 2026
+- **Contributors** - Léo Nicolle (Linkurious), Hans Viehmann (Oracle AI Database Product Management), Ramu Murakami Gutierrez (Oracle AI Database Product Management), Kevin Lazarz (Oracle AI Database Product Management), Teodor Lavric (Oracle AI Database Product Management), Marco Antonio Luchian (Oracle AI Database Product Management)
+- **Last Updated By/Date** - Karin Patenge (Oracle AI Database Product Management, Spatial and Graph), December 2026

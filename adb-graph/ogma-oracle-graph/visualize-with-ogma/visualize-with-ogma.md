@@ -13,7 +13,7 @@ Estimated Time: 15 minutes
 In this lab, you will:
 
 - Open JupyterLab.
-- Walk through the notebooks.
+- Walk through the notebooks to learn about using Linkurious Ogma to visualize property graphs.
 
 ## Task 1: Open JupyterLab
 
@@ -23,10 +23,36 @@ In this lab, you will:
 
 1. Content pending.
 
+[](video:https://example.com/path/to/1-1280.webm)
+
+**Proceed to the next notebook**.
+
+2. Content pending.
+
+[](video:https://example.com/path/to/2-1280.webm)
+
+**Proceed to the next notebook**.
+
+3. Content pending.
+
+[](video:https://example.com/path/to/3-1280.webm)
+
+**Proceed to the next notebook**.
+
+4. Content pending.
+
+[](video:https://example.com/path/to/4-1280.webm)
+
+**Proceed to the next notebook**.
+
+5. Content pending.
+
+[](video:https://example.com/path/to/5-1280.webm)
+
 You may now **proceed to the next lab**.
 
 ## Acknowledgements
 
-* **Author** - Karin Patenge, Database Product Management
-* **Contributors** - Hans Viehmann, Léo Nicolle (Linkurious), Ramu Murakami Gutierrez
-* **Last Updated By/Date** - Karin Patenge, December 2026
+- **Author** - Léo Nicolle (Linkurious), December 2026
+- **Contributors** - Léo Nicolle (Linkurious), Hans Viehmann (Oracle AI Database Product Management), Ramu Murakami Gutierrez (Oracle AI Database Product Management), Kevin Lazarz (Oracle AI Database Product Management), Teodor Lavric (Oracle AI Database Product Management), Marco Antonio Luchian (Oracle AI Database Product Management)
+- **Last Updated By/Date** - Karin Patenge (Oracle AI Database Product Management, Spatial and Graph), December 2026

@@ -218,5 +218,5 @@ You may now **proceed to the next lab**.
 ## Acknowledgements
 
 * **Author** - Karin Patenge, Database Product Management
-* **Contributors** - Hans Viehmann, Léo Nicolle (Linkurious), Ramu Murakami Gutierrez
+* **Contributors** - Léo Nicolle (Linkurious), Hans Viehmann (Oracle AI Database Product Management), Ramu Murakami Gutierrez (Oracle AI Database Product Management), Kevin Lazarz (Oracle AI Database Product Management), Teodor Lavric (Oracle AI Database Product Management), Marco Antonio Luchian (Oracle AI Database Product Management)
 * **Last Updated By/Date** - Karin Patenge, December 2026

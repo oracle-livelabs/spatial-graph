@@ -33,7 +33,7 @@
       "filename": "../../visualize-with-ogma/visualize-with-ogma.md"
     },
     {
-      "title": "Lab 3: Analyze the Cyber Threat Graphs",
+      "title": "Lab 3: Analyze the Cyber Threat Graphs using SQL",
       "description": "Import and run the Graph Studio notebooks that analyze the cyber threat graphs.",
       "type": "livelabs",
       "filename": "../../analyze-graphs/analyze-graphs.md"

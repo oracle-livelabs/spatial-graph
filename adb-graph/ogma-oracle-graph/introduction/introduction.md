@@ -2,7 +2,8 @@
 
 ## About This Workshop
 
-Intruders hide in plain sight. The LANL dataset records 58 days of activity on a corporate network: more than 1.6 billion events. Only 749 of them belong to known compromises. A graph connects accounts and computers, so the paths of an intruder stand out. You hunt for these paths with SQL property graphs in Oracle Autonomous AI Database and with Linkurious Ogma.
+Intruders hide in plain sight. The **Los Alamos National Laboratory (LANL)** provides a [public dataset](https://csr.lanl.gov/data/cyber1/) that records 58 days of activity on a corporate network with more than 1.6 billion events. Only 749 of them belong to known compromises.  
+A graph connects accounts and computers, so the paths of an intruder stand out. You hunt for these paths using SQL in Oracle Autonomous AI Database and Linkurious Ogma to visualize the results.
 
 <!-- PLACEHOLDER: replace images/workshop-journey.svg with the final graphic and update the alt text. -->
 ![Workshop journey in four steps: security events in tables, property graphs with accounts and computers as vertices, attack paths explored with Linkurious Ogma, and pattern matching and PageRank in Graph Studio](images/workshop-journey.svg " ")
@@ -23,7 +24,7 @@ In this workshop, you follow this path:
 | --- | --- | --- |
 | About the Cyber Threat | Learn how intruders hide in regular network activity. | Reading only |
 | Lab 0: Exploring the Dataset | Explore the LANL event tables with SQL. | Database Actions |
-| Lab 1: Create the Cyber Threat Graphs | Create two SQL property graphs on top of the event tables. | SQL Worksheet |
+| Lab 1: Create the Cyber Threat Graphs | Create two SQL Property Graphs on top of the event tables. | SQL Worksheet |
 | Lab 2: Visualize the Cyber Threat Graphs | Explore the attack paths interactively. | Linkurious Ogma in JupyterLab |
 | Lab 3: Analyze the Cyber Threat Graphs | Investigate three threat scenarios with graph pattern matching and PageRank. | Graph Studio |
 {: title="Your path through the workshop"}
@@ -32,7 +33,7 @@ In this workshop, you follow this path:
 
 | Concept | What It Is |
 | --- | --- |
-| SQL property graph | A schema object that maps existing tables to vertices and edges. It stores only metadata, so graph queries always see the current table data. |
+| SQL Property Graph | A schema object that maps existing tables to vertices and edges. It stores only metadata, so graph queries always see the current table data. |
 | SQL/PGQ and `GRAPH_TABLE` | The graph query syntax of the SQL:2023 standard. You match paths, such as account to computer to computer, inside a SQL statement. |
 | Database Actions | The browser-based tool set of Autonomous AI Database. Its Launchpad opens tools such as SQL Developer Web and Graph Studio, with no client software to install. |
 | SQL Developer Web | The SQL client in Database Actions. Its SQL Worksheet runs SQL statements and scripts in the browser. |
@@ -70,6 +71,6 @@ You may now **proceed to the next lab**.
 
 ## Acknowledgements
 
-* **Author** - Karin Patenge, Database Product Management
-* **Contributors** - Hans Viehmann, Léo Nicolle (Linkurious), Ramu Murakami Gutierrez
-* **Last Updated By/Date** - Karin Patenge, December 2026
+- **Author** - Karin Patenge (Oracle AI Database Product Management, Spatial and Graph), December 2026
+- **Contributors** - Léo Nicolle (Linkurious), Hans Viehmann (Oracle AI Database Product Management), Ramu Murakami Gutierrez (Oracle AI Database Product Management), Kevin Lazarz (Oracle AI Database Product Management), Teodor Lavric (Oracle AI Database Product Management), Marco Antonio Luchian (Oracle AI Database Product Management)
+- **Last Updated By/Date** - Karin Patenge (Oracle AI Database Product Management, Spatial and Graph), December 2026
