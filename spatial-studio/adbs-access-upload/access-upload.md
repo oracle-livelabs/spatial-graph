@@ -15,7 +15,7 @@ In this lab, you will:
 
 ## Task 1: Upload service-center data
 
-1. Download [service-centers.geojson](files/service-centers.geojson) and [service-center-addresses.csv](files/service-center-addresses.csv) from the workshop files.
+1. [Download](https://c4u02.objectstorage.us-ashburn-1.oci.customer-oci.com/p/9DEArLjsgbKXuJgQtSG95E8hMXRFtxgHR8jiHbqz4HgyVYXVnSo0SC_s-zq5CJA3/n/c4u02/b/hosted-files/o/adbs-spatial-studio.zip) the workshop files and upzip.
 
 2. In Spatial Studio, open **Datasets**, select **Create Dataset**, and then select **Local File**.
 
@@ -31,11 +31,11 @@ In this lab, you will:
 
 1. Upload `service-center-addresses.csv` through **Create Dataset** > **Local File**. Name it `SERVICE_CENTER_ADDRESSES`. Use `CENTER_ID` as the key. Retain the address fields as text.
 
-2. Repeat the Local File upload for [field-asset-history.geojson](files/field-asset-history.geojson).
+2. Repeat the Local File upload for field-asset-history.geojson.
 
 3. Name the dataset `FIELD_ASSET_HISTORY`, use `OBS_ID` as the key, and confirm that Spatial Studio imports `OBSERVED_AT` as a date or timestamp column.
 
-4. Repeat the upload for [weather-observations.geojson](files/weather-observations.geojson).
+4. Repeat the upload for weather-observations.geojson.
 
 5. Name the dataset `WEATHER_OBSERVATIONS`, use `OBS_ID` as the key, and confirm that `WIND_SPEED` is numeric.
 
@@ -62,4 +62,4 @@ In this lab, you will:
 ## Acknowledgements
 
 - **Authors** - Denise Myrick, Oracle Database Product Management
-- **Last Updated By/Date** - Denise Myrick, October 2026
+- **Last Updated By/Date** - Denise Myrick, December 2026

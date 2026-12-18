@@ -46,8 +46,6 @@ In this lab, you will:
     - The image SRID and bounding coordinates, unless the image contains supported spatial metadata
     - The minimum and maximum `u` and `v` speed values
 
-    Treat the PAR URL as a temporary credential. Do not paste it into workshop notes, screenshots, or chat.
-
 2. Confirm that the Spatial Studio header shows the dedicated compute node as **Attached**. If it shows **Detached**, ask the instructor to attach the workshop compute node before continuing.
 
 3. Open **Datasets**, select **Create Dataset**, and then select **Imagery file via PAR URL**.

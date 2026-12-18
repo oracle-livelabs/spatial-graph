@@ -30,7 +30,7 @@ You begin by loading a set of traffic accident data from a GeoJSON file. The dat
 2. In Spatial Studio, from the left panel menu navigate to the Datasets page, click **Create Dataset**, and drag-and-drop accidents.geojson. You can also click on the upload region and navigate to select the file. Click **Create**.
     ![Create Dataset](images/create-dataset1.png)
 
-3. A preview of the GeoJSON data will be displayed. Select the destination Connection for this upload. In this workshop we are using the SPATIAL\_STUDIO connection (the Spatial Studio metadata repository), but in a production scenario you would have other connection(s) for such business data, separate from the metadata repository. Set the data types for NR\_VEHICLES and SEVERITY to NUMERIC. Click **Submit** to initiate the upload.
+3. A preview of the GeoJSON data will be displayed. Select the destination Connection for this upload. In this workshop we are using the DEFAULT\_CONNECTION connection (the Spatial Studio metadata repository), but in a production scenario you would have other connection(s) for such business data, separate from the metadata repository. Set the data types for NR\_VEHICLES and SEVERITY to NUMERIC. Click **Submit** to initiate the upload.
     ![GeoJSON data preview display](images/load-data-2.png)
 
 4. The uploaded ACCIDENTS Dataset will be listed with a small warning icon to indicate that a preparation step is needed. In this case we need to add a Dataset key. Although this is not needed for basic mapping, we will add the key now since we'll need it for analyses in later workshop sections. Click on the warning icon and then click the link **Go to Dataset Columns**
@@ -76,4 +76,4 @@ You may now [proceed to the next lab](#next).
 ## Acknowledgements
 
 * **Author** - David Lapp, Database Product Management, Oracle
-* **Last Updated By/Date** - Denise Myrick, Database Product Management, March 2025
+* **Last Updated By/Date** - Denise Myrick, Database Product Management, December 2026

@@ -8,13 +8,7 @@ In this workshop, you will build a regional operations project from synthetic fi
 
 ### Prerequisites
 
-- An Oracle Autonomous AI Database Serverless database that uses the ECPU compute model
-- An `ADMIN` user for the optional Database Users task, or an instructor-provided Spatial Studio user with the `SPATIAL_AUTHOR` role and required database privileges
-- Access to Spatial Studio through the Autonomous AI Database Tool configuration page or Database Actions
-- The workshop data files linked in Lab 2
-- An instructor-provided Object Storage PAR URL for the wind image, its relative object path if the URL grants bucket access, and its velocity ranges and spatial metadata when the image does not include them
-- An attached dedicated Spatial Studio compute environment for the GeoRaster upload in Lab 3
-- A modern browser with pop-ups allowed for Oracle Cloud applications
+- An Oracle Autonomous AI Database Serverless database
 
 ### Objectives
 
@@ -38,6 +32,5 @@ Estimated Workshop Time: 3 hours
 
 ## Acknowledgements
 
-- **Authors** - Oracle LiveLabs
-- **Last Updated By/Date** - Oracle LiveLabs, July 2026
-- **Source** - [About Oracle Spatial Studio on Autonomous AI Database Serverless](https://docs.oracle.com/en/cloud/paas/autonomous-database/serverless/adstu/oracle-spatial-studio.html)
+- **Authors** - Denise Myrick, Oracle Database Product Manager
+- **Last Updated By/Date** - Denise Myrick, December 2026

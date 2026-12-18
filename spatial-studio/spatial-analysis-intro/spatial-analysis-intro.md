@@ -53,7 +53,7 @@ Estimated Time: 45 minutes
 
 In this task you use a spatial filter to identify accidents within a specified distance of a selected police station.
 
-1. Begin by clicking on a police station. In the image below, I have clicked on the police station in the red box. This selects the police station to use for the proximity analysis. If there is any issue with making the selection, confirm that **Allow selection** is turned on for the POLICE\_POINTS layer as described in Lab 4 Task 6.
+1. Begin by clicking on a police station. In the image below, I have clicked on the police station in the red box. This selects the police station to use for the proximity analysis. If there is any issue with making the selection, confirm that **Allow selection** is turned on for the POLICE\_POINTS layer as described in Lab 3 Task 6.
    >**Note:** I changed the ACCIDENTS Render style back to Circle, changed the color to Blue, and the Stroke Width to 0.
 
  ![Select a police station](images/spatial-analysis-1.png "Select a police station")
@@ -68,7 +68,7 @@ In this task you use a spatial filter to identify accidents within a specified d
 
 4. In the analysis dialog, you may enter a name for the result or leave the default. We are filtering ACCIDENTS based on distance from a selected item in POLICE_POINTS. In the example show below, I have used a distance of 150 kilometers.
 
-   >**Note:** The analysis includes switches to **Include only selected items in the layer above** for the layers involved. We are only interested in including the 1 selected police station for proximity analysis in this example. Therefore **Include only selected items in the layer above** should be **On** for POLICE_POINTS.
+   >**Note:** The analysis includes switches to **Use current map selection** for the layers involved. We are only interested in including the 1 selected police station for proximity analysis in this example. Therefore **Use current map selection** should be **On** for POLICE_POINTS.
 
    Once selections are made, click **Run**.
 
@@ -204,4 +204,4 @@ This concludes the Intro to Oracle Spatial Studio workshop.
 ## Acknowledgements
 
 * **Author** - David Lapp, Database Product Management
-* **Last Updated By/Date** - Denise Myrick, Database Product Management, November 2024
+* **Last Updated By/Date** - Denise Myrick, Database Product Management, December 2026

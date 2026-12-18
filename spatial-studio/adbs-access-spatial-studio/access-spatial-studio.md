@@ -2,7 +2,7 @@
 
 ## Introduction
 
-To sign in to Oracle Spatial Studio on Autonomous AI Database Serverless, create a database user with the `SPATIAL_AUTHOR` role and the required database privileges. If your instructor has already provided an author account, skip Task 1 and use those credentials.
+To sign in to Oracle Spatial Studio on Autonomous AI Database Serverless, create a database user with the `SPATIAL_AUTHOR` role and the required database privileges.
 
 Estimated Time: 10 minutes
 
@@ -72,4 +72,4 @@ In this lab, you will:
 ## Acknowledgements
 
 - **Author** - Denise Myrick, Database Product Management, Oracle
-- **Last Updated By/Date** - Denise Myrick, Database Product Management, October 2026
+- **Last Updated By/Date** - Denise Myrick, Database Product Management, December 2026
