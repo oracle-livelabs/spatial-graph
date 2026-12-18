@@ -4,7 +4,7 @@
 
 58 days of network activity, 1.6 billion events, and only 749 of them belong to known compromises. Before you build graphs, you get to know this haystack. You learn how LANL captured the data. Then you sign in to your Autonomous AI Database and look at the tables that hold the events.
 
-Estimated Time: 10 minutes
+Estimated Time: 15 minutes
 
 ### Objectives
 
@@ -150,21 +150,26 @@ The `ID` column numbers the lines of the original file. An empty value (`NULL`) 
 
 ## Task 1: Connect to the Autonomous AI Database
 
-1. On your reservation page, click **View Login Info**. Copy the **Database Actions URL**, the database user `GRAPHUSER`, and its password.
+1. On your workshop reservation page, click **View Login Info**.
 
-2. Open the Database Actions URL in a new browser tab and sign in as `GRAPHUSER`.
+    Use the **Database Actions URL** from **Environment Details** to open  a new browser tab.
 
-    The Database Actions Launchpad opens.
+    ![Environment Details](images/database-credentials.png "")
+
+    The Database Actions Launchpad opens. Sign in as `GRAPHUSER` with the provided password.
+
+    ![Database Actions login](images/database-actions-login.png "")
 
 ## Task 2: Explore the Dataset
 
 1. On the Launchpad, click **SQL**. A SQL worksheet opens.
 
-2. Check the size of each table. Paste the query into the worksheet and click **Run Script**.
+2. Check the size of each table.
+
+    Paste the query into the worksheet and click **Run Script**.
 
     ```sql
     <copy>
-    -- -------------EXPLORING THE DATASET TASK 2 STEP 2-------------
     SELECT table_name, num_rows
     FROM user_tables
     WHERE table_name IN ('AUTH', 'DNS', 'FLOWS', 'PROC', 'REDTEAM',
@@ -175,11 +180,12 @@ The `ID` column numbers the lines of the original file. An empty value (`NULL`) 
 
     `AUTH` is the largest table and `REDTEAM` the smallest. `COMPUTER`, `USER_DOMAIN`, and `PROCESS` list the distinct computers, accounts, and processes from the event tables.
 
-3. Find the beachhead computers. This query groups the red team events by the computer they started from.
+3. Find the beachhead computers.
+
+    This query groups the red team events by the computer they started from.
 
     ```sql
     <copy>
-    -- -------------EXPLORING THE DATASET TASK 2 STEP 3-------------
     SELECT src_computer,
            COUNT(*)                     AS events,
            COUNT(DISTINCT user_domain)  AS accounts,
@@ -192,11 +198,12 @@ The `ID` column numbers the lines of the original file. An empty value (`NULL`) 
 
     The query returns four computers. `C17693` leads by far, as the red team diagram shows.
 
-4. Match the first red team events to their authentication events. Each `REDTEAM` row points at one `AUTH` row with the same time, account, source computer, and destination computer.
+4. Match the first red team events to their authentication events.
+
+    Each `REDTEAM` row points at one `AUTH` row with the same time, account, source computer, and destination computer.
 
     ```sql
     <copy>
-    -- -------------EXPLORING THE DATASET TASK 2 STEP 4-------------
     SELECT r.time, r.user_domain, r.src_computer, r.dst_computer,
            a.auth_type, a.logon_type, a.auth_orientation,
            a.success_failure, a.redteam

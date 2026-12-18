@@ -4,7 +4,7 @@
 
 An intruder with a valid password does not break in. They log in, and every step looks like regular work. This lab shows why such an intruder is hard to spot, which records capture network activity, and what regular activity looks like. You do not run any steps in this lab.
 
-Estimated Time: 5 minutes
+Estimated Time: 7 minutes
 
 ### Objectives
 

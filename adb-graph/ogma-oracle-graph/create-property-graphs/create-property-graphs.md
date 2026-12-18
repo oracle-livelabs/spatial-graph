@@ -31,11 +31,12 @@ In this lab, you will:
 
 2. Open the SQL Worksheet URL in a new browser tab and sign in as `GRAPHUSER`.
 
-3. Run this query with **Run Script**. It lists the tables that the graphs use.
+3. Run this query with **Run Script**.
+
+    It lists the tables that the graphs use.
 
     ```sql
     <copy>
-    -- -------------LAB 1 TASK 1 STEP 3-------------
     SELECT table_name, num_rows
     FROM user_tables
     WHERE table_name IN ('AUTH', 'DNS', 'FLOWS', 'PROC', 'REDTEAM',
@@ -59,11 +60,12 @@ Both graphs share the same three vertex tables:
 
 The edges come from the event tables. One event table can feed more than one edge table. For example, one `AUTH` row produces three edges. The first links the source account to the source computer. The second links the destination account to the destination computer. The third links the two computers.
 
-1. Prepare the session and remove any graphs from an earlier run. Paste the block and click **Run Script**.
+1. Prepare the session and remove any graphs from an earlier run.
+
+    Paste the block and click **Run Script**.
 
     ```sql
     <copy>
-    -- -------------LAB 1 TASK 2 STEP 1-------------
     ALTER SESSION FORCE PARALLEL QUERY;
     ALTER SESSION ENABLE PARALLEL DDL;
     ALTER SESSION ENABLE PARALLEL DML;
@@ -73,11 +75,12 @@ The edges come from the event tables. One event table can feed more than one edg
     </copy>
     ```
 
-2. Create the ground-truth graph from the `REDTEAM` table. Paste the block and click **Run Script**.
+2. Create the ground-truth graph from the `REDTEAM` table.
+
+    Paste the block and click **Run Script**.
 
     ```sql
     <copy>
-    -- -------------LAB 1 TASK 2 STEP 2-------------
     CREATE PROPERTY GRAPH IF NOT EXISTS lanl_ground_truth_graph
       VERTEX TABLES (
         user_domain
@@ -107,11 +110,12 @@ The edges come from the event tables. One event table can feed more than one edg
 
     Each `REDTEAM` row becomes two edges. An `authenticated` edge links the compromised account to the computer it started from. A `compromised` edge links that computer to the computer the intruder reached.
 
-3. Create the cyber graph from the `AUTH`, `DNS`, `FLOWS`, and `PROC` tables. Paste the block and click **Run Script**.
+3. Create the cyber graph from the `AUTH`, `DNS`, `FLOWS`, and `PROC` tables.
+
+    Paste the block and click **Run Script**.
 
     ```sql
     <copy>
-    -- -------------LAB 1 TASK 2 STEP 3-------------
     CREATE PROPERTY GRAPH IF NOT EXISTS lanl_cyber_graph
       VERTEX TABLES (
         user_domain
@@ -179,11 +183,12 @@ The edges come from the event tables. One event table can feed more than one edg
 
     The `AUTH` edges keep the `redteam` property. It marks the authentication events that belong to the security exercise.
 
-4. Check that both graphs exist. Paste the query and click **Run Script**.
+4. Check that both graphs exist.
+
+    Paste the query and click **Run Script**.
 
     ```sql
     <copy>
-    -- -------------LAB 1 TASK 2 STEP 4-------------
     SELECT graph_name
     FROM user_property_graphs
     ORDER BY graph_name;
@@ -192,13 +197,15 @@ The edges come from the event tables. One event table can feed more than one edg
 
     The query returns `LANL_CYBER_GRAPH` and `LANL_GROUND_TRUTH_GRAPH`.
 
-5. Query the ground-truth graph. This query counts the `compromised` edges, one for each compromise event.
+5. Query the ground-truth graph.
+
+    This query counts the `compromised` edges, one for each compromise event.
 
     ```sql
     <copy>
-    -- -------------LAB 1 TASK 2 STEP 5-------------
     SELECT COUNT(*) AS compromise_events
-    FROM GRAPH_TABLE ( lanl_ground_truth_graph
+    FROM GRAPH_TABLE (
+      lanl_ground_truth_graph
       MATCH (s IS computer) -[e IS compromised]-> (d IS computer)
       COLUMNS ( e.id AS id )
     );
@@ -217,6 +224,6 @@ You may now **proceed to the next lab**.
 
 ## Acknowledgements
 
-* **Author** - Karin Patenge, Database Product Management
-* **Contributors** - Léo Nicolle (Linkurious), Hans Viehmann (Oracle AI Database Product Management), Ramu Murakami Gutierrez (Oracle AI Database Product Management), Kevin Lazarz (Oracle AI Database Product Management), Teodor Lavric (Oracle AI Database Product Management), Marco Antonio Luchian (Oracle AI Database Product Management)
-* **Last Updated By/Date** - Karin Patenge, December 2026
+- **Author** - Karin Patenge (Oracle AI Database Product Management, Spatial and Graph), December 2026
+- **Contributors** - Léo Nicolle (Linkurious), Hans Viehmann (Oracle AI Database Product Management), Ramu Murakami Gutierrez (Oracle AI Database Product Management), Kevin Lazarz (Oracle AI Database Product Management), Teodor Lavric (Oracle AI Database Product Management), Marco Antonio Luchian (Oracle AI Database Product Management)
+- **Last Updated By/Date** - Karin Patenge (Oracle AI Database Product Management, Spatial and Graph), December 2026

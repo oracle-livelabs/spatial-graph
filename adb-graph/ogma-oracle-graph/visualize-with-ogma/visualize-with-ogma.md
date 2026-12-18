@@ -15,7 +15,9 @@ In this lab, you will:
 
 ## Task 1: Open JupyterLab
 
-1. Launch JupyterLab in your browser using the environment details provided in the login info of the workshop.
+1. On your workshop reservation page, click **View Login Info**.
+
+    Launch **JupyterLab** in your browser using the **Environment Details**.
 
     ![JupyterLab environment details](images/jupyter-lab-env.png " ")
 
