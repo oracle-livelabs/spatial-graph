@@ -21,35 +21,33 @@ In this lab, you will:
 
 3. Upload `service-centers.geojson`, and then select **Create**.
 
-4. Select your workshop connection in **Upload to connection**.
+    ![Upload service centers](./images/upload-service-centers.png "Upload service centers")
 
-5. Set the destination dataset name to `SERVICE_CENTERS`, review the detected columns, and then select **Submit**.
+5. Review the default settings and detected columns, and then select **Submit**.
 
-6. Open the dataset properties and confirm that `CENTER_ID` is the key and that the GeoJSON geometry column contains points.
+    ![Create service centers](./images/create-service-centers.png "Create service centers")
+
+6. Open the dataset warning and confirm that `CENTER_ID` is the key and that the GeoJSON geometry column contains points.
+
+    ![Create service centers](./images/service-centers-issues.png "Create service centers")
+    ![Validate service centers](./images/validate-service-centers.png "Validate service centers")
 
 ## Task 2: Upload the address, movement, and weather datasets
 
-1. Upload `service-center-addresses.csv` through **Create Dataset** > **Local File**. Name it `SERVICE_CENTER_ADDRESSES`. Use `CENTER_ID` as the key. Retain the address fields as text.
+1. Upload `service-center-addresses.csv` through **Create Dataset** > **Local File**. Retain the address fields as strings. Use `CENTER_ID` as the key.
 
 2. Repeat the Local File upload for field-asset-history.geojson.
 
-3. Name the dataset `FIELD_ASSET_HISTORY`, use `OBS_ID` as the key, and confirm that Spatial Studio imports `OBSERVED_AT` as a date or timestamp column.
+3. Name the dataset `FIELD_ASSET_HISTORY`, use `OBS_ID` as the key, and confirm that Spatial Studio imports `OBSERVED_AT` as a date column.
+
+    ![Field asset history properties](./images/field-asset-history-properties.png "Field asset history properties")
 
 4. Repeat the upload for weather-observations.geojson.
 
-5. Name the dataset `WEATHER_OBSERVATIONS`, use `OBS_ID` as the key, and confirm that `WIND_SPEED` is numeric.
+5. Name the dataset `WEATHER_OBSERVATIONS` and confirm that `WIND_SPEED` is numeric. Then use `OBS_ID` as the key.
 
-6. Return to **Datasets** and verify that all four datasets appear without unresolved key or geometry warnings.
-
-    If a warning appears, open it, go to the dataset columns, assign the stated key column, validate the key, and apply the change.
-
-## Task 3: Check your work
-
-1. Confirm that the Datasets page contains `SERVICE_CENTERS`, `SERVICE_CENTER_ADDRESSES`, `FIELD_ASSET_HISTORY`, and `WEATHER_OBSERVATIONS`.
-
-2. Open each dataset and use its preview to confirm that the points fall in the northeastern United States.
-
-3. Confirm that `FIELD_ASSET_HISTORY` contains repeated `ASSET_ID` values with different `OBSERVED_AT` timestamps.
+    ![Create weather observations](./images/create-weather-observations.png "Create weather observations")
+    ![Create weather Properties](./images/create-weather-properties.png "Create weather properties")
 
     You may now **proceed to the next lab**.
 
