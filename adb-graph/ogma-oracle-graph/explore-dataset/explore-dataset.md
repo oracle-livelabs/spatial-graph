@@ -169,13 +169,11 @@ The `ID` column numbers the lines of the original file. An empty value (`NULL`) 
     Paste the query into the worksheet and click **Run Script**.
 
     ```sql
-    <copy>
     SELECT table_name, num_rows
     FROM user_tables
     WHERE table_name IN ('AUTH', 'DNS', 'FLOWS', 'PROC', 'REDTEAM',
                          'COMPUTER', 'USER_DOMAIN', 'PROCESS')
     ORDER BY num_rows DESC;
-    </copy>
     ```
 
     `AUTH` is the largest table and `REDTEAM` the smallest. `COMPUTER`, `USER_DOMAIN`, and `PROCESS` list the distinct computers, accounts, and processes from the event tables.
@@ -185,7 +183,6 @@ The `ID` column numbers the lines of the original file. An empty value (`NULL`) 
     This query groups the red team events by the computer they started from.
 
     ```sql
-    <copy>
     SELECT src_computer,
            COUNT(*)                     AS events,
            COUNT(DISTINCT user_domain)  AS accounts,
@@ -193,7 +190,6 @@ The `ID` column numbers the lines of the original file. An empty value (`NULL`) 
     FROM redteam
     GROUP BY src_computer
     ORDER BY events DESC;
-    </copy>
     ```
 
     The query returns four computers. `C17693` leads by far, as the red team diagram shows.
@@ -203,7 +199,6 @@ The `ID` column numbers the lines of the original file. An empty value (`NULL`) 
     Each `REDTEAM` row points at one `AUTH` row with the same time, account, source computer, and destination computer.
 
     ```sql
-    <copy>
     SELECT r.time, r.user_domain, r.src_computer, r.dst_computer,
            a.auth_type, a.logon_type, a.auth_orientation,
            a.success_failure, a.redteam
@@ -215,7 +210,6 @@ The `ID` column numbers the lines of the original file. An empty value (`NULL`) 
       AND a.dst_computer    = r.dst_computer
     ORDER BY r.time
     FETCH FIRST 5 ROWS ONLY;
-    </copy>
     ```
 
     The `AUTH` columns add what `REDTEAM` leaves out, such as the authentication type and the outcome. The `REDTEAM` column holds `1` in every row.

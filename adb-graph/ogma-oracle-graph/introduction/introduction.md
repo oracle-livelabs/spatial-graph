@@ -14,7 +14,9 @@ Estimated Workshop Time: 1 hour
 
 This short clip shows where the workshop leads: an Ogma view of the stolen credentials in the LANL data. Ogma groups the victim computers by the attacker identity that reached them and replays the logons on a timeline. The clip has no sound.
 
-[Ogma visualization of the stolen credentials in the LANL data](video:https://oracle-livelabs.github.io/spatial-graph/adb-graph/ogma-oracle-graph/introduction/images/ogma-demo-stolen-credentials.mp4:medium)
+[](youtube:EOJ9ExnQCXk)
+
+*Video: Stolen Credentials: How One Admin Account Opened Up the Network | Oracle Graph Cyber Security*
 
 ### Objectives
 
@@ -26,7 +28,8 @@ In this workshop, you follow this path:
 | Lab 0: Exploring the Dataset | Explore the LANL event tables with SQL. | Database Actions |
 | Lab 1: Create the Cyber Threat Graphs | Create two SQL Property Graphs on top of the event tables. | SQL Worksheet |
 | Lab 2: Visualize the Cyber Threat Graphs | Explore the attack paths interactively. | Linkurious Ogma in JupyterLab |
-| Lab 3: Analyze the Cyber Threat Graphs | Investigate three threat scenarios with graph pattern matching and PageRank. | Graph Studio |
+| Lab 3: Profile User Behavior | Measure when each account is active and on which computers it works, and find accounts that leave their routine. | SQL Worksheet |
+| Lab 4: Analyze the Cyber Threat Graphs | Investigate three threat scenarios with graph pattern matching and PageRank. | Graph Studio |
 {: title="Your path through the workshop"}
 
 ### Key Concepts

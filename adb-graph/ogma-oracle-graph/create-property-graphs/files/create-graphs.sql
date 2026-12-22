@@ -6,7 +6,7 @@
  *
  * File name: 11-create_graphs.sql
  * Author: Karin Patenge
- * Last updated: 2026-11-24
+ * Last updated: 2026-12-22
  *
  *****************************************************************************/
 
@@ -79,21 +79,11 @@ CREATE PROPERTY GRAPH IF NOT EXISTS lanl_cyber_graph
       SOURCE KEY ( src_computer ) REFERENCES computer ( computer )
       DESTINATION KEY ( dst_computer ) REFERENCES computer ( computer )
       LABEL flows_connected PROPERTIES ( id, time, duration, src_computer, src_port, dst_port, dst_computer, protocol, packet_cnt, byte_cnt ),
-    proc AS proc_user_authenticated_computer
-      KEY ( id )
-      SOURCE KEY ( user_domain ) REFERENCES user_domain ( user_domain )
-      DESTINATION KEY ( computer ) REFERENCES computer ( computer )
-      LABEL proc_connected PROPERTIES ( id, time, user_domain, computer ),
     proc AS proc_computer_runs_process
       KEY ( id )
       SOURCE KEY ( computer ) REFERENCES computer ( computer )
       DESTINATION KEY ( process_name ) REFERENCES process ( process )
       LABEL ran PROPERTIES ( id, time, computer, process_name, start_end ),
-    auth AS auth_src_user_authenticated_src_computer
-      KEY ( id )
-      SOURCE KEY ( src_user_domain ) REFERENCES user_domain ( user_domain )
-      DESTINATION KEY ( src_computer ) REFERENCES computer ( computer )
-      LABEL auth_src_authenticated PROPERTIES (id, time, src_user_domain, src_computer, auth_type, logon_type, auth_orientation, success_failure, redteam ),
     auth AS auth_dst_user_authenticated_dst_computer
       KEY ( id )
       SOURCE KEY ( dst_user_domain ) REFERENCES user_domain ( user_domain )

@@ -33,7 +33,13 @@
       "filename": "../../visualize-with-ogma/visualize-with-ogma.md"
     },
     {
-      "title": "Lab 3: Analyze the Cyber Threat Graphs using SQL",
+      "title": "Lab 3: Profile User Behavior",
+      "description": "Measure the usual behavior of each account and find accounts that leave their routine.",
+      "type": "livelabs",
+      "filename": "../../profile-user-behavior/profile-user-behavior.md"
+    },
+    {
+      "title": "Lab 4: Analyze the Cyber Threat Graphs using SQL",
       "description": "Import and run the Graph Studio notebooks that analyze the cyber threat graphs.",
       "type": "livelabs",
       "filename": "../../analyze-graphs/analyze-graphs.md"

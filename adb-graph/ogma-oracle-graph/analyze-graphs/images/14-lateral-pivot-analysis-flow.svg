@@ -90,7 +90,7 @@
 <text x="140.0" y="839" font-family="'Oracle Sans', 'Oracle Sans UI', Inter, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="600" fill="#171513">Identity Behind the Beachhead</text>
 <text x="140.0" y="867" font-family="'Oracle Sans', 'Oracle Sans UI', Inter, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="15" fill="#4D4541">Accounts whose credentials were used from C17693 in the half hour before and during its busiest hour.</text>
 <rect x="140.0" y="879" width="183.7" height="21" rx="4" fill="#DCEFF4"/>
-<text x="149.0" y="894" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="12.5" fill="#1F5661">auth_src_authenticated</text>
+<text x="149.0" y="894" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="12.5" fill="#1F5661">auth_dst_authenticated</text>
 <rect x="118.0" y="943" width="1342.0" height="115" rx="6" fill="#2F6871"/>
 <rect x="123.0" y="943" width="1337.0" height="115" rx="6" fill="#FFFFFF"/>
 <rect x="123.0" y="943" width="10" height="115" fill="#FFFFFF"/>

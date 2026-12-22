@@ -13,7 +13,7 @@ In **Lab 2: Visualize the Cyber Threat Graphs**, you saw the attack paths. Now y
 
 The notebooks combine two graph techniques:
 
-- **Graph pattern matching.** SQL queries with the `GRAPH_TABLE` operator match paths in the property graphs from Lab 1. For example, the pattern `(u IS user_domain) -[e IS auth_src_authenticated]-> (c IS computer)` links each account to the computer that used its credentials.
+- **Graph pattern matching.** SQL queries with the `GRAPH_TABLE` operator match paths in the property graphs from Lab 1. For example, the pattern `(u IS user_domain) -[e IS auth_dst_authenticated]-> (v IS computer) <-[h IS auth_connected]- (c IS computer)` with `e.id = h.id` links each account to the computer that used its credentials.
 - **Graph algorithms.** The `DBMS_OGA.PAGERANK` function computes how central each computer is in the network. The notebooks use the scores to judge the impact of a compromise.
 
 > **Key idea:** Each notebook compares its results with the known compromise events in the ground-truth graph. That comparison shows how many known compromises a pattern catches and which unlabeled computers deserve a closer look.

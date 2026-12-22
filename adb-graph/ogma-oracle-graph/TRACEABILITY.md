@@ -13,6 +13,7 @@ Internal record of the sources used to build this workshop. Not part of the lear
 | LANL dataset diagrams in `LiveLabs workshop/media/Claude` (created with Claude) | Oracle-owned, AI-assisted | Four diagrams in Lab 0: Exploring the Dataset, with headers and footers moved into markdown | Not required |
 | [LANL Comprehensive, Multi-Source Cyber-Security Events](https://csr.lanl.gov/data/cyber1/) | External, public domain (LANL waived all copyright) | Dataset, dataset description, and statistics | Cite A. D. Kent, LANL 2015, doi:10.17021/1179829 |
 | Microsoft, MITRE ATT&CK, and MITRE CAR documentation on NTLM and pass-the-hash | External, public web pages | Why NTLM Matters in Lab 0: Exploring the Dataset, paraphrased | Linked in Learn More |
+| Internal proposal of a colleague (December 2026): baseline of each user (first and last activity, number of computers, direct and indirect) and deviations from it | Oracle-owned, internal | Concept of Lab 3: Profile User Behavior. Communities are left out for now. | Not required |
 
 ## Third-Party Material
 
@@ -28,7 +29,9 @@ Internal record of the sources used to build this workshop. Not part of the lear
 | `explore-dataset/images/lanl-five-files.svg` | Lab 0 | Diagram 2 of `media/Claude`, header and footer removed |
 | `explore-dataset/images/lanl-regular-data-flow.svg` | Lab 0 | Diagram 3 of `media/Claude`, header removed |
 | `explore-dataset/images/lanl-red-team-data-flows.svg` | Lab 0 | Diagram 4 of `media/Claude`, header and footer removed |
-| `create-property-graphs/files/create-graphs.sql` | Lab 1 | Unchanged copy of `ogma-oracle-livelabs/scripts/11-create_graphs.sql` |
+| `create-property-graphs/files/create-graphs.sql` | Lab 1 | Based on `ogma-oracle-livelabs/scripts/11-create_graphs.sql`. Since 2026-12-22, `LANL_CYBER_GRAPH` follows a colleague's proposal: without the edge tables `auth_src_authenticated` and `proc_connected`. |
+| `profile-user-behavior/files/profile-user-behavior.sql` | Lab 3 | Written for this workshop; same SQL blocks as the lab |
+| `profile-user-behavior/images/direct-indirect-computers.svg` | Lab 3 | Created with Claude for this workshop |
 
 The four SVG diagrams carry a C2PA content credential from Anthropic. Removing the headers and footers changed the files after signing.
 

@@ -35,7 +35,9 @@ In this lab, you will:
 
     This notebook introduces Ogma, a graph visualization toolkit, and its basic concepts: nodes, edges, styles and layouts. Using a small sample graph of people in an organization, you see how a few lines of code produce a fully interactive graph. You color and size nodes from their data, rearrange them with force and hierarchical layouts, and group them by department.
 
-    [](video:https://example.com/path/to/1-1280.webm)
+    [](youtube:vo1KnZxWMbk)
+
+    *Video: Getting Started with Ogma in Jupyter: Nodes, Edges, Styles and Layouts | Oracle Graph Cyber Security 1/5*
 
     **Proceed to the next notebook**.
 
@@ -43,7 +45,9 @@ In this lab, you will:
 
     This notebook loads your data straight into Ogma to show you its overall shape. It fetches the first 10,000 rows of the LANL dataset and displays them as a graph of users, computers and processes. The Ogma Oracle parser retrieves all the properties of each node and edge from their IDs. You can change the number of rows in `queries/entire-graph.sql`.
 
-    [](video:https://example.com/path/to/2-1280.webm)
+    [](youtube:3ExoG5xhQRE)
+
+    *Video: Visualizing a Whole Cyber Dataset from Oracle Property Graph with Ogma | Oracle Graph Cyber Security 2/5*
 
     **Proceed to the next notebook**.
 
@@ -51,7 +55,9 @@ In this lab, you will:
 
     This notebook shows everything the red team did: the computers they used, the accounts they logged in with and the machines they reached with those accounts. It's a good starting point to see how far the attack spread and how it was structured.
 
-    [](video:https://example.com/path/to/3-1280.webm)
+    [](youtube:7QwGWWMtfOc)
+
+    *Video: Mapping a Red Team Attack with Oracle Property Graph and Ogma | Oracle Graph Cyber Security 3/5*
 
     **Proceed to the next notebook**.
 
@@ -59,7 +65,9 @@ In this lab, you will:
 
     This notebook follows a common graph exploration workflow: start with a few nodes and edges and add more as you go. The graph begins with the computers the attackers used. Click a node to fetch its neighboring nodes and edges from the database and add them to the graph.
 
-    [](video:https://example.com/path/to/4-1280.webm)
+    [](youtube:gMEXdrItaWE)
+
+    *Video: Click-to-Expand Graph Exploration with Ogma and Oracle Property Graph | Oracle Graph Cyber Security 4/5*
 
     **Proceed to the next notebook**.
 
@@ -67,7 +75,9 @@ In this lab, you will:
 
     This notebook is a more complete application that lets you rearrange the attack graph so it's easier to read. With the hierarchical layout, attacker hosts are at the top, the accounts they used are in the middle and the machines they reached are at the bottom. Click a node to highlight its attack path and see the patterns and roles of each attacker. Turn on group victims by attacker to gather the machines reached by each account into one cluster. The clusters show that some credentials were used widely and others barely at all. The widely used ones likely belonged to network administrators.
 
-    [](video:https://example.com/path/to/5-1280.webm)
+    [](youtube:9z-qGIZH0cA)
+
+    *Video: Following Stolen Credentials with Graph Grouping and Layouts in Ogma | Oracle Graph Cyber Security 5/5*
 
 You may now **proceed to the next lab**.
 

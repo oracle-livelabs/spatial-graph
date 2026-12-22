@@ -36,13 +36,11 @@ In this lab, you will:
     It lists the tables that the graphs use.
 
     ```sql
-    <copy>
     SELECT table_name, num_rows
     FROM user_tables
     WHERE table_name IN ('AUTH', 'DNS', 'FLOWS', 'PROC', 'REDTEAM',
                          'COMPUTER', 'USER_DOMAIN', 'PROCESS')
     ORDER BY table_name;
-    </copy>
     ```
 
     The query returns eight rows. `NUM_ROWS` shows the row count from the last statistics run.
@@ -58,21 +56,19 @@ Both graphs share the same three vertex tables:
 | `process` | `PROCESS` | A program that runs on a computer |
 {: title="Vertex tables of both graphs"}
 
-The edges come from the event tables. One event table can feed more than one edge table. For example, one `AUTH` row produces three edges. The first links the source account to the source computer. The second links the destination account to the destination computer. The third links the two computers.
+The edges come from the event tables. One event table can feed more than one edge table. For example, one `AUTH` row produces two edges. The first links the destination account to the destination computer. The second links the source computer to the destination computer. The graph takes the account of an authentication event from the destination side. In 98 percent of the events, including every red team event, the source and the destination account are the same.
 
 1. Prepare the session and remove any graphs from an earlier run.
 
     Paste the block and click **Run Script**.
 
     ```sql
-    <copy>
     ALTER SESSION FORCE PARALLEL QUERY;
     ALTER SESSION ENABLE PARALLEL DDL;
     ALTER SESSION ENABLE PARALLEL DML;
 
     DROP PROPERTY GRAPH IF EXISTS lanl_ground_truth_graph;
     DROP PROPERTY GRAPH IF EXISTS lanl_cyber_graph;
-    </copy>
     ```
 
 2. Create the ground-truth graph from the `REDTEAM` table.
@@ -80,7 +76,6 @@ The edges come from the event tables. One event table can feed more than one edg
     Paste the block and click **Run Script**.
 
     ```sql
-    <copy>
     CREATE PROPERTY GRAPH IF NOT EXISTS lanl_ground_truth_graph
       VERTEX TABLES (
         user_domain
@@ -105,7 +100,6 @@ The edges come from the event tables. One event table can feed more than one edg
           DESTINATION KEY ( dst_computer ) REFERENCES computer ( computer )
           LABEL compromised PROPERTIES ( id, time, user_domain, src_computer, dst_computer )
       );
-    </copy>
     ```
 
     Each `REDTEAM` row becomes two edges. An `authenticated` edge links the compromised account to the computer it started from. A `compromised` edge links that computer to the computer the intruder reached.
@@ -115,7 +109,6 @@ The edges come from the event tables. One event table can feed more than one edg
     Paste the block and click **Run Script**.
 
     ```sql
-    <copy>
     CREATE PROPERTY GRAPH IF NOT EXISTS lanl_cyber_graph
       VERTEX TABLES (
         user_domain
@@ -139,21 +132,11 @@ The edges come from the event tables. One event table can feed more than one edg
           SOURCE KEY ( src_computer ) REFERENCES computer ( computer )
           DESTINATION KEY ( dst_computer ) REFERENCES computer ( computer )
           LABEL flows_connected PROPERTIES ( id, time, duration, src_computer, src_port, dst_port, dst_computer, protocol, packet_cnt, byte_cnt ),
-        proc AS proc_user_authenticated_computer
-          KEY ( id )
-          SOURCE KEY ( user_domain ) REFERENCES user_domain ( user_domain )
-          DESTINATION KEY ( computer ) REFERENCES computer ( computer )
-          LABEL proc_connected PROPERTIES ( id, time, user_domain, computer ),
         proc AS proc_computer_runs_process
           KEY ( id )
           SOURCE KEY ( computer ) REFERENCES computer ( computer )
           DESTINATION KEY ( process_name ) REFERENCES process ( process )
           LABEL ran PROPERTIES ( id, time, computer, process_name, start_end ),
-        auth AS auth_src_user_authenticated_src_computer
-          KEY ( id )
-          SOURCE KEY ( src_user_domain ) REFERENCES user_domain ( user_domain )
-          DESTINATION KEY ( src_computer ) REFERENCES computer ( computer )
-          LABEL auth_src_authenticated PROPERTIES (id, time, src_user_domain, src_computer, auth_type, logon_type, auth_orientation, success_failure, redteam ),
         auth AS auth_dst_user_authenticated_dst_computer
           KEY ( id )
           SOURCE KEY ( dst_user_domain ) REFERENCES user_domain ( user_domain )
@@ -165,18 +148,15 @@ The edges come from the event tables. One event table can feed more than one edg
           DESTINATION KEY ( dst_computer ) REFERENCES computer ( computer )
           LABEL auth_connected PROPERTIES (id, time, src_computer, dst_computer, redteam )
       );
-    </copy>
     ```
 
-    The cyber graph has seven edge labels:
+    The cyber graph has five edge labels:
 
     | Edge label | Source table | From | To |
     | --- | --- | --- | --- |
     | `resolved` | `DNS` | Computer that asks | Computer it resolves |
     | `flows_connected` | `FLOWS` | Source computer | Destination computer |
-    | `proc_connected` | `PROC` | Account | Computer that runs the process |
     | `ran` | `PROC` | Computer | Process that starts or stops |
-    | `auth_src_authenticated` | `AUTH` | Source account | Source computer |
     | `auth_dst_authenticated` | `AUTH` | Destination account | Destination computer |
     | `auth_connected` | `AUTH` | Source computer | Destination computer |
     {: title="Edge labels of the cyber graph"}
@@ -188,11 +168,9 @@ The edges come from the event tables. One event table can feed more than one edg
     Paste the query and click **Run Script**.
 
     ```sql
-    <copy>
     SELECT graph_name
     FROM user_property_graphs
     ORDER BY graph_name;
-    </copy>
     ```
 
     The query returns `LANL_CYBER_GRAPH` and `LANL_GROUND_TRUTH_GRAPH`.
@@ -202,14 +180,12 @@ The edges come from the event tables. One event table can feed more than one edg
     This query counts the `compromised` edges, one for each compromise event.
 
     ```sql
-    <copy>
     SELECT COUNT(*) AS compromise_events
     FROM GRAPH_TABLE (
       lanl_ground_truth_graph
       MATCH (s IS computer) -[e IS compromised]-> (d IS computer)
       COLUMNS ( e.id AS id )
     );
-    </copy>
     ```
 
     The count matches the number of rows in the `REDTEAM` table.
