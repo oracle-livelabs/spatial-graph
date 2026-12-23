@@ -1,6 +1,16 @@
 # Source Traceability
 
+## Introduction
+
 Internal record of the sources used to build this workshop. Not part of the learner-facing content.
+
+### Objectives
+
+- Record the origin of each text, dataset, script, and image in the workshop.
+- Record the classification of each source and the attribution it requires.
+- Record approvals for third-party material.
+
+Estimated Time: 5 minutes to review
 
 ## Sources
 
@@ -35,6 +45,8 @@ Internal record of the sources used to build this workshop. Not part of the lear
 
 The four SVG diagrams carry a C2PA content credential from Anthropic. Removing the headers and footers changed the files after signing.
 
-## Contributors
+## Acknowledgements
 
-Kevin Lazarz (Oracle AI Database Product Management), Teodor Lavric (Oracle AI Database Product Management), Marco Antonio Luchian (Oracle AI Database Product Management)
+- **Author** - Karin Patenge (Oracle AI Database Product Management, Spatial and Graph), December 2026
+- **Contributors** - Léo Nicolle (Linkurious), Hans Viehmann (Oracle AI Database Product Management), Kevin Lazarz (Oracle AI Database Product Management), Teodor Lavric (Oracle AI Database Product Management), Marco Antonio Luchian (Oracle AI Database Product Management)
+- **Last Updated By/Date** - Karin Patenge (Oracle AI Database Product Management, Spatial and Graph), December 2026

@@ -1,5 +1,7 @@
 # Workshop Details
 
+## Introduction
+
 Reusable text for the LiveLabs Workshop Management System (WMS). Keep it aligned with `workshops/sandbox/manifest.json`.
 
 * **WMS ID** - 12172
@@ -8,6 +10,13 @@ Reusable text for the LiveLabs Workshop Management System (WMS). Keep it aligned
 * **Environment** - LiveLabs Sandbox (green button) with Oracle Autonomous AI Database 26ai and JupyterLab, built from an image that the LiveLabs team provides
 * **Sandbox instructions** - `workshops/sandbox/index.html`. Link this page in WMS so that learners see **Preview Sandbox Instructions** when they click **Start**.
 * **Help alias** - livelabs-help-db_us@oracle.com (as in the manifest)
+
+### Objectives
+
+- Provide the title, the descriptions, the outline, the prerequisites, and the time for the workshop details in WMS.
+- List the open items before publication.
+
+Estimated Time: 2 hours
 
 ## Title
 
@@ -41,9 +50,9 @@ In this workshop, you investigate real network activity that Los Alamos National
 * Basic SQL skills
 * Optional: basic familiarity with JavaScript
 
-## Estimated Time
+## Time per Lab
 
-2 hours (About the Cyber Threat: 7 min, Lab 0: 15 min, Lab 1: 10 min, Lab 2: 15 min, Lab 3: 25 min, Lab 4: 45 min, optional quiz: 5 min). Lab 4 includes about 20 minutes of long-running queries.
+2 hours in total (About the Cyber Threat: 7 min, Lab 0: 15 min, Lab 1: 10 min, Lab 2: 15 min, Lab 3: 25 min, Lab 4: 45 min, optional quiz: 5 min). Lab 4 includes about 20 minutes of long-running queries.
 
 ## Open Items Before Publication
 
@@ -54,6 +63,8 @@ In this workshop, you investigate real network activity that Los Alamos National
 * Help alias: confirm `livelabs-help-db_us@oracle.com` or `livelabs-help-sg_us@oracle.com`.
 * Ogma license terms for the sandbox.
 
-## Contributors
+## Acknowledgements
 
-Kevin Lazarz (Oracle AI Database Product Management), Teodor Lavric (Oracle AI Database Product Management), Marco Antonio Luchian (Oracle AI Database Product Management)
+- **Author** - Karin Patenge (Oracle AI Database Product Management, Spatial and Graph), December 2026
+- **Contributors** - Léo Nicolle (Linkurious), Hans Viehmann (Oracle AI Database Product Management), Kevin Lazarz (Oracle AI Database Product Management), Teodor Lavric (Oracle AI Database Product Management), Marco Antonio Luchian (Oracle AI Database Product Management)
+- **Last Updated By/Date** - Karin Patenge (Oracle AI Database Product Management, Spatial and Graph), December 2026
