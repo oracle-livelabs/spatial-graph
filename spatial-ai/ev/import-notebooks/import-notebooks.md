@@ -140,5 +140,6 @@ You may now **proceed to the next lab**.
 
 ## Acknowledgements
 
-* **Author** - David Lapp, Product Manager
-* **Last Updated By/Date** - Karin Patenge, Oracle AI Database Product Management, Spatial and Graph, December 2026
+- **Author** - Karin Patenge, Oracle AI Database Product Management, Spatial and Graph, December 2026
+- **Contributors** - Léo Nicolle (Linkurious), Hans Viehmann, Ramu Murakami Gutierrez
+- **Last Updated By/Date** - Karin Patenge, Oracle AI Database Product Management, Spatial and Graph, December 2026

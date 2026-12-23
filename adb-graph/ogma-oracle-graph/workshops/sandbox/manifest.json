@@ -1,0 +1,59 @@
+{
+  "workshoptitle": "From Security Events to Attack Paths: Graph-powered Cyber Threat Hunting using Oracle Property Graph and Linkurious Ogma",
+  "help": "livelabs-help-db_us@oracle.com",
+  "tutorials": [
+    {
+      "title": "Introduction",
+      "description": "Workshop overview, objectives, and what the sandbox sets up for you.",
+      "type": "livelabs",
+      "filename": "../../introduction/introduction.md"
+    },
+    {
+      "title": "About the Cyber Threat",
+      "description": "The threat you investigate, the LANL data that records it, and what regular network activity looks like.",
+      "type": "livelabs",
+      "filename": "../../about-cyber-threat/about-cyber-threat.md"
+    },
+    {
+      "title": "Lab 0: Exploring the Dataset",
+      "description": "Connect to the Autonomous AI Database and explore the cyber-security dataset.",
+      "type": "livelabs",
+      "filename": "../../explore-dataset/explore-dataset.md"
+    },
+    {
+      "title": "Lab 1: Create the Cyber Threat Graphs",
+      "description": "Open a SQL worksheet and create the cyber threat property graphs.",
+      "type": "livelabs",
+      "filename": "../../create-property-graphs/create-property-graphs.md"
+    },
+    {
+      "title": "Lab 2: Visualize the Cyber Threat Graphs",
+      "description": "Open JupyterLab and visualize the cyber threat graphs with Ogma.",
+      "type": "livelabs",
+      "filename": "../../visualize-with-ogma/visualize-with-ogma.md"
+    },
+    {
+      "title": "Lab 3: Profile User Behavior",
+      "description": "Measure the usual behavior of each account and find accounts that leave their routine.",
+      "type": "livelabs",
+      "filename": "../../profile-user-behavior/profile-user-behavior.md"
+    },
+    {
+      "title": "Lab 4: Analyze the Cyber Threat Graphs using SQL",
+      "description": "Import and run the Graph Studio notebooks that analyze the cyber threat graphs.",
+      "type": "livelabs",
+      "filename": "../../analyze-graphs/analyze-graphs.md"
+    },
+    {
+      "title": "Optional: Check Your Understanding",
+      "description": "Answer ten questions about the cyber threat, the graphs, user behavior, and the threat scenarios.",
+      "type": "livelabs",
+      "filename": "../../knowledge-check/knowledge-check.md"
+    },
+    {
+      "title": "Need Help?",
+      "description": "Template to link to Need Help lab at the end of workshop.",
+      "filename": "https://raw.githubusercontent.com/oracle-livelabs/common/main/labs/need-help/need-help-freetier.md"
+    }
+  ]
+}
