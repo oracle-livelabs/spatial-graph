@@ -12,7 +12,7 @@
  *
  * File name: profile-user-behavior.sql
  * Author: Karin Patenge
- * Last updated: 2026-12-22
+ * Last updated: 2026-12-23
  *
  * Run as GRAPHUSER after create-graphs.sql.
  *
@@ -20,9 +20,10 @@
 
 -- Prepare the session
 
-ALTER SESSION FORCE PARALLEL QUERY;
-ALTER SESSION ENABLE PARALLEL DDL;
-ALTER SESSION ENABLE PARALLEL DML;
+BEGIN
+  CS_SESSION.SWITCH_SERVICE('HIGH');
+END;
+/
 
 -- Step 1a: Find the last red team event
 

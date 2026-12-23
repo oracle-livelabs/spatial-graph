@@ -64,9 +64,10 @@ The graph takes the account of an event from the destination side. In 98 percent
     Paste the block and click **Run Script**.
 
     ```sql
-    ALTER SESSION FORCE PARALLEL QUERY;
-    ALTER SESSION ENABLE PARALLEL DDL;
-    ALTER SESSION ENABLE PARALLEL DML;
+    BEGIN
+      CS_SESSION.SWITCH_SERVICE('HIGH');
+    END;
+    /
     ```
 
 ## Task 2: Define the Baseline
@@ -106,7 +107,7 @@ The next two blocks read all 113 million authentication events through the cyber
 
 1. Store the active hours of each account.
 
-    The table `USER_ACTIVITY` holds one row for each account, period, day, and hour with events. This block can take several minutes.
+    The table `USER_ACTIVITY` holds one row for each account, period, day, and hour with events. This block runs for about 15 seconds.
 
     ```sql
     DROP TABLE IF EXISTS user_activity;
@@ -133,7 +134,7 @@ The next two blocks read all 113 million authentication events through the cyber
 
 2. Store the direct and indirect computers of each account.
 
-    The table `USER_COMPUTERS` holds one row for each account, computer, link type, and period. The graph query matches each event of an account once, with its source and destination computer. The block stores the source computer as a direct computer and the destination computer as an indirect computer. This block can take several minutes.
+    The table `USER_COMPUTERS` holds one row for each account, computer, link type, and period. The graph query matches each event of an account once, with its source and destination computer. The block stores the source computer as a direct computer and the destination computer as an indirect computer. This block runs for about 20 seconds.
 
     ```sql
     DROP TABLE IF EXISTS user_computers;
@@ -184,7 +185,7 @@ The next two blocks read all 113 million authentication events through the cyber
 
     The query returns one row for each hour of the baseline. If the network follows a daily rhythm, the number of active accounts drops when people end their day.
 
-    The number of active accounts peaks at 7,952 in hour 15 of day 30. It drops in hours 17 and 18 and then stays between 4,500 and 4,900 through the night. Hour 4 of day 31 holds only half an hour, because the baseline ends there.
+    The number of active accounts peaks at 7,935 in hour 15 of day 30. It drops in hours 17 and 18 and then stays between 4,500 and 4,900 through the night. Hour 4 of day 31 holds only half an hour, because the baseline ends there.
 
     > **Key idea:** Many accounts are active around the clock. For them, the time of day says little about the person behind the account.
 
@@ -237,7 +238,7 @@ The next two blocks read all 113 million authentication events through the cyber
 
     The result shows how many accounts end their day in each hour of the baseline.
 
-    Of the 9,885 accounts with a baseline, 3,822 end their day between hour 14 and hour 18, most of them in hour 16. Another 5,001 accounts are still active in hour 3 or 4, when the baseline ends.
+    Of the 9,919 accounts with a baseline, 3,828 end their day between hour 14 and hour 18, most of them in hour 16. Another 5,003 accounts are still active in hour 3 or 4, when the baseline ends.
 
 4. Summarize the usual number of computers.
 
@@ -251,7 +252,7 @@ The next two blocks read all 113 million authentication events through the cyber
     FROM user_baseline;
     ```
 
-    The median account is active in 8 of the 15 hours. It uses 6 direct and 8 indirect computers. The maximum is 95 direct and 127 indirect computers.
+    The median account is active in 8 of the 15 hours. It uses 7 direct and 8 indirect computers. The maximum is 95 direct and 127 indirect computers.
 
 5. List the accounts with the most indirect computers.
 
@@ -353,7 +354,7 @@ Now you compare the red team period with the baseline. For each account, the nex
     FETCH APPROX FIRST 100 ROWS ONLY;
     ```
 
-    Five of the top ten accounts are stolen accounts, among them `U66@DOM1`, `U3635@DOM1`, and `U1723@DOM1`. The top three accounts are not stolen. `U6836@C15244` adds 2,346 new direct and 6,353 new indirect computers, `U1718@` adds 931 and 2,293, and `U7998@DOM1` adds 207 and 523. The first two names show quirks of the data: `U6836@C15244` is a local account of the computer `C15244`, and `U1718@` has no domain.
+    Five of the top ten accounts are stolen accounts, among them `U66@DOM1`, `U3635@DOM1`, and `U1723@DOM1`. The top three accounts are not stolen. `U6836@C15244` adds 2,347 new direct and 6,362 new indirect computers, `U1718@` adds 934 and 2,294, and `U7998@DOM1` adds 207 and 523. The first two names show quirks of the data: `U6836@C15244` is a local account of the computer `C15244`, and `U1718@` has no domain.
 
 3. Compare the stolen accounts with all other accounts.
 
@@ -368,7 +369,7 @@ Now you compare the red team period with the baseline. For each account, the nex
     ORDER BY stolen DESC;
     ```
 
-    The median stolen account uses 17.5 new direct and 16 new indirect computers in the red team period. The median of all other accounts is 7 for both. Off-hours activity does not separate the groups: the medians are 0.5 and 2 events.
+    The median stolen account uses 19.5 new direct and 18 new indirect computers in the red team period. The median of all other accounts is 7 and 8. Off-hours activity does not separate the groups: the medians are 0.5 and 2 events.
 
 4. Count the stolen accounts with a baseline.
 
@@ -402,7 +403,7 @@ Now you compare the red team period with the baseline. For each account, the nex
     );
     ```
 
-    30 of the top 100 accounts are stolen accounts. Among all 9,885 accounts with a baseline, only 90 are stolen, less than 1 percent. The ranking uses no labels, yet it finds stolen accounts about 33 times more often than a random pick.
+    30 of the top 100 accounts are stolen accounts. Among all 9,919 accounts with a baseline, only 90 are stolen, less than 1 percent. The ranking uses no labels, yet it finds stolen accounts about 33 times more often than a random pick.
 
 ### Findings
 
@@ -410,7 +411,7 @@ Now you compare the red team period with the baseline. For each account, the nex
 
 **Finding 2: The Red Team Used Accounts with Wide Reach.** `U66@DOM1`, the account that the red team used most, has the widest reach in the baseline: 95 direct and 127 indirect computers. Other stolen accounts, such as `U737@DOM1` and `U748@DOM1`, also rank among the 100 accounts with the most indirect computers. An intruder gains most from an account that already reaches many computers.
 
-**Finding 3: New Computers Point to Stolen Accounts.** In the red team period, stolen accounts use more than twice as many new computers as other accounts: a median of 17.5 against 7 new direct computers, and 16 against 7 new indirect computers. The ranking by new indirect computers puts 30 stolen accounts into its top 100.
+**Finding 3: New Computers Point to Stolen Accounts.** In the red team period, stolen accounts use more than twice as many new computers as other accounts: a median of 19.5 against 7 new direct computers, and 18 against 8 new indirect computers. The ranking by new indirect computers puts 30 stolen accounts into its top 100.
 
 **Finding 4: Off-Hours Activity Does Not Help Here.** Half of the stolen accounts show no off-hours activity at all, and their median is lower than that of other accounts. The baseline covers only one afternoon and one night, and many stolen accounts were active in all of its hours. A baseline of several full days would test the time of day properly.
 
@@ -442,5 +443,5 @@ You may now **proceed to the next lab**.
 ## Acknowledgements
 
 - **Author** - Karin Patenge (Oracle AI Database Product Management, Spatial and Graph), December 2026
-- **Contributors** - Léo Nicolle (Linkurious), Hans Viehmann (Oracle AI Database Product Management), Ramu Murakami Gutierrez (Oracle AI Database Product Management), Kevin Lazarz (Oracle AI Database Product Management), Teodor Lavric (Oracle AI Database Product Management), Marco Antonio Luchian (Oracle AI Database Product Management)
+- **Contributors** - Léo Nicolle (Linkurious), Hans Viehmann (Oracle AI Database Product Management), Kevin Lazarz (Oracle AI Database Product Management), Teodor Lavric (Oracle AI Database Product Management), Marco Antonio Luchian (Oracle AI Database Product Management)
 - **Last Updated By/Date** - Karin Patenge (Oracle AI Database Product Management, Spatial and Graph), December 2026

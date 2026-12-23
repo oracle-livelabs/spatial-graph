@@ -27,7 +27,7 @@ In this lab, you will:
 
 ## Task 1: Open a SQL Worksheet
 
-1. On your reservation page, click **View Login Info**. Copy the **SQL Worksheet URL**, the database user `GRAPHUSER`, and its password.
+1. On your workshop reservation page, click **View Login Info**. Copy the **SQL Worksheet URL**, the database user `GRAPHUSER`, and its password.
 
 2. Open the SQL Worksheet URL in a new browser tab and sign in as `GRAPHUSER`.
 
@@ -58,17 +58,15 @@ Both graphs share the same three vertex tables:
 
 The edges come from the event tables. One event table can feed more than one edge table. For example, one `AUTH` row produces two edges. The first links the destination account to the destination computer. The second links the source computer to the destination computer. The graph takes the account of an authentication event from the destination side. In 98 percent of the events, including every red team event, the source and the destination account are the same.
 
-1. Prepare the session and remove any graphs from an earlier run.
+1. Prepare the session.
 
     Paste the block and click **Run Script**.
 
     ```sql
-    ALTER SESSION FORCE PARALLEL QUERY;
-    ALTER SESSION ENABLE PARALLEL DDL;
-    ALTER SESSION ENABLE PARALLEL DML;
-
-    DROP PROPERTY GRAPH IF EXISTS lanl_ground_truth_graph;
-    DROP PROPERTY GRAPH IF EXISTS lanl_cyber_graph;
+    BEGIN
+      CS_SESSION.SWITCH_SERVICE('HIGH');
+    END;
+    /
     ```
 
 2. Create the ground-truth graph from the `REDTEAM` table.
@@ -76,6 +74,8 @@ The edges come from the event tables. One event table can feed more than one edg
     Paste the block and click **Run Script**.
 
     ```sql
+    DROP PROPERTY GRAPH IF EXISTS lanl_ground_truth_graph;
+
     CREATE PROPERTY GRAPH IF NOT EXISTS lanl_ground_truth_graph
       VERTEX TABLES (
         user_domain
@@ -109,6 +109,8 @@ The edges come from the event tables. One event table can feed more than one edg
     Paste the block and click **Run Script**.
 
     ```sql
+    DROP PROPERTY GRAPH IF EXISTS lanl_cyber_graph;
+
     CREATE PROPERTY GRAPH IF NOT EXISTS lanl_cyber_graph
       VERTEX TABLES (
         user_domain
@@ -163,6 +165,8 @@ The edges come from the event tables. One event table can feed more than one edg
 
     The `AUTH` edges keep the `redteam` property. It marks the authentication events that belong to the security exercise.
 
+    Both `CREATE PROPERTY GRAPH` statements finish in a fraction of a second. A property graph stores only metadata, so no data is copied.
+
 4. Check that both graphs exist.
 
     Paste the query and click **Run Script**.
@@ -188,7 +192,7 @@ The edges come from the event tables. One event table can feed more than one edg
     );
     ```
 
-    The count matches the number of rows in the `REDTEAM` table.
+    The query returns 749, the number of rows in the `REDTEAM` table.
 
 You can also download the complete script: [create-graphs.sql](files/create-graphs.sql?download=1).
 
@@ -201,5 +205,5 @@ You may now **proceed to the next lab**.
 ## Acknowledgements
 
 - **Author** - Karin Patenge (Oracle AI Database Product Management, Spatial and Graph), December 2026
-- **Contributors** - Léo Nicolle (Linkurious), Hans Viehmann (Oracle AI Database Product Management), Ramu Murakami Gutierrez (Oracle AI Database Product Management), Kevin Lazarz (Oracle AI Database Product Management), Teodor Lavric (Oracle AI Database Product Management), Marco Antonio Luchian (Oracle AI Database Product Management)
+- **Contributors** - Léo Nicolle (Linkurious), Hans Viehmann (Oracle AI Database Product Management), Kevin Lazarz (Oracle AI Database Product Management), Teodor Lavric (Oracle AI Database Product Management), Marco Antonio Luchian (Oracle AI Database Product Management)
 - **Last Updated By/Date** - Karin Patenge (Oracle AI Database Product Management, Spatial and Graph), December 2026

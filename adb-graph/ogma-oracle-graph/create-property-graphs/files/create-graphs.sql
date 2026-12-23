@@ -2,34 +2,40 @@
  *
  * Create SQL Property Graphs from the dataset
  * - One graph for REDTEAM edge type
- * - One graph combing all other edge types
+ * - One graph combining all other edge types
  *
- * File name: 11-create_graphs.sql
+ * File name: create-graphs.sql
  * Author: Karin Patenge
- * Last updated: 2026-12-22
+ * Last updated: 2026-12-23
  *
  *****************************************************************************/
+
+----------------------------------
+-- Check the tables the graphs use
+----------------------------------
+
+SELECT table_name, num_rows
+FROM user_tables
+WHERE table_name IN ('AUTH', 'DNS', 'FLOWS', 'PROC', 'REDTEAM',
+                     'COMPUTER', 'USER_DOMAIN', 'PROCESS')
+ORDER BY table_name;
 
 -------------------
 -- Session settings
 -------------------
 
-ALTER SESSION FORCE PARALLEL QUERY;
-ALTER SESSION ENABLE PARALLEL DDL;
-ALTER SESSION ENABLE PARALLEL DML;
+BEGIN
+  CS_SESSION.SWITCH_SERVICE('HIGH');
+END;
+/
 
---------------------------------------------
--- Clean up any existing SQL Property Graphs
---------------------------------------------
-
-DROP PROPERTY GRAPH IF EXISTS lanl_ground_truth_graph;
-DROP PROPERTY GRAPH IF EXISTS lanl_cyber_graph;
-
------------------------------
--- Create SQL Property Graphs
------------------------------
+-------------------------------------------------------
+-- Create SQL Property Graphs (drop existing ones first)
+-------------------------------------------------------
 
 -- Ground-truth graph based on REDTEAM
+DROP PROPERTY GRAPH IF EXISTS lanl_ground_truth_graph;
+
 CREATE PROPERTY GRAPH IF NOT EXISTS lanl_ground_truth_graph
   VERTEX TABLES (
     user_domain
@@ -56,6 +62,8 @@ CREATE PROPERTY GRAPH IF NOT EXISTS lanl_ground_truth_graph
   );
 
 -- Cyber graph combining AUTH, DNS, FLOWS, and PROC
+DROP PROPERTY GRAPH IF EXISTS lanl_cyber_graph;
+
 CREATE PROPERTY GRAPH IF NOT EXISTS lanl_cyber_graph
   VERTEX TABLES (
     user_domain
@@ -95,3 +103,20 @@ CREATE PROPERTY GRAPH IF NOT EXISTS lanl_cyber_graph
       DESTINATION KEY ( dst_computer ) REFERENCES computer ( computer )
       LABEL auth_connected PROPERTIES (id, time, src_computer, dst_computer, redteam )
   );
+
+----------------------------
+-- Check the property graphs
+----------------------------
+
+-- Both graphs exist
+SELECT graph_name
+FROM user_property_graphs
+ORDER BY graph_name;
+
+-- One compromised edge for each REDTEAM row (749)
+SELECT COUNT(*) AS compromise_events
+FROM GRAPH_TABLE (
+  lanl_ground_truth_graph
+  MATCH (s IS computer) -[e IS compromised]-> (d IS computer)
+  COLUMNS ( e.id AS id )
+);

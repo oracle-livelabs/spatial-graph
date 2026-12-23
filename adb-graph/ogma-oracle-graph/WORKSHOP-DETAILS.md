@@ -43,7 +43,7 @@ In this workshop, you investigate real network activity that Los Alamos National
 
 ## Estimated Time
 
-1 hour (About the Cyber Threat: 5 min, Lab 0: 10 min, Lab 1: 10 min, Lab 2: 15 min, Lab 3: 25 min, Lab 4: 20 min). Confirm after testing.
+2 hours (About the Cyber Threat: 7 min, Lab 0: 15 min, Lab 1: 10 min, Lab 2: 15 min, Lab 3: 25 min, Lab 4: 45 min, optional quiz: 5 min). Lab 4 includes about 20 minutes of long-running queries.
 
 ## Open Items Before Publication
 

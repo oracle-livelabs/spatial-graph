@@ -86,7 +86,7 @@
         "message" : [
           "%md",
           "",
-          "**Last updated:** 2026-11-26"
+          "**Last updated:** 2026-12-23"
         ],
         "selectedVisualization" : "html",
         "visualizationConfig" : null,
@@ -491,7 +491,9 @@
           "",
           "Search the full cyber graph for computers that connect to 5 or more distinct computers within one hour. The search uses `auth_connected` edges, so it covers all authentication events, not only the labeled ones. The red team label does not filter the result. It only sorts the hourly buckets that contain a confirmed red team event to the top, as a reference.",
           "",
-          "The unlabeled bursts follow, sorted by `distinct_targets_overall`, lowest first. A domain controller, file server, or backup job connects to hundreds of computers as normal behavior and clears the hourly threshold all the time; the ordering moves such always-busy hosts to the end. If `auth_connected` alone is too noisy, cross-check with `flows_connected` as a second signal."
+          "The unlabeled bursts follow, sorted by `distinct_targets_overall`, lowest first. A domain controller, file server, or backup job connects to hundreds of computers as normal behavior and clears the hourly threshold all the time; the ordering moves such always-busy hosts to the end. If `auth_connected` alone is too noisy, cross-check with `flows_connected` as a second signal.",
+          "",
+          "> **Note:** this query can run for about 1.5 minutes."
         ],
         "selectedVisualization" : "html",
         "visualizationConfig" : null,
@@ -1114,7 +1116,7 @@
           "",
           "**6a.** Compute PageRank for every computer in the cyber graph and store the scores in the table `computer_pagerank`. Graph algorithm results exist only while the query that computes them runs. The table keeps the scores, so the ranking query and any repeated run do not compute them again. All three scenarios use the same scores: Scenarios 1 and 2 keep the table, and the Clean Up step of Scenario 3 drops it.",
           "",
-          "> **Note:** PageRank on the full cyber graph is expensive, and this statement can run for about 18 minutes. If the table already exists, for example from a previous scenario, the statement leaves it as it is and returns at once."
+          "> **Note:** PageRank on the full cyber graph is expensive, and this statement can run for about 14 minutes. If the table already exists, for example from a previous scenario, the statement leaves it as it is and returns at once."
         ],
         "selectedVisualization" : "html",
         "visualizationConfig" : null,
@@ -1256,7 +1258,7 @@
         "message" : [
           "%md",
           "",
-          "**Result:** within two hops, `C17693` reaches the most central computers of the graph. The top rows, `C586`, `C612`, `C529`, `C625`, `C467`, `C457`, and `C1065`, score between 0.025 and 0.040, several hundred times the score of `C17693` itself (7.4e-5). Six of them, all except `C625`, are the computers of the busiest `ANONYMOUS LOGON` accounts in the authentication baseline of Scenario 1, which points to core infrastructure such as domain controllers. On a graph this well connected, two hops reach almost every central computer, so the reach shows the potential impact of the pivot, not proof that the attacker used these computers."
+          "**Result:** within two hops, `C17693` reaches the most central computers of the graph. The top rows, `C586`, `C612`, `C529`, `C625`, `C467`, `C457`, and `C1065`, score between 0.028 and 0.045, several thousand times the score of `C17693` itself (1.1e-5). Six of them, all except `C625`, are the computers of the six busiest `ANONYMOUS LOGON` accounts in the authentication baseline of Scenario 1, which points to core infrastructure such as domain controllers. On a graph this well connected, two hops reach almost every central computer, so the reach shows the potential impact of the pivot, not proof that the attacker used these computers."
         ],
         "selectedVisualization" : "html",
         "visualizationConfig" : null,

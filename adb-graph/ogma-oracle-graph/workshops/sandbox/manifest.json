@@ -46,7 +46,7 @@
     },
     {
       "title": "Optional: Check Your Understanding",
-      "description": "Answer eight questions about the cyber threat, the graphs, and the threat scenarios.",
+      "description": "Answer ten questions about the cyber threat, the graphs, user behavior, and the threat scenarios.",
       "type": "livelabs",
       "filename": "../../knowledge-check/knowledge-check.md"
     },

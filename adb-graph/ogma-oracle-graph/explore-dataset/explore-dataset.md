@@ -152,13 +152,11 @@ The `ID` column numbers the lines of the original file. An empty value (`NULL`) 
 
 1. On your workshop reservation page, click **View Login Info**.
 
-    Use the **Database Actions URL** from **Environment Details** to open  a new browser tab.
+    Use the **Database Actions URL** from **Environment Details** to open a new browser tab and login to the Database Actions Launchpad.
 
-    ![Environment Details](images/database-credentials.png "")
+    ![Environment Details](images/sandbox-environment-details.png "")
 
-    The Database Actions Launchpad opens. Sign in as `GRAPHUSER` with the provided password.
-
-    ![Database Actions login](images/database-actions-login.png "")
+    Sign in as `GRAPHUSER` with the provided password.
 
 ## Task 2: Explore the Dataset
 
@@ -176,7 +174,7 @@ The `ID` column numbers the lines of the original file. An empty value (`NULL`) 
     ORDER BY num_rows DESC;
     ```
 
-    `AUTH` is the largest table and `REDTEAM` the smallest. `COMPUTER`, `USER_DOMAIN`, and `PROCESS` list the distinct computers, accounts, and processes from the event tables.
+    `AUTH` is the largest table and `REDTEAM` the smallest. `COMPUTER`, `USER_DOMAIN`, and `PROCESS` list the distinct computers, accounts, and processes from the event tables: 16,717 computers, 77,411 accounts, and 22,695 processes. `USER_DOMAIN` counts every account in the form user@domain, including computer accounts, so it holds more entries than the 12,425 users of the original dataset.
 
 3. Find the beachhead computers.
 
@@ -192,7 +190,7 @@ The `ID` column numbers the lines of the original file. An empty value (`NULL`) 
     ORDER BY events DESC;
     ```
 
-    The query returns four computers. `C17693` leads by far, as the red team diagram shows.
+    The query returns four computers. `C17693` leads by far, with 701 events, 103 accounts, and 296 targets, as the red team diagram shows.
 
 4. Match the first red team events to their authentication events.
 
@@ -212,7 +210,7 @@ The `ID` column numbers the lines of the original file. An empty value (`NULL`) 
     FETCH FIRST 5 ROWS ONLY;
     ```
 
-    The `AUTH` columns add what `REDTEAM` leaves out, such as the authentication type and the outcome. The `REDTEAM` column holds `1` in every row.
+    The `AUTH` columns add what `REDTEAM` leaves out, such as the authentication type and the outcome. The `REDTEAM` column holds `1` in every row. All five events are successful NTLM network logons from `C17693`: the pass-the-hash pattern from Why NTLM Matters.
 
 You may now **proceed to the next lab**.
 
@@ -226,5 +224,5 @@ You may now **proceed to the next lab**.
 ## Acknowledgements
 
 - **Author** - Karin Patenge (Oracle AI Database Product Management, Spatial and Graph), December 2026
-- **Contributors** - Léo Nicolle (Linkurious), Hans Viehmann (Oracle AI Database Product Management), Ramu Murakami Gutierrez (Oracle AI Database Product Management), Kevin Lazarz (Oracle AI Database Product Management), Teodor Lavric (Oracle AI Database Product Management), Marco Antonio Luchian (Oracle AI Database Product Management)
+- **Contributors** - Léo Nicolle (Linkurious), Hans Viehmann (Oracle AI Database Product Management), Kevin Lazarz (Oracle AI Database Product Management), Teodor Lavric (Oracle AI Database Product Management), Marco Antonio Luchian (Oracle AI Database Product Management)
 - **Last Updated By/Date** - Karin Patenge (Oracle AI Database Product Management, Spatial and Graph), December 2026

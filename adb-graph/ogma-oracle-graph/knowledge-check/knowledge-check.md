@@ -7,7 +7,7 @@ badge: images/badge.png
 
 ## Introduction
 
-This optional lab checks what you learned in this workshop. You answer eight questions about the cyber threat, the LANL data, the graphs, and the three threat scenarios. You pass with 75 percent or more correct answers.
+This optional lab checks what you learned in this workshop. You answer ten questions about the cyber threat, the LANL data, the graphs, the user behavior profile, and the three threat scenarios. You pass with 75 percent or more correct answers.
 
 Estimated Time: 5 minutes
 
@@ -48,17 +48,30 @@ In this lab, you will:
     - You rerun the notebook with a larger row limit.
     > The expand notebook starts with the computers that the attackers used. Each click adds the direct neighbors of a node, so the graph grows only where you look.
 
+    Q: In the user behavior profile, what is an indirect computer of an account?
+    - The computer that the account works from.
+    * The destination computer of an event of the account, when it differs from the source computer.
+    - A computer that two different accounts log on to.
+    - A computer that the account used only during the night.
+    > The source computer of an event is a direct computer: the account works from there. The destination computer is an indirect computer: the account reaches it over the network.
+
+    Q: Which signal pointed to the stolen accounts best in the user behavior profile?
+    - Activity outside the usual hours of the account.
+    - The total number of events of the account.
+    * The number of new computers compared with the baseline of the account.
+    > In the red team period, stolen accounts used more than twice as many new computers as other accounts. The ranking by new indirect computers uses no labels, yet 30 of its top 100 accounts are stolen. Off-hours activity did not help, because the baseline covers only one afternoon and one night.
+
     Q: What do the red team labels in the LANL data tell you about the attack?
     - They record every step of the attack, including all onward movement.
     * They are a lower bound: the labels stop at the first hop, but the victims move on without labels.
     - They mark every computer that ever connected to a staging host.
-    > Every labeled compromise starts at a staging host. Yet 148 victims of C17693 connect onward within an hour, and this movement carries no label.
+    > Every labeled compromise starts at a staging host. Yet 149 victims of C17693 connect onward within an hour, and this movement carries no label.
 
     Q: Why does the Credential Hopping notebook require each hop to happen after the previous one?
     - Because graph pattern matching cannot follow paths without timestamps.
     * Because an attacker can only follow a path whose hops happen in the right order, which turns a huge reach into a list an analyst can review.
     - Because the red team labels already include the time order of all hops.
-    > Without time ordering, C17693 reaches 7,754 computers within two hops. With it, its victims reach 151 computers in the hour after their compromise.
+    > Without time ordering, C17693 reaches 7,754 computers within two hops. With it, its victims reach 155 computers in the hour after their compromise.
 
     Q: What does PageRank tell you in these scenarios?
     * How central a computer is, which shows what a compromise puts at risk.
@@ -83,5 +96,5 @@ You have now reached the **end of the workshop**. Congratulations!
 ## Acknowledgements
 
 - **Author** - Karin Patenge (Oracle AI Database Product Management, Spatial and Graph), December 2026
-- **Contributors** - Léo Nicolle (Linkurious), Hans Viehmann (Oracle AI Database Product Management), Ramu Murakami Gutierrez (Oracle AI Database Product Management), Kevin Lazarz (Oracle AI Database Product Management), Teodor Lavric (Oracle AI Database Product Management), Marco Antonio Luchian (Oracle AI Database Product Management)
+- **Contributors** - Léo Nicolle (Linkurious), Hans Viehmann (Oracle AI Database Product Management), Kevin Lazarz (Oracle AI Database Product Management), Teodor Lavric (Oracle AI Database Product Management), Marco Antonio Luchian (Oracle AI Database Product Management)
 - **Last Updated By/Date** - Karin Patenge (Oracle AI Database Product Management, Spatial and Graph), December 2026

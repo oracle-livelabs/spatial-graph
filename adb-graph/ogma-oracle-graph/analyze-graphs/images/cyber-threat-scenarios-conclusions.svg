@@ -31,10 +31,10 @@
 <rect x="779.0" y="232" width="89.3" height="24" rx="4" fill="#DFEBD8" stroke="#5F8B4C" stroke-width="1.2"/>
 <text x="790.0" y="248.5" font-family="'Oracle Sans', 'Oracle Sans UI', Inter, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" fill="#315421">Scenario 3</text>
 <text x="797.0" y="298" font-family="'Oracle Sans', 'Oracle Sans UI', Inter, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="19" font-weight="700" fill="#315421">Onward hops</text>
-<text x="797.0" y="326" font-family="'Oracle Sans', 'Oracle Sans UI', Inter, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" fill="#171513" text-anchor="start">148 victims of C17693 move on</text>
-<text x="797.0" y="347" font-family="'Oracle Sans', 'Oracle Sans UI', Inter, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" fill="#171513" text-anchor="start">within one hour and reach 151</text>
+<text x="797.0" y="326" font-family="'Oracle Sans', 'Oracle Sans UI', Inter, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" fill="#171513" text-anchor="start">149 victims of C17693 move on</text>
+<text x="797.0" y="347" font-family="'Oracle Sans', 'Oracle Sans UI', Inter, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" fill="#171513" text-anchor="start">within one hour and reach 155</text>
 <text x="797.0" y="368" font-family="'Oracle Sans', 'Oracle Sans UI', Inter, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" fill="#171513" text-anchor="start">computers.</text>
-<text x="797.0" y="395" font-family="'Oracle Sans', 'Oracle Sans UI', Inter, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#4D4541" text-anchor="start">109 of them with another account</text>
+<text x="797.0" y="395" font-family="'Oracle Sans', 'Oracle Sans UI', Inter, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#4D4541" text-anchor="start">111 of them with another account</text>
 <line x1="1086.5" y1="349.0" x2="1122.5" y2="349.0" stroke="#AAA199" stroke-width="3"/>
 <path d="M1114.5,341.0 L1126.5,349.0 L1114.5,357.0" fill="none" stroke="#AAA199" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
 <rect x="1136.5" y="266" width="299.5" height="166" rx="6" fill="#FFFFFF" stroke="#C94735" stroke-width="2"/>
@@ -53,7 +53,7 @@
 <text x="64" y="550" font-family="'Oracle Sans', 'Oracle Sans UI', Inter, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700" fill="#171513">Key numbers</text>
 <rect x="68.0" y="570" width="89.3" height="24" rx="4" fill="#DFEBD8" stroke="#5F8B4C" stroke-width="1.2"/>
 <text x="79.0" y="586.5" font-family="'Oracle Sans', 'Oracle Sans UI', Inter, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" fill="#315421">Scenario 3</text>
-<text x="68.0" y="634" font-family="'Oracle Sans', 'Oracle Sans UI', Inter, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="36" font-weight="700" fill="#315421">7,754 → 151</text>
+<text x="68.0" y="634" font-family="'Oracle Sans', 'Oracle Sans UI', Inter, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="36" font-weight="700" fill="#315421">7,754 → 155</text>
 <text x="68.0" y="662" font-family="'Oracle Sans', 'Oracle Sans UI', Inter, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="400" fill="#4D4541" text-anchor="start">Two-hop reach of C17693 without and with</text>
 <text x="68.0" y="681" font-family="'Oracle Sans', 'Oracle Sans UI', Inter, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="400" fill="#4D4541" text-anchor="start">time ordering. Time turns reach into a list an</text>
 <text x="68.0" y="700" font-family="'Oracle Sans', 'Oracle Sans UI', Inter, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="400" fill="#4D4541" text-anchor="start">analyst can review.</text>
@@ -73,7 +73,7 @@
 <line x1="1081.0" y1="572" x2="1081.0" y2="692" stroke="#D9D2C8" stroke-width="1.2"/>
 <rect x="1097.0" y="570" width="86.5" height="24" rx="4" fill="#DCEFF4" stroke="#2F6871" stroke-width="1.2"/>
 <text x="1108.0" y="586.5" font-family="'Oracle Sans', 'Oracle Sans UI', Inter, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" fill="#1F5661">Scenario 1</text>
-<text x="1097.0" y="634" font-family="'Oracle Sans', 'Oracle Sans UI', Inter, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="36" font-weight="700" fill="#1F5661">3 of 69,648</text>
+<text x="1097.0" y="634" font-family="'Oracle Sans', 'Oracle Sans UI', Inter, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="36" font-weight="700" fill="#1F5661">3 of 72,092</text>
 <text x="1097.0" y="662" font-family="'Oracle Sans', 'Oracle Sans UI', Inter, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="400" fill="#4D4541" text-anchor="start">Confirmed pairs among the persistence</text>
 <text x="1097.0" y="681" font-family="'Oracle Sans', 'Oracle Sans UI', Inter, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="400" fill="#4D4541" text-anchor="start">candidates. Real signal, but a large haystack.</text>
 <rect x="40" y="732" width="1420" height="348" rx="6" fill="#FFFFFF" stroke="#D9D2C8" stroke-width="1.2"/>
@@ -84,7 +84,7 @@
 <rect x="64" y="793" width="4" height="38" rx="1" fill="#2F6871"/>
 <text x="80" y="808" font-family="'Oracle Sans', 'Oracle Sans UI', Inter, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="600" fill="#171513">Event volume</text>
 <text x="716.0" y="808" text-anchor="end" font-family="'Oracle Sans', 'Oracle Sans UI', Inter, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#1F5661">Scenario 1</text>
-<text x="80" y="830" font-family="'Oracle Sans', 'Oracle Sans UI', Inter, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="400" fill="#4D4541" text-anchor="start">Confirmed pairs sit in the middle (215 to 573 events).</text>
+<text x="80" y="830" font-family="'Oracle Sans', 'Oracle Sans UI', Inter, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="400" fill="#4D4541" text-anchor="start">Confirmed pairs sit in the middle (215 to 561 events).</text>
 <rect x="64" y="845" width="4" height="38" rx="1" fill="#D87908"/>
 <text x="80" y="860" font-family="'Oracle Sans', 'Oracle Sans UI', Inter, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="600" fill="#171513">Burst size and fan-out</text>
 <text x="716.0" y="860" text-anchor="end" font-family="'Oracle Sans', 'Oracle Sans UI', Inter, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#7A4403">Scenario 2</text>
@@ -108,7 +108,7 @@
 <rect x="784.0" y="865" width="4" height="38" rx="1" fill="#5F8B4C"/>
 <text x="800.0" y="880" font-family="'Oracle Sans', 'Oracle Sans UI', Inter, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="600" fill="#171513">Time-ordered paths</text>
 <text x="1436.0" y="880" text-anchor="end" font-family="'Oracle Sans', 'Oracle Sans UI', Inter, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#315421">Scenario 3</text>
-<text x="800.0" y="902" font-family="'Oracle Sans', 'Oracle Sans UI', Inter, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="400" fill="#4D4541" text-anchor="start">Each hop after the previous one, within one hour: 7,754 computers shrink to 151.</text>
+<text x="800.0" y="902" font-family="'Oracle Sans', 'Oracle Sans UI', Inter, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="400" fill="#4D4541" text-anchor="start">Each hop after the previous one, within one hour: 7,754 computers shrink to 155.</text>
 <rect x="784.0" y="917" width="4" height="58" rx="1" fill="#5F8B4C"/>
 <text x="800.0" y="932" font-family="'Oracle Sans', 'Oracle Sans UI', Inter, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="600" fill="#171513">Attacker-like chains</text>
 <text x="1436.0" y="932" text-anchor="end" font-family="'Oracle Sans', 'Oracle Sans UI', Inter, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#315421">Scenario 3</text>

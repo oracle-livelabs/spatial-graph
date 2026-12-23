@@ -5,10 +5,9 @@
 Intruders hide in plain sight. The **Los Alamos National Laboratory (LANL)** provides a [public dataset](https://csr.lanl.gov/data/cyber1/) that records 58 days of activity on a corporate network with more than 1.6 billion events. Only 749 of them belong to known compromises.  
 A graph connects accounts and computers, so the paths of an intruder stand out. You hunt for these paths using SQL in Oracle Autonomous AI Database and Linkurious Ogma to visualize the results.
 
-<!-- PLACEHOLDER: replace images/workshop-journey.svg with the final graphic and update the alt text. -->
-![Workshop journey in four steps: security events in tables, property graphs with accounts and computers as vertices, attack paths explored with Linkurious Ogma, and pattern matching and PageRank in Graph Studio](images/workshop-journey.svg " ")
+![Workshop journey in six stations: About the Cyber Threat, then Lab 0 to explore the event tables in Database Actions, Lab 1 to create the graphs in the SQL Worksheet, Lab 2 to visualize the attack paths with Linkurious Ogma in JupyterLab, Lab 3 to profile user behavior in the SQL Worksheet, and Lab 4 to analyze three threat scenarios in Graph Studio, followed by an optional quiz](images/workshop-journey.svg " ")
 
-Estimated Workshop Time: 1 hour
+Estimated Workshop Time: 2 hours
 
 ### Preview the Result
 
@@ -29,7 +28,8 @@ In this workshop, you follow this path:
 | Lab 1: Create the Cyber Threat Graphs | Create two SQL Property Graphs on top of the event tables. | SQL Worksheet |
 | Lab 2: Visualize the Cyber Threat Graphs | Explore the attack paths interactively. | Linkurious Ogma in JupyterLab |
 | Lab 3: Profile User Behavior | Measure when each account is active and on which computers it works, and find accounts that leave their routine. | SQL Worksheet |
-| Lab 4: Analyze the Cyber Threat Graphs | Investigate three threat scenarios with graph pattern matching and PageRank. | Graph Studio |
+| Lab 4: Analyze the Cyber Threat Graphs using SQL | Investigate three threat scenarios with graph pattern matching and PageRank. | Graph Studio |
+| Optional: Check Your Understanding | Test what you learned in a 10-question quiz. | Workshop page |
 {: title="Your path through the workshop"}
 
 ### Key Concepts
@@ -75,5 +75,5 @@ You may now **proceed to the next lab**.
 ## Acknowledgements
 
 - **Author** - Karin Patenge (Oracle AI Database Product Management, Spatial and Graph), December 2026
-- **Contributors** - Léo Nicolle (Linkurious), Hans Viehmann (Oracle AI Database Product Management), Ramu Murakami Gutierrez (Oracle AI Database Product Management), Kevin Lazarz (Oracle AI Database Product Management), Teodor Lavric (Oracle AI Database Product Management), Marco Antonio Luchian (Oracle AI Database Product Management)
+- **Contributors** - Léo Nicolle (Linkurious), Hans Viehmann (Oracle AI Database Product Management), Kevin Lazarz (Oracle AI Database Product Management), Teodor Lavric (Oracle AI Database Product Management), Marco Antonio Luchian (Oracle AI Database Product Management)
 - **Last Updated By/Date** - Karin Patenge (Oracle AI Database Product Management, Spatial and Graph), December 2026

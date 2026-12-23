@@ -6,9 +6,9 @@ In **Lab 2: Visualize the Cyber Threat Graphs**, you saw the attack paths. Now y
 
 | Scenario | Notebook | Question |
 | --- | --- | --- |
-| 1: Credential Theft | `13-cyber_threat_scenario_credential_theft.dsnb` | Whose credentials were stolen, and from which computer were they used? |
-| 2: Lateral Pivot | `14-cyber_threat_scenario_lateral_pivot.dsnb` | Which computer did the attacker reuse as a beachhead, and how far did it reach? |
-| 3: Credential Hopping | `15-cyber_threat_scenario_credential_hopping.dsnb` | Where did the attacker move next, hop after hop, and with which accounts? |
+| 1: Credential Theft | `13-cyber-threat-scenario-credential-theft.dsnb` | Whose credentials were stolen, and from which computer were they used? |
+| 2: Lateral Pivot | `14-cyber-threat-scenario-lateral-pivot.dsnb` | Which computer did the attacker reuse as a beachhead, and how far did it reach? |
+| 3: Credential Hopping | `15-cyber-threat-scenario-credential-hopping.dsnb` | Where did the attacker move next, hop after hop, and with which accounts? |
 {: title="Three scenarios, three notebooks"}
 
 The notebooks combine two graph techniques:
@@ -18,7 +18,7 @@ The notebooks combine two graph techniques:
 
 > **Key idea:** Each notebook compares its results with the known compromise events in the ground-truth graph. That comparison shows how many known compromises a pattern catches and which unlabeled computers deserve a closer look.
 
-Estimated Time: 60 minutes
+Estimated Time: 45 minutes
 
 ### Objectives
 
@@ -40,9 +40,8 @@ Some queries run for several minutes:
 
 | Notebook | Long-running step | Run time |
 | --- | --- | --- |
-| Credential Theft | Step 6a computes PageRank for every computer and stores the scores. | About 18 minutes |
+| Credential Theft | Step 6a computes PageRank for every computer and stores the scores. | About 14 minutes |
 | Lateral Pivot | Step 5 follows the connections of `C17693` over two hops. | About 6 minutes |
-| Credential Hopping | Step 3a compares the targets of each victim before and after its compromise. | About 13 minutes |
 {: title="Long-running steps"}
 
 > **Note:** Run the notebooks in the order 13, 14, 15. The first notebook stores the PageRank scores in a table, and the next two notebooks reuse it.
@@ -51,15 +50,15 @@ Some queries run for several minutes:
 
 1. Download the three notebook files to your computer:
 
-    - [13-cyber\_threat\_scenario\_credential\_theft.dsnb](files/13-cyber_threat_scenario_credential_theft.dsnb?download=1)
-    - [14-cyber\_threat\_scenario\_lateral\_pivot.dsnb](files/14-cyber_threat_scenario_lateral_pivot.dsnb?download=1)
-    - [15-cyber\_threat\_scenario\_credential\_hopping.dsnb](files/15-cyber_threat_scenario_credential_hopping.dsnb?download=1)
+    - [13-cyber-threat-scenario-credential-theft.dsnb](files/13-cyber-threat-scenario-credential-theft.dsnb?download=1)
+    - [14-cyber-threat-scenario-lateral-pivot.dsnb](files/14-cyber-threat-scenario-lateral-pivot.dsnb?download=1)
+    - [15-cyber-threat-scenario-credential-hopping.dsnb](files/15-cyber-threat-scenario-credential-hopping.dsnb?download=1)
 
     A `.dsnb` file is a Graph Studio notebook in its native file format.
 
 ## Task 2: Open Graph Studio
 
-1. On your reservation page, click **View Login Info**.
+1. On your workshop reservation page, click **View Login Info**.
 
     Copy the **Graph Studio URL**, the database user `GRAPHUSER`, and its password.
 
@@ -131,10 +130,10 @@ A legitimate account's credentials are stolen or shared. Someone then uses them 
 
     They follow the analysis flow in the diagram:
 
-    - **Step 1** shows how confirmed compromises look from the view of the stolen identity. Each compromised account was used from at most two source computers, often for weeks.
+    - **Step 1** shows how confirmed compromises look from the view of the stolen identity. Each compromised account was used from at most two source computers. 23 of the 104 accounts were used over two weeks or more.
     - **Step 2** counts the computers that each account uses, as a baseline.
     - **Step 3** compares two ways to detect persistence. Step 3b uses an absolute band of 50 to 5,000 events over at least one day. It finds all three confirmed account-computer pairs.
-    - **Step 4** checks the precision: 69,648 pairs match the band, and 3 of them are confirmed.
+    - **Step 4** checks the precision: 72,092 pairs match the band, and 3 of them are confirmed.
     - **Step 5** collects the authentications, processes, and network flows of one candidate as evidence.
 
 4. Run Step 6a.
@@ -142,6 +141,10 @@ A legitimate account's credentials are stolen or shared. Someone then uses them 
     It computes **PageRank** for every computer and stores the scores in the table `COMPUTER_PAGERANK`.
 
     > **Note:** This statement can run for more than 10 minutes.
+
+    ![A steaming cup of coffee](images/coffee-break.svg " ")
+
+    **Time for a short break.** Grab a coffee or tea, rest your eyes, and step away from your desk. The scores are ready when you come back.
 
 5. Run Step 6b.
 
@@ -153,11 +156,11 @@ A legitimate account's credentials are stolen or shared. Someone then uses them 
 
 ### Findings
 
-**Finding 1: The Stolen Identity Persists on a Foreign Computer.** Each stolen credential was used from at most two source computers, often for weeks. The detection therefore looks for persistence, not for bursts. The fan-out happens one hop further, from the source computer to its destinations: `C17693` alone reached 296 computers. Scenario 2 analyzes that host-to-host view.
+**Finding 1: The Stolen Identity Persists on a Foreign Computer.** Each stolen credential was used from at most two source computers. 23 of the 104 stolen accounts were used over two weeks or more. The detection therefore looks for persistence, not for bursts. The fan-out happens one hop further, from the source computer to its destinations: `C17693` alone reached 296 computers. Scenario 2 analyzes that host-to-host view.
 
-**Finding 2: Compromises Hide in the Middle.** On event volume (215 to 573 events) and on target importance, the confirmed pairs sit in the unremarkable middle. Their PageRank scores are at least ten times lower than that of the highest-ranked unlabeled candidate. Sorting candidates by "most events" or "most important computer" points away from them. Scenario 2 shows the same pattern for host-to-host connectivity.
+**Finding 2: Compromises Do Not Stand Out.** On event volume, the confirmed pairs sit in the unremarkable middle of the band, with 215 to 561 events. On target importance, they rank low. Their PageRank scores are 47 to 79 times lower than that of the highest-ranked unlabeled candidate, and in Step 6b at least 97 unlabeled candidates with the same fan-in score higher. Sorting candidates by "most events" or "most important computer" points away from them. Scenario 2 shows the same pattern for host-to-host connectivity.
 
-**Finding 3: Real Signal, Huge Haystack.** 69,648 candidate pairs match the persistence pattern, and 3 of them are confirmed. Shared computers, such as the file server `C2651` in Step 5e, carry many of these persistent relationships without any sign of compromise. The three confirmed cases also differ: only `C17693` is a major pivot point, with 296 victims. `C19932` and `C22409` stay small, contained footholds. The full picture emerges when you combine both scenarios.
+**Finding 3: Real Signal, Huge Haystack.** 72,092 candidate pairs match the persistence pattern, and 3 of them are confirmed. Shared computers, such as the file server `C2651` in Step 5e, carry many of these persistent relationships without any sign of compromise. The three confirmed cases also differ: only `C17693` is a major pivot point, with 296 victims. `C19932` and `C22409` stay small, contained footholds. The full picture emerges when you combine both scenarios.
 
 ## Task 5: Trace the Lateral Pivot
 
@@ -188,6 +191,8 @@ An attacker who gains access to one computer can reuse it as a beachhead to reac
 
     It ranks `C17693` and the computers it reaches by PageRank. The top rows are the most central computers of the network, such as `C586`, `C612`, and `C529`.
 
+    > **Note:** Row 13 of the result shows a computer named `TGT`. `TGT` is not a host but the name of a Kerberos ticket request. The value appears as a computer name in the `AUTH` data, a quirk of the source data. Ignore this row.
+
 6. Run the **Clean Up** paragraph.
 
     As in the first notebook, the PageRank table stays in place.
@@ -216,8 +221,8 @@ An attacker on a compromised computer can collect the credentials of accounts th
 
     - **Step 1** checks whether a labeled victim ever became the source of a later labeled compromise. The query returns no rows: the red team labels stop at the first hop.
     - **Step 2** finds the computers that each victim reaches within one hour after its compromise. It separates hops with the same account from hops with another account.
-    - **Step 3** checks whether the accounts of these onward hops logged on to the victim before the compromise. Step 3a counts the computers that a victim contacts for the first time. Step 3a runs for about 13 minutes.
-    - **Step 4** summarizes the onward hops per staging host. With time ordering, the victims of `C17693` reach 151 computers. Without it, the previous notebook found 7,754.
+    - **Step 3** checks whether the accounts of these onward hops logged on to the victim before the compromise. Step 3a counts the computers that a victim contacts for the first time.
+    - **Step 4** summarizes the onward hops per staging host. With time ordering, the victims of `C17693` reach 155 computers. Without it, the previous notebook found 7,754.
 
 3. Run Steps 5a to 5c.
 
@@ -233,9 +238,9 @@ An attacker on a compromised computer can collect the credentials of accounts th
 
 ### Findings
 
-**Finding 1: The Labels Stop at the First Hop.** The red team labels contain no chains: every labeled compromise starts at a staging host (Step 1). The victims still move on. 148 victims of `C17693` connect onward within an hour after their compromise and reach 109 computers with another account (Step 4). This onward movement carries no label.
+**Finding 1: The Labels Stop at the First Hop.** The red team labels contain no chains: every labeled compromise starts at a staging host (Step 1). The victims still move on. 149 victims of `C17693` connect onward within an hour after their compromise and reach 111 computers with another account (Step 4). This onward movement carries no label.
 
-**Finding 2: Time Ordering Turns Reach into a Reviewable List.** Without time ordering, `C17693` reaches 7,754 computers within two hops (Scenario 2). With time ordering, its victims reach 151 computers in the hour after their compromise. An analyst can review that list.
+**Finding 2: Time Ordering Turns Reach into a Reviewable List.** Without time ordering, `C17693` reaches 7,754 computers within two hops (Scenario 2). With time ordering, its victims reach 155 computers in the hour after their compromise. An analyst can review that list.
 
 **Finding 3: Two Credential Origins.** Most accounts of the onward hops had logged on to the victim days before the compromise, so their credentials were there to collect (Step 3). On `C1567`, 17 accounts appear only after the compromise and are used within the hour: the attacker brought them along.
 
@@ -299,5 +304,5 @@ You have completed the analysis part of the workshop. Congratulations! To check 
 ## Acknowledgements
 
 - **Author** - Karin Patenge (Oracle AI Database Product Management, Spatial and Graph), December 2026
-- **Contributors** - Léo Nicolle (Linkurious), Hans Viehmann (Oracle AI Database Product Management), Ramu Murakami Gutierrez (Oracle AI Database Product Management), Kevin Lazarz (Oracle AI Database Product Management), Teodor Lavric (Oracle AI Database Product Management), Marco Antonio Luchian (Oracle AI Database Product Management)
+- **Contributors** - Léo Nicolle (Linkurious), Hans Viehmann (Oracle AI Database Product Management), Kevin Lazarz (Oracle AI Database Product Management), Teodor Lavric (Oracle AI Database Product Management), Marco Antonio Luchian (Oracle AI Database Product Management)
 - **Last Updated By/Date** - Karin Patenge (Oracle AI Database Product Management, Spatial and Graph), December 2026
